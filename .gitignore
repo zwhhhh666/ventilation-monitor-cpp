@@ -1,0 +1,55 @@
+# CMake 生成目录
+/build/
+/out/
+/cmake-build-*/
+
+# Visual Studio 生成目录
+.vs/
+x64/
+x86/
+Debug/
+Release/
+[Dd]ebug/
+[Rr]elease/
+**/x64/
+**/x86/
+**/Debug/
+**/Release/
+
+# 编译产物
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+
+# Visual Studio 用户本地文件
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# NuGet 还原目录与安装包
+packages/
+*.nupkg
+
+# CMake 临时文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# 保留项目自带的示例运行日志
+!log.txt
+!docs/**/*.log
