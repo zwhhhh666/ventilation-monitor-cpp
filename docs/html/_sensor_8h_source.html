@@ -1,0 +1,226 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Ventilation Monitor: homework/Sensor.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Ventilation Monitor
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_sensor_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Sensor.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_sensor_8h.html">浏览该文件的文档.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">// Sensor.h  —— 只放被测的核心逻辑，不含 main / 不含 wcout 打印</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">using namespace </span>std;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// 状态枚举</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">   10</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> { <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">NORMAL</a> = 0, <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">WARNING</a> = 1, <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">ACCIDENT</a> = 2 };</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// 数据生成策略（Strategy）</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">class </span><a class="code hl_class" href="class_data_strategy.html">DataStrategy</a> {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_data_strategy.html#a53450587ba64b12f6db5b9ce0d358be2">   15</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">double</span> <a class="code hl_function" href="class_data_strategy.html#a53450587ba64b12f6db5b9ce0d358be2">getValue</a>() = 0;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>};</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">// 传感器类（被测主体）</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">class </span><a class="code hl_class" href="class_sensor.html">Sensor</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_sensor.html#a3ead507d235dedbeab5f4fb067a70c77">   21</a></span>    <a class="code hl_function" href="class_sensor.html#a3ead507d235dedbeab5f4fb067a70c77">Sensor</a>(<span class="keyword">const</span> wstring&amp; <a class="code hl_variable" href="class_sensor.html#a3d4175b31ae3a254bd090f684324e9a3">name</a>, <span class="keywordtype">double</span> warn, <span class="keywordtype">double</span> acc, <span class="keyword">const</span> wstring&amp; <a class="code hl_variable" href="class_sensor.html#a9b6ed7c3b3641f4cc92f6a2d04dca92d">unit</a>)</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        : <a class="code hl_variable" href="class_sensor.html#a3d4175b31ae3a254bd090f684324e9a3">name</a>(<a class="code hl_variable" href="class_sensor.html#a3d4175b31ae3a254bd090f684324e9a3">name</a>), <a class="code hl_variable" href="class_sensor.html#afb5eb39c10fbd12a93b6c607254638ec">warningThreshold</a>(warn), <a class="code hl_variable" href="class_sensor.html#a609910c1b6e6b6161b5835030a1b3d9c">accidentThreshold</a>(acc), <a class="code hl_variable" href="class_sensor.html#a9b6ed7c3b3641f4cc92f6a2d04dca92d">unit</a>(<a class="code hl_variable" href="class_sensor.html#a9b6ed7c3b3641f4cc92f6a2d04dca92d">unit</a>) {}</div>
+</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_sensor.html#a15f180fe972349a4790d68d2029848be">   24</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_sensor.html#a15f180fe972349a4790d68d2029848be">setManualValue</a>(<span class="keywordtype">double</span> val) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <a class="code hl_variable" href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a> = val;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <a class="code hl_function" href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb">updateState</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <a class="code hl_function" href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3">updateStats</a>(<a class="code hl_variable" href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a>);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    }</div>
+</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb">   30</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb">updateState</a>() {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="class_sensor.html#a609910c1b6e6b6161b5835030a1b3d9c">accidentThreshold</a> &gt; 0 &amp;&amp; <a class="code hl_variable" href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a> &gt; <a class="code hl_variable" href="class_sensor.html#a609910c1b6e6b6161b5835030a1b3d9c">accidentThreshold</a>) <a class="code hl_variable" href="class_sensor.html#a35cd7f0c3314c989236dc195b5715d31">state</a> = <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="class_sensor.html#afb5eb39c10fbd12a93b6c607254638ec">warningThreshold</a> &gt; 0 &amp;&amp; <a class="code hl_variable" href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a> &gt; <a class="code hl_variable" href="class_sensor.html#afb5eb39c10fbd12a93b6c607254638ec">warningThreshold</a>) <a class="code hl_variable" href="class_sensor.html#a35cd7f0c3314c989236dc195b5715d31">state</a> = <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">SensorState::WARNING</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordflow">else</span> <a class="code hl_variable" href="class_sensor.html#a35cd7f0c3314c989236dc195b5715d31">state</a> = <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    }</div>
+</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3">   36</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3">updateStats</a>(<span class="keywordtype">double</span> val)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="class_sensor.html#a67c286c0fd237d5acda6a5b4b99d8aad">count</a> == 0) <a class="code hl_variable" href="class_sensor.html#a17f3907ef97a5473513dee7ab85d3562">minVal</a> = <a class="code hl_variable" href="class_sensor.html#aa191010fe482f607c6f0cc17185ef873">maxVal</a> = val;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <a class="code hl_variable" href="class_sensor.html#abd15a10a8a17125b964647553404538a">sum</a> += val; <a class="code hl_variable" href="class_sensor.html#a67c286c0fd237d5acda6a5b4b99d8aad">count</a>++;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <a class="code hl_variable" href="class_sensor.html#a17f3907ef97a5473513dee7ab85d3562">minVal</a> = min(<a class="code hl_variable" href="class_sensor.html#a17f3907ef97a5473513dee7ab85d3562">minVal</a>, val);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <a class="code hl_variable" href="class_sensor.html#aa191010fe482f607c6f0cc17185ef873">maxVal</a> = max(<a class="code hl_variable" href="class_sensor.html#aa191010fe482f607c6f0cc17185ef873">maxVal</a>, val);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    }</div>
+</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="class_sensor.html#ada517e8a8047ed0aebf0e4445038334f">   43</a></span>    wstring <a class="code hl_function" href="class_sensor.html#ada517e8a8047ed0aebf0e4445038334f">getName</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#a3d4175b31ae3a254bd090f684324e9a3">name</a>; }</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8">   44</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8">getValue</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a>; }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="class_sensor.html#a488b695fefd551794ca8afe4131a3a69">   45</a></span>    <a class="code hl_enumeration" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> <a class="code hl_function" href="class_sensor.html#a488b695fefd551794ca8afe4131a3a69">getState</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#a35cd7f0c3314c989236dc195b5715d31">state</a>; }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_sensor.html#ac4acf1c2e2c09f4582632e9cb31fb358">   46</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_sensor.html#ac4acf1c2e2c09f4582632e9cb31fb358">getAverage</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#a67c286c0fd237d5acda6a5b4b99d8aad">count</a> &gt; 0 ? <a class="code hl_variable" href="class_sensor.html#abd15a10a8a17125b964647553404538a">sum</a> / <a class="code hl_variable" href="class_sensor.html#a67c286c0fd237d5acda6a5b4b99d8aad">count</a> : 0; }</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="class_sensor.html#a23b056ba0f09bbbc4f0809e5337a954f">   47</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_sensor.html#a23b056ba0f09bbbc4f0809e5337a954f">getMin</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#a17f3907ef97a5473513dee7ab85d3562">minVal</a>; }</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_sensor.html#a5f1100a4be4362b7dd7ff0cbd848690d">   48</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_sensor.html#a5f1100a4be4362b7dd7ff0cbd848690d">getMax</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#aa191010fe482f607c6f0cc17185ef873">maxVal</a>; }</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_sensor.html#affb7079325ce9c808efcc04e92489808">   49</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_sensor.html#affb7079325ce9c808efcc04e92489808">getWarningThreshold</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#afb5eb39c10fbd12a93b6c607254638ec">warningThreshold</a>; }</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="class_sensor.html#a85220bcfdceef6bfa0940a2400f99b37">   50</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_sensor.html#a85220bcfdceef6bfa0940a2400f99b37">getAccidentThreshold</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sensor.html#a609910c1b6e6b6161b5835030a1b3d9c">accidentThreshold</a>; }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    wstring <a class="code hl_variable" href="class_sensor.html#a3d4175b31ae3a254bd090f684324e9a3">name</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sensor.html#afb5eb39c10fbd12a93b6c607254638ec">warningThreshold</a>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sensor.html#a609910c1b6e6b6161b5835030a1b3d9c">accidentThreshold</a>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    wstring <a class="code hl_variable" href="class_sensor.html#a9b6ed7c3b3641f4cc92f6a2d04dca92d">unit</a>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a> = 0.0;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_enumeration" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> <a class="code hl_variable" href="class_sensor.html#a35cd7f0c3314c989236dc195b5715d31">state</a> = <a class="code hl_enumvalue" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keyword">mutable</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sensor.html#abd15a10a8a17125b964647553404538a">sum</a> = 0.0;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">mutable</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="class_sensor.html#a67c286c0fd237d5acda6a5b4b99d8aad">count</a> = 0;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">mutable</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sensor.html#a17f3907ef97a5473513dee7ab85d3562">minVal</a> = 0.0;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">mutable</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sensor.html#aa191010fe482f607c6f0cc17185ef873">maxVal</a> = 0.0;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>};</div>
+<div class="ttc" id="a_file_name_8cpp_html_a4e26684045a9059b9df2181c65cf2a00"><div class="ttname"><a href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></div><div class="ttdeci">SensorState</div><div class="ttdef"><b>定义</b> FileName.cpp:79</div></div>
+<div class="ttc" id="a_file_name_8cpp_html_a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b"><div class="ttname"><a href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">SensorState::WARNING</a></div><div class="ttdeci">@ WARNING</div><div class="ttdef"><b>定义</b> FileName.cpp:79</div></div>
+<div class="ttc" id="a_file_name_8cpp_html_a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051"><div class="ttname"><a href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a></div><div class="ttdeci">@ NORMAL</div><div class="ttdef"><b>定义</b> FileName.cpp:79</div></div>
+<div class="ttc" id="a_file_name_8cpp_html_a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256"><div class="ttname"><a href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a></div><div class="ttdeci">@ ACCIDENT</div><div class="ttdef"><b>定义</b> FileName.cpp:79</div></div>
+<div class="ttc" id="a_sensor_8h_html_a4e26684045a9059b9df2181c65cf2a00"><div class="ttname"><a href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></div><div class="ttdeci">SensorState</div><div class="ttdef"><b>定义</b> Sensor.h:10</div></div>
+<div class="ttc" id="aclass_data_strategy_html"><div class="ttname"><a href="class_data_strategy.html">DataStrategy</a></div><div class="ttdef"><b>定义</b> FileName.cpp:62</div></div>
+<div class="ttc" id="aclass_data_strategy_html_a53450587ba64b12f6db5b9ce0d358be2"><div class="ttname"><a href="class_data_strategy.html#a53450587ba64b12f6db5b9ce0d358be2">DataStrategy::getValue</a></div><div class="ttdeci">virtual double getValue()=0</div></div>
+<div class="ttc" id="aclass_sensor_html"><div class="ttname"><a href="class_sensor.html">Sensor</a></div><div class="ttdef"><b>定义</b> FileName.cpp:82</div></div>
+<div class="ttc" id="aclass_sensor_html_a15f180fe972349a4790d68d2029848be"><div class="ttname"><a href="class_sensor.html#a15f180fe972349a4790d68d2029848be">Sensor::setManualValue</a></div><div class="ttdeci">void setManualValue(double val)</div><div class="ttdef"><b>定义</b> Sensor.h:24</div></div>
+<div class="ttc" id="aclass_sensor_html_a17f3907ef97a5473513dee7ab85d3562"><div class="ttname"><a href="class_sensor.html#a17f3907ef97a5473513dee7ab85d3562">Sensor::minVal</a></div><div class="ttdeci">double minVal</div><div class="ttdef"><b>定义</b> FileName.cpp:141</div></div>
+<div class="ttc" id="aclass_sensor_html_a198a671dfb2f14c574e6253b6a60d8b8"><div class="ttname"><a href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8">Sensor::getValue</a></div><div class="ttdeci">double getValue() const</div><div class="ttdef"><b>定义</b> Sensor.h:44</div></div>
+<div class="ttc" id="aclass_sensor_html_a23b056ba0f09bbbc4f0809e5337a954f"><div class="ttname"><a href="class_sensor.html#a23b056ba0f09bbbc4f0809e5337a954f">Sensor::getMin</a></div><div class="ttdeci">double getMin() const</div><div class="ttdef"><b>定义</b> Sensor.h:47</div></div>
+<div class="ttc" id="aclass_sensor_html_a35cd7f0c3314c989236dc195b5715d31"><div class="ttname"><a href="class_sensor.html#a35cd7f0c3314c989236dc195b5715d31">Sensor::state</a></div><div class="ttdeci">SensorState state</div><div class="ttdef"><b>定义</b> FileName.cpp:136</div></div>
+<div class="ttc" id="aclass_sensor_html_a3a1c298314f7cb6993228d28f4f9a5d0"><div class="ttname"><a href="class_sensor.html#a3a1c298314f7cb6993228d28f4f9a5d0">Sensor::currentValue</a></div><div class="ttdeci">double currentValue</div><div class="ttdef"><b>定义</b> FileName.cpp:135</div></div>
+<div class="ttc" id="aclass_sensor_html_a3b5ace7b1e67294e974b4c51cab921fb"><div class="ttname"><a href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb">Sensor::updateState</a></div><div class="ttdeci">void updateState()</div><div class="ttdef"><b>定义</b> FileName.cpp:104</div></div>
+<div class="ttc" id="aclass_sensor_html_a3d4175b31ae3a254bd090f684324e9a3"><div class="ttname"><a href="class_sensor.html#a3d4175b31ae3a254bd090f684324e9a3">Sensor::name</a></div><div class="ttdeci">wstring name</div><div class="ttdef"><b>定义</b> FileName.cpp:131</div></div>
+<div class="ttc" id="aclass_sensor_html_a3ead507d235dedbeab5f4fb067a70c77"><div class="ttname"><a href="class_sensor.html#a3ead507d235dedbeab5f4fb067a70c77">Sensor::Sensor</a></div><div class="ttdeci">Sensor(const wstring &amp;name, double warn, double acc, const wstring &amp;unit)</div><div class="ttdef"><b>定义</b> Sensor.h:21</div></div>
+<div class="ttc" id="aclass_sensor_html_a488b695fefd551794ca8afe4131a3a69"><div class="ttname"><a href="class_sensor.html#a488b695fefd551794ca8afe4131a3a69">Sensor::getState</a></div><div class="ttdeci">SensorState getState() const</div><div class="ttdef"><b>定义</b> Sensor.h:45</div></div>
+<div class="ttc" id="aclass_sensor_html_a5f1100a4be4362b7dd7ff0cbd848690d"><div class="ttname"><a href="class_sensor.html#a5f1100a4be4362b7dd7ff0cbd848690d">Sensor::getMax</a></div><div class="ttdeci">double getMax() const</div><div class="ttdef"><b>定义</b> Sensor.h:48</div></div>
+<div class="ttc" id="aclass_sensor_html_a609910c1b6e6b6161b5835030a1b3d9c"><div class="ttname"><a href="class_sensor.html#a609910c1b6e6b6161b5835030a1b3d9c">Sensor::accidentThreshold</a></div><div class="ttdeci">double accidentThreshold</div><div class="ttdef"><b>定义</b> FileName.cpp:133</div></div>
+<div class="ttc" id="aclass_sensor_html_a67c286c0fd237d5acda6a5b4b99d8aad"><div class="ttname"><a href="class_sensor.html#a67c286c0fd237d5acda6a5b4b99d8aad">Sensor::count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>定义</b> FileName.cpp:140</div></div>
+<div class="ttc" id="aclass_sensor_html_a85220bcfdceef6bfa0940a2400f99b37"><div class="ttname"><a href="class_sensor.html#a85220bcfdceef6bfa0940a2400f99b37">Sensor::getAccidentThreshold</a></div><div class="ttdeci">double getAccidentThreshold() const</div><div class="ttdef"><b>定义</b> Sensor.h:50</div></div>
+<div class="ttc" id="aclass_sensor_html_a9b6ed7c3b3641f4cc92f6a2d04dca92d"><div class="ttname"><a href="class_sensor.html#a9b6ed7c3b3641f4cc92f6a2d04dca92d">Sensor::unit</a></div><div class="ttdeci">wstring unit</div><div class="ttdef"><b>定义</b> FileName.cpp:134</div></div>
+<div class="ttc" id="aclass_sensor_html_aa191010fe482f607c6f0cc17185ef873"><div class="ttname"><a href="class_sensor.html#aa191010fe482f607c6f0cc17185ef873">Sensor::maxVal</a></div><div class="ttdeci">double maxVal</div><div class="ttdef"><b>定义</b> FileName.cpp:142</div></div>
+<div class="ttc" id="aclass_sensor_html_aa57484c21690ec844b1eb02dc4ad7fd3"><div class="ttname"><a href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3">Sensor::updateStats</a></div><div class="ttdeci">void updateStats(double val) const</div><div class="ttdef"><b>定义</b> FileName.cpp:113</div></div>
+<div class="ttc" id="aclass_sensor_html_abd15a10a8a17125b964647553404538a"><div class="ttname"><a href="class_sensor.html#abd15a10a8a17125b964647553404538a">Sensor::sum</a></div><div class="ttdeci">double sum</div><div class="ttdef"><b>定义</b> FileName.cpp:139</div></div>
+<div class="ttc" id="aclass_sensor_html_ac4acf1c2e2c09f4582632e9cb31fb358"><div class="ttname"><a href="class_sensor.html#ac4acf1c2e2c09f4582632e9cb31fb358">Sensor::getAverage</a></div><div class="ttdeci">double getAverage() const</div><div class="ttdef"><b>定义</b> Sensor.h:46</div></div>
+<div class="ttc" id="aclass_sensor_html_ada517e8a8047ed0aebf0e4445038334f"><div class="ttname"><a href="class_sensor.html#ada517e8a8047ed0aebf0e4445038334f">Sensor::getName</a></div><div class="ttdeci">wstring getName() const</div><div class="ttdef"><b>定义</b> Sensor.h:43</div></div>
+<div class="ttc" id="aclass_sensor_html_afb5eb39c10fbd12a93b6c607254638ec"><div class="ttname"><a href="class_sensor.html#afb5eb39c10fbd12a93b6c607254638ec">Sensor::warningThreshold</a></div><div class="ttdeci">double warningThreshold</div><div class="ttdef"><b>定义</b> FileName.cpp:132</div></div>
+<div class="ttc" id="aclass_sensor_html_affb7079325ce9c808efcc04e92489808"><div class="ttname"><a href="class_sensor.html#affb7079325ce9c808efcc04e92489808">Sensor::getWarningThreshold</a></div><div class="ttdeci">double getWarningThreshold() const</div><div class="ttdef"><b>定义</b> Sensor.h:49</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_9f450b30684b2daaeb643663bbff853f.html">homework</a></li><li class="navelem"><a href="_sensor_8h.html">Sensor.h</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
