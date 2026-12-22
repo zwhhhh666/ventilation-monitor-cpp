@@ -1,0 +1,20 @@
+# Auto-generated config
+PROJECT_NAME     = Ventilation Monitor
+OUTPUT_DIRECTORY = docs
+OUTPUT_LANGUAGE  = Chinese
+INPUT            = homework
+RECURSIVE        = YES
+FILE_PATTERNS    = *.cpp *.h *.hpp
+EXTRACT_ALL      = YES
+EXTRACT_PRIVATE  = YES
+EXTRACT_STATIC   = YES
+HAVE_DOT         = YES
+DOT_PATH         = C:/Program Files/Graphviz/bin
+CLASS_GRAPH      = YES
+CALL_GRAPH       = YES
+GENERATE_HTML    = YES
+GENERATE_LATEX   = NO
+QUIET            = YES
+WARNINGS         = NO
+WARN_IF_UNDOCUMENTED = NO
+EXCLUDE_PATTERNS = */packages/* */x64/* */build/*

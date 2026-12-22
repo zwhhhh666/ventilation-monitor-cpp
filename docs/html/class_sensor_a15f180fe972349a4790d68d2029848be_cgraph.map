@@ -1,0 +1,7 @@
+<map id="Sensor::setManualValue" name="Sensor::setManualValue">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,168,57"/>
+<area shape="rect" id="Node000002" href="$class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb" title=" " alt="" coords="216,5,356,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,31,203,29,198,30,168,36"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3" title=" " alt="" coords="216,56,356,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,52,203,58,198,59,168,57"/>
+</map>

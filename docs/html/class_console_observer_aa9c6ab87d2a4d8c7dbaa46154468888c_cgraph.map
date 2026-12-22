@@ -1,0 +1,11 @@
+<map id="ConsoleObserver::update" name="ConsoleObserver::update">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,175,108"/>
+<area shape="rect" id="Node000002" href="$class_sensor.html#ada517e8a8047ed0aebf0e4445038334f" title=" " alt="" coords="223,5,346,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,78,236,36,232,40,128,83"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#a488b695fefd551794ca8afe4131a3a69" title=" " alt="" coords="225,56,344,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,81,212,78,207,80,176,86"/>
+<area shape="rect" id="Node000004" href="$class_sensor.html#a6428a2ab865bac9ebd9465db725ccefa" title=" " alt="" coords="228,107,340,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="175,103,215,110,210,111,175,108"/>
+<area shape="rect" id="Node000005" href="$class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8" title=" " alt="" coords="224,157,344,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="127,106,236,150,232,153,126,111"/>
+</map>
