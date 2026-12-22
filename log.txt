@@ -1,0 +1,40 @@
+[2026-12-22 00:05:55] ===== 程序启动 / Запуск программы =====
+[2026-12-22 00:06:00] [ALARM / ТРЕВОГА] SupplyAirTemp value / значение 69.000000 exceeds threshold / превышает порог!
+[2026-12-22 00:06:00] SupplyAirTemp: 69.000000 C State: 1
+[2026-12-22 00:06:00] Humidity: 7.000000 % State: 0
+[2026-12-22 00:06:00] FilterDiff: 24.000000 Pa State: 0
+[2026-12-22 00:06:00] FanSpeed: 34.000000 rpm State: 0
+[2026-12-22 00:06:00] HeaterTemp: 29.000000 C State: 0
+[2026-12-22 00:06:00] [ALARM / ТРЕВОГА] SupplyAirTemp value / значение 74.000000 exceeds threshold / превышает порог!
+[2026-12-22 00:06:00] SupplyAirTemp: 74.000000 C State: 1
+[2026-12-22 00:06:00] Humidity: 32.000000 % State: 0
+[2026-12-22 00:06:00] FilterDiff: 97.000000 Pa State: 0
+[2026-12-22 00:06:00] FanSpeed: 73.000000 rpm State: 0
+[2026-12-22 00:06:00] HeaterTemp: 58.000000 C State: 0
+[2026-12-22 00:06:00] [ALARM / ТРЕВОГА] SupplyAirTemp value / значение 61.000000 exceeds threshold / превышает порог!
+[2026-12-22 00:06:00] SupplyAirTemp: 61.000000 C State: 1
+[2026-12-22 00:06:00] Humidity: 50.000000 % State: 0
+[2026-12-22 00:06:00] FilterDiff: 94.000000 Pa State: 0
+[2026-12-22 00:06:00] FanSpeed: 87.000000 rpm State: 0
+[2026-12-22 00:06:00] HeaterTemp: 10.000000 C State: 0
+[2026-12-22 00:06:03] ===== 程序退�?/ Завершение программы =====
+[2026-12-22 00:22:01] ===== 程序启动 / Запуск программы =====
+[2026-12-22 00:22:06] SupplyAirTemp: 24.000000 C State: 0
+[2026-12-22 00:22:06] Humidity: 12.000000 % State: 0
+[2026-12-22 00:22:06] FilterDiff: 45.000000 Pa State: 0
+[2026-12-22 00:22:06] FanSpeed: 15.000000 rpm State: 0
+[2026-12-22 00:22:06] HeaterTemp: 36.000000 C State: 0
+[2026-12-22 00:22:06] SupplyAirTemp: 7.000000 C State: 0
+[2026-12-22 00:22:06] [ALARM / ТРЕВОГА] Humidity value / значение 72.000000 exceeds threshold / превышает порог!
+[2026-12-22 00:22:06] Humidity: 72.000000 % State: 1
+[2026-12-22 00:22:06] FilterDiff: 98.000000 Pa State: 0
+[2026-12-22 00:22:06] FanSpeed: 54.000000 rpm State: 0
+[2026-12-22 00:22:06] HeaterTemp: 32.000000 C State: 0
+[2026-12-22 00:22:06] SupplyAirTemp: 56.000000 C State: 0
+[2026-12-22 00:22:06] Humidity: 31.000000 % State: 0
+[2026-12-22 00:22:06] FilterDiff: 12.000000 Pa State: 0
+[2026-12-22 00:22:06] FanSpeed: 54.000000 rpm State: 0
+[2026-12-22 00:22:06] [ALARM / ТРЕВОГА] HeaterTemp value / значение 99.000000 exceeds threshold / превышает порог!
+[2026-12-22 00:22:06] HeaterTemp: 99.000000 C State: 2
+[2026-12-22 00:22:16] HeaterTemp: 55.000000 C State: 0
+[2026-12-22 00:22:22] ===== 程序退�?/ Завершение программы =====
