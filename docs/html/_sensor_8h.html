@@ -111,21 +111,58 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_sensor_8h.htm
   <div class="headertitle"><div class="title">Sensor.h 文件参考</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;string&gt;</code><br />
+<div class="textblock"><code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;ctime&gt;</code><br />
+<code>#include &lt;filesystem&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;numeric&gt;</code><br />
+<code>#include &lt;sstream&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
-<code>#include &lt;algorithm&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Sensor.h 的引用(Include)关系图:</div>
 <div class="dyncontent">
 <div class="center"><img src="_sensor_8h__incl.png" border="0" usemap="#ahomework_2_sensor_8h" loading="lazy" alt=""/></div>
 <map name="ahomework_2_sensor_8h" id="ahomework_2_sensor_8h">
-<area shape="rect" title=" " alt="" coords="43,5,181,32"/>
-<area shape="rect" title=" " alt="" coords="5,80,59,107"/>
-<area shape="poly" title=" " alt="" coords="101,32,59,72,55,68,96,33"/>
-<area shape="rect" title=" " alt="" coords="83,80,141,107"/>
-<area shape="poly" title=" " alt="" coords="114,31,114,65,110,63,110,35"/>
-<area shape="rect" title=" " alt="" coords="164,80,238,107"/>
-<area shape="poly" title=" " alt="" coords="128,30,177,70,171,70,127,35"/>
+<area shape="rect" title=" " alt="" coords="475,5,612,32"/>
+<area shape="rect" title=" " alt="" coords="5,80,80,107"/>
+<area shape="poly" title=" " alt="" coords="472,27,306,49,96,82,95,77,306,44,477,26"/>
+<area shape="rect" title=" " alt="" coords="104,80,157,107"/>
+<area shape="poly" title=" " alt="" coords="472,29,339,50,173,82,172,77,338,45,477,28"/>
+<area shape="rect" title=" " alt="" coords="182,80,263,107"/>
+<area shape="poly" title=" " alt="" coords="489,33,279,82,278,77,484,33"/>
+<area shape="rect" title=" " alt="" coords="287,80,352,107"/>
+<area shape="poly" title=" " alt="" coords="507,32,368,79,366,74,502,33"/>
+<area shape="rect" title=" " alt="" coords="376,80,442,107"/>
+<area shape="poly" title=" " alt="" coords="523,32,447,75,445,70,518,33"/>
+<area shape="rect" title=" " alt="" coords="467,80,538,107"/>
+<area shape="poly" title=" " alt="" coords="539,31,519,69,515,64,534,34"/>
+<area shape="rect" title=" " alt="" coords="562,80,608,107"/>
+<area shape="poly" title=" " alt="" coords="552,30,573,68,568,66,550,35"/>
+<area shape="rect" title=" " alt="" coords="632,80,701,107"/>
+<area shape="poly" title=" " alt="" coords="566,30,634,72,629,71,564,35"/>
+<area shape="rect" title=" " alt="" coords="725,80,792,107"/>
+<area shape="poly" title=" " alt="" coords="582,30,713,76,708,76,581,35"/>
+<area shape="rect" title=" " alt="" coords="816,80,885,107"/>
+<area shape="poly" title=" " alt="" coords="601,30,804,79,798,79,600,35"/>
+<area shape="rect" title=" " alt="" coords="909,80,962,107"/>
+<area shape="poly" title=" " alt="" coords="613,26,740,46,897,80,891,80,739,51,613,32"/>
+<area shape="rect" title=" " alt="" coords="987,80,1044,107"/>
+<area shape="poly" title=" " alt="" coords="613,24,773,43,975,80,969,80,773,48,613,29"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+此图展示该文件被哪些文件直接或间接地引用了:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h__dep__incl.png" border="0" usemap="#ahomework_2_sensor_8hdep" loading="lazy" alt=""/></div>
+<map name="ahomework_2_sensor_8hdep" id="ahomework_2_sensor_8hdep">
+<area shape="rect" title=" " alt="" coords="20,5,157,32"/>
+<area shape="rect" href="_file_name_8cpp.html" title=" " alt="" coords="5,80,172,107"/>
+<area shape="poly" title=" " alt="" coords="90,46,91,81,86,79,87,50"/>
 </map>
 </div>
 </div>
@@ -134,20 +171,37 @@ Sensor.h 的引用(Include)关系图:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 类</h2></td></tr>
 <tr class="memitem:DataStrategy" id="r_DataStrategy"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_data_strategy.html">DataStrategy</a></td></tr>
+<tr class="memitem:RandomStrategy" id="r_RandomStrategy"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_random_strategy.html">RandomStrategy</a></td></tr>
+<tr class="memitem:LogFileStrategy" id="r_LogFileStrategy"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_log_file_strategy.html">LogFileStrategy</a></td></tr>
+<tr class="memitem:Observer" id="r_Observer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_observer.html">Observer</a></td></tr>
 <tr class="memitem:Sensor" id="r_Sensor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_sensor.html">Sensor</a></td></tr>
+<tr class="memitem:Logger" id="r_Logger"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_logger.html">Logger</a></td></tr>
+<tr class="memitem:ConsoleObserver" id="r_ConsoleObserver"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_console_observer.html">ConsoleObserver</a></td></tr>
+<tr class="memitem:FileObserver" id="r_FileObserver"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_file_observer.html">FileObserver</a></td></tr>
+<tr class="memitem:SensorConfig" id="r_SensorConfig"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sensor_config.html">SensorConfig</a></td></tr>
+<tr class="memitem:AppConfig" id="r_AppConfig"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_app_config.html">AppConfig</a></td></tr>
+<tr class="memitem:ConfigLoader" id="r_ConfigLoader"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_config_loader.html">ConfigLoader</a></td></tr>
+<tr class="memitem:VentilationMetrics" id="r_VentilationMetrics"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a></td></tr>
+<tr class="memitem:MaintenanceRecord" id="r_MaintenanceRecord"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_maintenance_record.html">MaintenanceRecord</a></td></tr>
+<tr class="memitem:MaintenanceLog" id="r_MaintenanceLog"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_maintenance_log.html">MaintenanceLog</a></td></tr>
+<tr class="memitem:SensorFactory" id="r_SensorFactory"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_sensor_factory.html">SensorFactory</a></td></tr>
+<tr class="memitem:MonitoringSystem" id="r_MonitoringSystem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_monitoring_system.html">MonitoringSystem</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 枚举</h2></td></tr>
-<tr class="memitem:a4e26684045a9059b9df2181c65cf2a00" id="r_a4e26684045a9059b9df2181c65cf2a00"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> { <br />
-&#160;&#160;<a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">NORMAL</a> = 0
+<tr class="memitem:a4e26684045a9059b9df2181c65cf2a00" id="r_a4e26684045a9059b9df2181c65cf2a00"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> { <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">NORMAL</a> = 0
 , <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">WARNING</a> = 1
 , <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">ACCIDENT</a> = 2
-, <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">NORMAL</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">WARNING</a> = 1
-, <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">ACCIDENT</a> = 2
-<br />
  }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+函数</h2></td></tr>
+<tr class="memitem:a8d1714411a12e91a76a701e581581b96" id="r_a8d1714411a12e91a76a701e581581b96"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a8d1714411a12e91a76a701e581581b96">utf8ToWide</a> (const std::string &amp;value)</td></tr>
+<tr class="memitem:a0a047f7dcc90f447c8a4ed0e66bb7ac4" id="r_a0a047f7dcc90f447c8a4ed0e66bb7ac4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a0a047f7dcc90f447c8a4ed0e66bb7ac4">wideToUtf8</a> (const std::wstring &amp;value)</td></tr>
+<tr class="memitem:aa125a1f0d177e5221583df8d73461eb2" id="r_aa125a1f0d177e5221583df8d73461eb2"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa125a1f0d177e5221583df8d73461eb2">currentTimestamp</a> ()</td></tr>
+<tr class="memitem:a22dff75cf363406620931085f8690fdb" id="r_a22dff75cf363406620931085f8690fdb"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a22dff75cf363406620931085f8690fdb">sensorStateName</a> (<a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> state)</td></tr>
+<tr class="memitem:a97930585c6aacdcffeaae160a60220c7" id="r_a97930585c6aacdcffeaae160a60220c7"><td class="memItemLeft">std::filesystem::path&#160;</td><td class="memItemRight"><a class="el" href="#a97930585c6aacdcffeaae160a60220c7">findProjectRoot</a> (const std::filesystem::path &amp;start=std::filesystem::current_path())</td></tr>
+<tr class="memitem:ac5301ee7aa095db8b86b63d0fdf3ba8f" id="r_ac5301ee7aa095db8b86b63d0fdf3ba8f"><td class="memItemLeft">std::filesystem::path&#160;</td><td class="memItemRight"><a class="el" href="#ac5301ee7aa095db8b86b63d0fdf3ba8f">resolveProjectPath</a> (const std::filesystem::path &amp;root, const std::wstring &amp;configuredPath)</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">枚举类型说明</h2>
 <a id="a4e26684045a9059b9df2181c65cf2a00" name="a4e26684045a9059b9df2181c65cf2a00"></a>
@@ -160,7 +214,7 @@ Sensor.h 的引用(Include)关系图:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">enum class <a class="el" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></td>
+          <td class="memname">enum class <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></td>
         </tr>
       </table>
   </td>
@@ -173,10 +227,216 @@ Sensor.h 的引用(Include)关系图:</div>
 <tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051" name="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051"></a>NORMAL&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b" name="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b"></a>WARNING&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256" name="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256"></a>ACCIDENT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051" name="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051"></a>NORMAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b" name="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b"></a>WARNING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256" name="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256"></a>ACCIDENT&#160;</td><td class="fielddoc"></td></tr>
 </table>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">函数说明</h2>
+<a id="aa125a1f0d177e5221583df8d73461eb2" name="aa125a1f0d177e5221583df8d73461eb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa125a1f0d177e5221583df8d73461eb2">&#9670;&#160;</a></span>currentTimestamp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string currentTimestamp </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h_aa125a1f0d177e5221583df8d73461eb2_cgraph.png" border="0" usemap="#a_sensor_8h_aa125a1f0d177e5221583df8d73461eb2_cgraph" loading="lazy" alt=""/></div>
+<map name="a_sensor_8h_aa125a1f0d177e5221583df8d73461eb2_cgraph" id="a_sensor_8h_aa125a1f0d177e5221583df8d73461eb2_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,132,56"/>
+<area shape="poly" title=" " alt="" coords="46,29,42,21,45,11,54,5,69,3,84,5,93,14,88,14,82,10,68,8,56,10,49,14,48,20,51,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a97930585c6aacdcffeaae160a60220c7" name="a97930585c6aacdcffeaae160a60220c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97930585c6aacdcffeaae160a60220c7">&#9670;&#160;</a></span>findProjectRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::filesystem::path findProjectRoot </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>start</em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::filesystem::current_path()</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h_a97930585c6aacdcffeaae160a60220c7_cgraph.png" border="0" usemap="#a_sensor_8h_a97930585c6aacdcffeaae160a60220c7_cgraph" loading="lazy" alt=""/></div>
+<map name="a_sensor_8h_a97930585c6aacdcffeaae160a60220c7_cgraph" id="a_sensor_8h_a97930585c6aacdcffeaae160a60220c7_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,117,56"/>
+<area shape="poly" title=" " alt="" coords="41,29,38,20,40,11,48,5,61,3,75,5,83,14,78,14,72,10,61,8,50,10,44,14,43,20,46,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac5301ee7aa095db8b86b63d0fdf3ba8f" name="ac5301ee7aa095db8b86b63d0fdf3ba8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5301ee7aa095db8b86b63d0fdf3ba8f">&#9670;&#160;</a></span>resolveProjectPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::filesystem::path resolveProjectPath </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>root</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>configuredPath</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h_ac5301ee7aa095db8b86b63d0fdf3ba8f_cgraph.png" border="0" usemap="#a_sensor_8h_ac5301ee7aa095db8b86b63d0fdf3ba8f_cgraph" loading="lazy" alt=""/></div>
+<map name="a_sensor_8h_ac5301ee7aa095db8b86b63d0fdf3ba8f_cgraph" id="a_sensor_8h_ac5301ee7aa095db8b86b63d0fdf3ba8f_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,137,56"/>
+<area shape="poly" title=" " alt="" coords="47,28,44,21,47,11,56,5,71,3,87,5,97,14,92,14,85,10,71,8,58,10,51,14,49,20,53,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a22dff75cf363406620931085f8690fdb" name="a22dff75cf363406620931085f8690fdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22dff75cf363406620931085f8690fdb">&#9670;&#160;</a></span>sensorStateName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring sensorStateName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h_a22dff75cf363406620931085f8690fdb_cgraph.png" border="0" usemap="#a_sensor_8h_a22dff75cf363406620931085f8690fdb_cgraph" loading="lazy" alt=""/></div>
+<map name="a_sensor_8h_a22dff75cf363406620931085f8690fdb_cgraph" id="a_sensor_8h_a22dff75cf363406620931085f8690fdb_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,132,56"/>
+<area shape="poly" title=" " alt="" coords="46,29,42,21,45,11,54,5,69,3,84,5,93,14,88,14,82,10,68,8,56,10,49,14,48,20,51,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8d1714411a12e91a76a701e581581b96" name="a8d1714411a12e91a76a701e581581b96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d1714411a12e91a76a701e581581b96">&#9670;&#160;</a></span>utf8ToWide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring utf8ToWide </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h_a8d1714411a12e91a76a701e581581b96_cgraph.png" border="0" usemap="#a_sensor_8h_a8d1714411a12e91a76a701e581581b96_cgraph" loading="lazy" alt=""/></div>
+<map name="a_sensor_8h_a8d1714411a12e91a76a701e581581b96_cgraph" id="a_sensor_8h_a8d1714411a12e91a76a701e581581b96_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,93,56"/>
+<area shape="poly" title=" " alt="" coords="33,28,32,12,38,5,49,3,60,5,67,14,62,14,58,10,49,8,41,10,37,14,38,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0a047f7dcc90f447c8a4ed0e66bb7ac4" name="a0a047f7dcc90f447c8a4ed0e66bb7ac4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a047f7dcc90f447c8a4ed0e66bb7ac4">&#9670;&#160;</a></span>wideToUtf8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string wideToUtf8 </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="_sensor_8h_a0a047f7dcc90f447c8a4ed0e66bb7ac4_cgraph.png" border="0" usemap="#a_sensor_8h_a0a047f7dcc90f447c8a4ed0e66bb7ac4_cgraph" loading="lazy" alt=""/></div>
+<map name="a_sensor_8h_a0a047f7dcc90f447c8a4ed0e66bb7ac4_cgraph" id="a_sensor_8h_a0a047f7dcc90f447c8a4ed0e66bb7ac4_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,93,56"/>
+<area shape="poly" title=" " alt="" coords="33,28,32,12,38,5,49,3,60,5,67,14,62,14,58,10,49,8,41,10,37,14,38,29"/>
+</map>
+</div>
 
 </div>
 </div>

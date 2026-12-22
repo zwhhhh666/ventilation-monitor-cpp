@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['logger_0',['Logger',['../class_logger.html',1,'']]]
+  ['fileobserver_0',['FileObserver',['../class_file_observer.html',1,'']]]
 ];

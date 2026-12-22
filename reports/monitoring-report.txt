@@ -1,0 +1,38 @@
+============================================================
+ Ventilation monitoring report / 通风监控运行报告
+ Generated / 生成时间: 2026-12-23 02:57:42
+============================================================
+
+[MODE / 运行模式]
+Control mode / 控制模式: AUTO / 自动模式
+Alarm mode / 报警状态: WARNING / 预警
+
+[AIR EXCHANGE AND RUNTIME / 换气量与设备运行时间]
+Room volume / 房间容积: 120.00 m3
+Current supply flow / 当前送风量: 1134.68 m3/h
+Current exhaust flow / 当前排风量: 1025.21 m3/h
+Supply air change rate / 送风换气次数: 9.46 1/h
+Cumulative supply volume / 累计送风量: 57.12 m3
+Cumulative exhaust volume / 累计排风量: 50.38 m3
+Average supply flow / 平均送风流量: 1142.33 m3/h
+Supply fan runtime / 送风机运行时间: 0.05 h
+Exhaust fan runtime / 排风机运行时间: 0.05 h
+Heater runtime / 加热器运行时间: 0.05 h
+Simulated interval / 累计模拟时间: 3.00 min
+
+[SENSORS / 传感器统计]
+- 排风机转速 / Обороты вытяжного вентилятора | id=exhaust_fan_speed | value=1351.41 rpm | state=0 | avg=1328.27 | min=1256.76 | max=1376.63 | integral=239088.20 | connected=yes | fault=no
+- 过滤器压差 / Перепад давления фильтра | id=filter_pressure | value=80.00 Pa | state=0 | avg=196.67 | min=80.00 | max=340.80 | integral=42401.07 | connected=yes | fault=no
+- 加热器温度 / Температура нагревателя | id=heater_temp | value=71.45 °C | state=1 | avg=71.23 | min=62.22 | max=80.01 | integral=12820.85 | connected=yes | fault=no
+- 湿度 / Влажность | id=humidity | value=53.55 % | state=0 | avg=60.27 | min=36.85 | max=90.42 | integral=10849.01 | connected=yes | fault=no
+- 送风机转速 / Обороты приточного вентилятора | id=supply_fan_speed | value=1371.07 rpm | state=0 | avg=1380.31 | min=1347.99 | max=1421.87 | integral=248456.16 | connected=yes | fault=no
+- 送风温度 / Температура притока | id=supply_temp | value=44.90 °C | state=0 | avg=33.42 | min=26.87 | max=44.90 | integral=6015.33 | connected=yes | fault=no
+
+[ACTIVE EVENTS / 当前事件]
+- 加热器温度 / Температура нагревателя: WARNING / 预警
+
+[FILTER MAINTENANCE / 过滤器维护]
+Log file / 维护日志: C:\Users\zhaoweihe\OneDrive\Desktop\c++ homework\docs/filter-maintenance-log.csv
+Records / 记录数量: 1
+- 2026-12-23 02:57:42 filter_pressure FILTER_REPLACED pressure=209.22 Pa note=Operator registered filter replacement.
+============================================================

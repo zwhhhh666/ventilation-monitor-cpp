@@ -1,0 +1,17 @@
+<map id="MonitoringSystem::setHeaterFault" name="MonitoringSystem::setHeaterFault">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,48,197,91"/>
+<area shape="rect" id="Node000002" href="$class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="245,5,427,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,46,258,35,253,37,198,51"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#afe5100fee26df3c48a2be7a0cf8916c6" title=" " alt="" coords="260,56,412,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,67,247,68,242,70,198,72"/>
+<area shape="rect" id="Node000006" href="$class_sensor.html#a99e504600739b688ec13b25fd1f4df14" title=" " alt="" coords="277,107,394,133"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="197,87,265,104,260,105,197,93"/>
+<area shape="rect" id="Node000004" href="$class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="481,107,631,133"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="397,81,483,102,478,103,397,86"/>
+<area shape="rect" id="Node000005" href="$class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="475,56,637,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="412,67,462,69,457,70,412,72"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="395,117,468,120,462,120,395,123"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="394,104,478,87,483,86,396,109"/>
+<area shape="rect" id="Node000007" href="$class_sensor.html#ae523da1b27dc8c69ad143a5f70ff81a6" title=" " alt="" coords="491,157,621,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="395,131,483,153,478,153,395,136"/>
+</map>

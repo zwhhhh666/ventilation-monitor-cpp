@@ -126,54 +126,72 @@ Sensor 的协作图:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
-<tr class="memitem:a3ead507d235dedbeab5f4fb067a70c77" id="r_a3ead507d235dedbeab5f4fb067a70c77"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3ead507d235dedbeab5f4fb067a70c77">Sensor</a> (const wstring &amp;name, double warn, double acc, const wstring &amp;unit)</td></tr>
-<tr class="memitem:ab41db9d2a8dbbaac299e20f26cf71899" id="r_ab41db9d2a8dbbaac299e20f26cf71899"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab41db9d2a8dbbaac299e20f26cf71899">setStrategy</a> (<a class="el" href="class_data_strategy.html">DataStrategy</a> *strat)</td></tr>
-<tr class="memitem:a3a8ff73ef90816e7baa534e5c5a8fcdc" id="r_a3a8ff73ef90816e7baa534e5c5a8fcdc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3a8ff73ef90816e7baa534e5c5a8fcdc">generateValue</a> ()</td></tr>
-<tr class="memitem:a15f180fe972349a4790d68d2029848be" id="r_a15f180fe972349a4790d68d2029848be"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a15f180fe972349a4790d68d2029848be">setManualValue</a> (double val)</td></tr>
+<tr class="memitem:a718cc528786fea9969420d28f6ce59e1" id="r_a718cc528786fea9969420d28f6ce59e1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a718cc528786fea9969420d28f6ce59e1">Sensor</a> (const std::wstring &amp;name, double warningThreshold, double accidentThreshold, const std::wstring &amp;unit, std::wstring id=L&quot;&quot;)</td></tr>
+<tr class="memitem:a1754aefdd7c7533e4f6485a3184c44b4" id="r_a1754aefdd7c7533e4f6485a3184c44b4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1754aefdd7c7533e4f6485a3184c44b4">~Sensor</a> ()=default</td></tr>
+<tr class="memitem:a8cb397c05c0a4e1ec0bf850e4956053f" id="r_a8cb397c05c0a4e1ec0bf850e4956053f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8cb397c05c0a4e1ec0bf850e4956053f">setStrategy</a> (<a class="el" href="class_data_strategy.html">DataStrategy</a> *strategy)</td></tr>
+<tr class="memitem:a041306171fc3810e65eb1f784e49fb2e" id="r_a041306171fc3810e65eb1f784e49fb2e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a041306171fc3810e65eb1f784e49fb2e">setOwnedStrategy</a> (std::unique_ptr&lt; <a class="el" href="class_data_strategy.html">DataStrategy</a> &gt; strategy)</td></tr>
+<tr class="memitem:ac519ac423e5e2aa3d15676c2cb060a8e" id="r_ac519ac423e5e2aa3d15676c2cb060a8e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac519ac423e5e2aa3d15676c2cb060a8e">addObserver</a> (<a class="el" href="class_observer.html">Observer</a> *observer)</td></tr>
+<tr class="memitem:a847cc24e319021e6ea724456b67d5d68" id="r_a847cc24e319021e6ea724456b67d5d68"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a847cc24e319021e6ea724456b67d5d68">generateValue</a> (double dtSeconds=0.0)</td></tr>
+<tr class="memitem:a96eee648f0c6b5877937f69a0fedb05c" id="r_a96eee648f0c6b5877937f69a0fedb05c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a96eee648f0c6b5877937f69a0fedb05c">setManualValue</a> (double value)</td></tr>
+<tr class="memitem:a5b8cd80a4e029a6f3ca135c0fea39ddb" id="r_a5b8cd80a4e029a6f3ca135c0fea39ddb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b8cd80a4e029a6f3ca135c0fea39ddb">recordReading</a> (double value, double dtSeconds=0.0)</td></tr>
 <tr class="memitem:a3b5ace7b1e67294e974b4c51cab921fb" id="r_a3b5ace7b1e67294e974b4c51cab921fb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b5ace7b1e67294e974b4c51cab921fb">updateState</a> ()</td></tr>
-<tr class="memitem:a26f6e1b8da5d25c263c344194b33f8ed" id="r_a26f6e1b8da5d25c263c344194b33f8ed"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a26f6e1b8da5d25c263c344194b33f8ed">addObserver</a> (<a class="el" href="class_observer.html">Observer</a> *obs)</td></tr>
+<tr class="memitem:a70cfeb919d6b7b60e91c65a9436b5de1" id="r_a70cfeb919d6b7b60e91c65a9436b5de1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70cfeb919d6b7b60e91c65a9436b5de1">updateStats</a> (double value) const</td></tr>
+<tr class="memitem:ab05cac1f457be2c3c45bb8111e116c03" id="r_ab05cac1f457be2c3c45bb8111e116c03"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab05cac1f457be2c3c45bb8111e116c03">integrate</a> (double value, double dtSeconds)</td></tr>
+<tr class="memitem:a49de302581e9abc2d25e154ac7da80e4" id="r_a49de302581e9abc2d25e154ac7da80e4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a49de302581e9abc2d25e154ac7da80e4">resetStatistics</a> ()</td></tr>
+<tr class="memitem:afe5100fee26df3c48a2be7a0cf8916c6" id="r_afe5100fee26df3c48a2be7a0cf8916c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afe5100fee26df3c48a2be7a0cf8916c6">setConnected</a> (bool connected, bool critical=false)</td></tr>
+<tr class="memitem:a99e504600739b688ec13b25fd1f4df14" id="r_a99e504600739b688ec13b25fd1f4df14"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a99e504600739b688ec13b25fd1f4df14">setFault</a> (bool active, <a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> severity=<a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a>, const std::wstring &amp;reason=L&quot;&quot;)</td></tr>
+<tr class="memitem:ae523da1b27dc8c69ad143a5f70ff81a6" id="r_ae523da1b27dc8c69ad143a5f70ff81a6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae523da1b27dc8c69ad143a5f70ff81a6">applyFault</a> (bool active, <a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> severity=<a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a>, const std::wstring &amp;reason=L&quot;&quot;)</td></tr>
+<tr class="memitem:a8668b96ecd8e854c6208dd8acdaa7b86" id="r_a8668b96ecd8e854c6208dd8acdaa7b86"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8668b96ecd8e854c6208dd8acdaa7b86">clearFault</a> ()</td></tr>
 <tr class="memitem:aefb17ecd2f7b8d2dc3b411bf4923e28e" id="r_aefb17ecd2f7b8d2dc3b411bf4923e28e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aefb17ecd2f7b8d2dc3b411bf4923e28e">notifyObservers</a> ()</td></tr>
-<tr class="memitem:aa57484c21690ec844b1eb02dc4ad7fd3" id="r_aa57484c21690ec844b1eb02dc4ad7fd3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa57484c21690ec844b1eb02dc4ad7fd3">updateStats</a> (double val) const</td></tr>
-<tr class="memitem:ada517e8a8047ed0aebf0e4445038334f" id="r_ada517e8a8047ed0aebf0e4445038334f"><td class="memItemLeft">wstring&#160;</td><td class="memItemRight"><a class="el" href="#ada517e8a8047ed0aebf0e4445038334f">getName</a> () const</td></tr>
-<tr class="memitem:a198a671dfb2f14c574e6253b6a60d8b8" id="r_a198a671dfb2f14c574e6253b6a60d8b8"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a198a671dfb2f14c574e6253b6a60d8b8">getValue</a> () const</td></tr>
-<tr class="memitem:a6428a2ab865bac9ebd9465db725ccefa" id="r_a6428a2ab865bac9ebd9465db725ccefa"><td class="memItemLeft">wstring&#160;</td><td class="memItemRight"><a class="el" href="#a6428a2ab865bac9ebd9465db725ccefa">getUnit</a> () const</td></tr>
-<tr class="memitem:a488b695fefd551794ca8afe4131a3a69" id="r_a488b695fefd551794ca8afe4131a3a69"><td class="memItemLeft"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a488b695fefd551794ca8afe4131a3a69">getState</a> () const</td></tr>
-<tr class="memitem:ac4acf1c2e2c09f4582632e9cb31fb358" id="r_ac4acf1c2e2c09f4582632e9cb31fb358"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac4acf1c2e2c09f4582632e9cb31fb358">getAverage</a> () const</td></tr>
-<tr class="memitem:a23b056ba0f09bbbc4f0809e5337a954f" id="r_a23b056ba0f09bbbc4f0809e5337a954f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a23b056ba0f09bbbc4f0809e5337a954f">getMin</a> () const</td></tr>
-<tr class="memitem:a5f1100a4be4362b7dd7ff0cbd848690d" id="r_a5f1100a4be4362b7dd7ff0cbd848690d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a5f1100a4be4362b7dd7ff0cbd848690d">getMax</a> () const</td></tr>
-<tr class="memitem:affb7079325ce9c808efcc04e92489808" id="r_affb7079325ce9c808efcc04e92489808"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#affb7079325ce9c808efcc04e92489808">getWarningThreshold</a> () const</td></tr>
-<tr class="memitem:a85220bcfdceef6bfa0940a2400f99b37" id="r_a85220bcfdceef6bfa0940a2400f99b37"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a85220bcfdceef6bfa0940a2400f99b37">getAccidentThreshold</a> () const</td></tr>
-<tr class="memitem:a3ead507d235dedbeab5f4fb067a70c77" id="r_a3ead507d235dedbeab5f4fb067a70c77"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3ead507d235dedbeab5f4fb067a70c77">Sensor</a> (const wstring &amp;name, double warn, double acc, const wstring &amp;unit)</td></tr>
-<tr class="memitem:a15f180fe972349a4790d68d2029848be" id="r_a15f180fe972349a4790d68d2029848be"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a15f180fe972349a4790d68d2029848be">setManualValue</a> (double val)</td></tr>
-<tr class="memitem:a3b5ace7b1e67294e974b4c51cab921fb" id="r_a3b5ace7b1e67294e974b4c51cab921fb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b5ace7b1e67294e974b4c51cab921fb">updateState</a> ()</td></tr>
-<tr class="memitem:aa57484c21690ec844b1eb02dc4ad7fd3" id="r_aa57484c21690ec844b1eb02dc4ad7fd3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa57484c21690ec844b1eb02dc4ad7fd3">updateStats</a> (double val) const</td></tr>
-<tr class="memitem:ada517e8a8047ed0aebf0e4445038334f" id="r_ada517e8a8047ed0aebf0e4445038334f"><td class="memItemLeft">wstring&#160;</td><td class="memItemRight"><a class="el" href="#ada517e8a8047ed0aebf0e4445038334f">getName</a> () const</td></tr>
+<tr class="memitem:a2d12428981cdb6a09a76f3a3b302a96c" id="r_a2d12428981cdb6a09a76f3a3b302a96c"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a2d12428981cdb6a09a76f3a3b302a96c">getId</a> () const</td></tr>
+<tr class="memitem:ab8dcee9826f02076fb11b5b2b2822c76" id="r_ab8dcee9826f02076fb11b5b2b2822c76"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ab8dcee9826f02076fb11b5b2b2822c76">getUtf8Id</a> () const</td></tr>
+<tr class="memitem:a9fefb0396c411763d0855960315915cc" id="r_a9fefb0396c411763d0855960315915cc"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a9fefb0396c411763d0855960315915cc">getName</a> () const</td></tr>
+<tr class="memitem:aae722fb7088be180ca9fb267c24082c4" id="r_aae722fb7088be180ca9fb267c24082c4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aae722fb7088be180ca9fb267c24082c4">getUtf8Name</a> () const</td></tr>
+<tr class="memitem:a0bb744b2a9ce150af384d61262ee6f6c" id="r_a0bb744b2a9ce150af384d61262ee6f6c"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a0bb744b2a9ce150af384d61262ee6f6c">getUnit</a> () const</td></tr>
+<tr class="memitem:a27bff1edac816c962c696f1b4ad1f82e" id="r_a27bff1edac816c962c696f1b4ad1f82e"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a27bff1edac816c962c696f1b4ad1f82e">getUtf8Unit</a> () const</td></tr>
 <tr class="memitem:a198a671dfb2f14c574e6253b6a60d8b8" id="r_a198a671dfb2f14c574e6253b6a60d8b8"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a198a671dfb2f14c574e6253b6a60d8b8">getValue</a> () const</td></tr>
 <tr class="memitem:a488b695fefd551794ca8afe4131a3a69" id="r_a488b695fefd551794ca8afe4131a3a69"><td class="memItemLeft"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a488b695fefd551794ca8afe4131a3a69">getState</a> () const</td></tr>
 <tr class="memitem:ac4acf1c2e2c09f4582632e9cb31fb358" id="r_ac4acf1c2e2c09f4582632e9cb31fb358"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac4acf1c2e2c09f4582632e9cb31fb358">getAverage</a> () const</td></tr>
 <tr class="memitem:a23b056ba0f09bbbc4f0809e5337a954f" id="r_a23b056ba0f09bbbc4f0809e5337a954f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a23b056ba0f09bbbc4f0809e5337a954f">getMin</a> () const</td></tr>
 <tr class="memitem:a5f1100a4be4362b7dd7ff0cbd848690d" id="r_a5f1100a4be4362b7dd7ff0cbd848690d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a5f1100a4be4362b7dd7ff0cbd848690d">getMax</a> () const</td></tr>
+<tr class="memitem:a8fc9ae55d472d4421ac725d3f7c0b770" id="r_a8fc9ae55d472d4421ac725d3f7c0b770"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a8fc9ae55d472d4421ac725d3f7c0b770">getTimeIntegral</a> () const</td></tr>
+<tr class="memitem:a4b8ded70c773846c120b80cb84e52017" id="r_a4b8ded70c773846c120b80cb84e52017"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4b8ded70c773846c120b80cb84e52017">getSampleCount</a> () const</td></tr>
 <tr class="memitem:affb7079325ce9c808efcc04e92489808" id="r_affb7079325ce9c808efcc04e92489808"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#affb7079325ce9c808efcc04e92489808">getWarningThreshold</a> () const</td></tr>
 <tr class="memitem:a85220bcfdceef6bfa0940a2400f99b37" id="r_a85220bcfdceef6bfa0940a2400f99b37"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a85220bcfdceef6bfa0940a2400f99b37">getAccidentThreshold</a> () const</td></tr>
+<tr class="memitem:a0c4928c2312f173fedf877ac8ff6a41d" id="r_a0c4928c2312f173fedf877ac8ff6a41d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0c4928c2312f173fedf877ac8ff6a41d">isConnected</a> () const</td></tr>
+<tr class="memitem:a8e8d5ece296a89ae1135cbba14bc8252" id="r_a8e8d5ece296a89ae1135cbba14bc8252"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8e8d5ece296a89ae1135cbba14bc8252">hasFault</a> () const</td></tr>
+<tr class="memitem:afca8f99a85e0d3ac9706145866cfafed" id="r_afca8f99a85e0d3ac9706145866cfafed"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#afca8f99a85e0d3ac9706145866cfafed">getFaultReason</a> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private 成员函数</h2></td></tr>
+<tr class="memitem:ace55efb7e5cb9b7f8c1aad0e12f6649c" id="r_ace55efb7e5cb9b7f8c1aad0e12f6649c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ace55efb7e5cb9b7f8c1aad0e12f6649c">evaluateState</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private 属性</h2></td></tr>
-<tr class="memitem:a3d4175b31ae3a254bd090f684324e9a3" id="r_a3d4175b31ae3a254bd090f684324e9a3"><td class="memItemLeft">wstring&#160;</td><td class="memItemRight"><a class="el" href="#a3d4175b31ae3a254bd090f684324e9a3">name</a></td></tr>
-<tr class="memitem:afb5eb39c10fbd12a93b6c607254638ec" id="r_afb5eb39c10fbd12a93b6c607254638ec"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#afb5eb39c10fbd12a93b6c607254638ec">warningThreshold</a></td></tr>
-<tr class="memitem:a609910c1b6e6b6161b5835030a1b3d9c" id="r_a609910c1b6e6b6161b5835030a1b3d9c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a609910c1b6e6b6161b5835030a1b3d9c">accidentThreshold</a></td></tr>
-<tr class="memitem:a9b6ed7c3b3641f4cc92f6a2d04dca92d" id="r_a9b6ed7c3b3641f4cc92f6a2d04dca92d"><td class="memItemLeft">wstring&#160;</td><td class="memItemRight"><a class="el" href="#a9b6ed7c3b3641f4cc92f6a2d04dca92d">unit</a></td></tr>
-<tr class="memitem:a3a1c298314f7cb6993228d28f4f9a5d0" id="r_a3a1c298314f7cb6993228d28f4f9a5d0"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a3a1c298314f7cb6993228d28f4f9a5d0">currentValue</a> = 0.0</td></tr>
-<tr class="memitem:a35cd7f0c3314c989236dc195b5715d31" id="r_a35cd7f0c3314c989236dc195b5715d31"><td class="memItemLeft"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a35cd7f0c3314c989236dc195b5715d31">state</a> = <a class="el" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a></td></tr>
-<tr class="memitem:ac2a003d48531b232d0855b2378396390" id="r_ac2a003d48531b232d0855b2378396390"><td class="memItemLeft"><a class="el" href="class_data_strategy.html">DataStrategy</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ac2a003d48531b232d0855b2378396390">strategy</a> = nullptr</td></tr>
-<tr class="memitem:a42bb32db333ab2cb0eb7122cdfdd6cd6" id="r_a42bb32db333ab2cb0eb7122cdfdd6cd6"><td class="memItemLeft">vector&lt; <a class="el" href="class_observer.html">Observer</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a42bb32db333ab2cb0eb7122cdfdd6cd6">observers</a></td></tr>
-<tr class="memitem:abd15a10a8a17125b964647553404538a" id="r_abd15a10a8a17125b964647553404538a"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#abd15a10a8a17125b964647553404538a">sum</a> = 0.0</td></tr>
-<tr class="memitem:a67c286c0fd237d5acda6a5b4b99d8aad" id="r_a67c286c0fd237d5acda6a5b4b99d8aad"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a67c286c0fd237d5acda6a5b4b99d8aad">count</a> = 0</td></tr>
-<tr class="memitem:a17f3907ef97a5473513dee7ab85d3562" id="r_a17f3907ef97a5473513dee7ab85d3562"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a17f3907ef97a5473513dee7ab85d3562">minVal</a> = 0.0</td></tr>
-<tr class="memitem:aa191010fe482f607c6f0cc17185ef873" id="r_aa191010fe482f607c6f0cc17185ef873"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa191010fe482f607c6f0cc17185ef873">maxVal</a> = 0.0</td></tr>
+<tr class="memitem:a9bd63a542d6dea74c675bfad86943cba" id="r_a9bd63a542d6dea74c675bfad86943cba"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a9bd63a542d6dea74c675bfad86943cba">id_</a></td></tr>
+<tr class="memitem:a4c7fe9a345fe935d9409e29e73af5b5b" id="r_a4c7fe9a345fe935d9409e29e73af5b5b"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a4c7fe9a345fe935d9409e29e73af5b5b">name_</a></td></tr>
+<tr class="memitem:a1c64e4fd004560a89c5bb18e04476446" id="r_a1c64e4fd004560a89c5bb18e04476446"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a1c64e4fd004560a89c5bb18e04476446">unit_</a></td></tr>
+<tr class="memitem:ad825bdbd504b8a52d0557b9d17488dd2" id="r_ad825bdbd504b8a52d0557b9d17488dd2"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ad825bdbd504b8a52d0557b9d17488dd2">warningThreshold_</a></td></tr>
+<tr class="memitem:acf8d30333134353da8375e0a9ae7fa64" id="r_acf8d30333134353da8375e0a9ae7fa64"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#acf8d30333134353da8375e0a9ae7fa64">accidentThreshold_</a></td></tr>
+<tr class="memitem:a90f476ae12e89a1d0540771926e60039" id="r_a90f476ae12e89a1d0540771926e60039"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a90f476ae12e89a1d0540771926e60039">currentValue_</a> = 0.0</td></tr>
+<tr class="memitem:adddcfa227305e2695294ccfea0efc3f8" id="r_adddcfa227305e2695294ccfea0efc3f8"><td class="memItemLeft"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a>&#160;</td><td class="memItemRight"><a class="el" href="#adddcfa227305e2695294ccfea0efc3f8">state_</a> = <a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a></td></tr>
+<tr class="memitem:ac3b512170cb200169e6e747c9b061ab9" id="r_ac3b512170cb200169e6e747c9b061ab9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac3b512170cb200169e6e747c9b061ab9">connected_</a> = true</td></tr>
+<tr class="memitem:aca5d5be7a3b06f952b0f906226de7ea6" id="r_aca5d5be7a3b06f952b0f906226de7ea6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aca5d5be7a3b06f952b0f906226de7ea6">criticalDisconnect_</a> = false</td></tr>
+<tr class="memitem:ad5d3cae3d05922d2a69825f910e51570" id="r_ad5d3cae3d05922d2a69825f910e51570"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad5d3cae3d05922d2a69825f910e51570">deviceFault_</a> = false</td></tr>
+<tr class="memitem:a61704b457b0aca4f40e1e4f67fc5b95e" id="r_a61704b457b0aca4f40e1e4f67fc5b95e"><td class="memItemLeft"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a61704b457b0aca4f40e1e4f67fc5b95e">forcedFaultState_</a> = <a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a></td></tr>
+<tr class="memitem:a10eaa078733c5eba8ad3be5e23afe9db" id="r_a10eaa078733c5eba8ad3be5e23afe9db"><td class="memItemLeft">std::wstring&#160;</td><td class="memItemRight"><a class="el" href="#a10eaa078733c5eba8ad3be5e23afe9db">faultReason_</a></td></tr>
+<tr class="memitem:ab23d546aad599183caf8f952daf6d7a6" id="r_ab23d546aad599183caf8f952daf6d7a6"><td class="memItemLeft"><a class="el" href="class_data_strategy.html">DataStrategy</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab23d546aad599183caf8f952daf6d7a6">strategy_</a> = nullptr</td></tr>
+<tr class="memitem:ad04ae55181d03db899c56f402198931a" id="r_ad04ae55181d03db899c56f402198931a"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="class_data_strategy.html">DataStrategy</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad04ae55181d03db899c56f402198931a">ownedStrategy_</a></td></tr>
+<tr class="memitem:a0b7e04ccd5279bc26cf2a61145db3075" id="r_a0b7e04ccd5279bc26cf2a61145db3075"><td class="memItemLeft">std::vector&lt; <a class="el" href="class_observer.html">Observer</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0b7e04ccd5279bc26cf2a61145db3075">observers_</a></td></tr>
+<tr class="memitem:a25907744382678de0a123872c1c8aaa3" id="r_a25907744382678de0a123872c1c8aaa3"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a25907744382678de0a123872c1c8aaa3">sum_</a> = 0.0</td></tr>
+<tr class="memitem:a6d04f65781c200eebcb3d065e09f102f" id="r_a6d04f65781c200eebcb3d065e09f102f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a6d04f65781c200eebcb3d065e09f102f">timeIntegral_</a> = 0.0</td></tr>
+<tr class="memitem:aba11ac2994b4700bdd4ebfb82c75a1c4" id="r_aba11ac2994b4700bdd4ebfb82c75a1c4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aba11ac2994b4700bdd4ebfb82c75a1c4">sampleCount_</a> = 0</td></tr>
+<tr class="memitem:a087384b5e64281b02892a3be9c7c6938" id="r_a087384b5e64281b02892a3be9c7c6938"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a087384b5e64281b02892a3be9c7c6938">minValue_</a> = 0.0</td></tr>
+<tr class="memitem:a505d361494f15ddf0f12bec3d4f0b3f1" id="r_a505d361494f15ddf0f12bec3d4f0b3f1"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a505d361494f15ddf0f12bec3d4f0b3f1">maxValue_</a> = 0.0</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
-<a id="a3ead507d235dedbeab5f4fb067a70c77" name="a3ead507d235dedbeab5f4fb067a70c77"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3ead507d235dedbeab5f4fb067a70c77">&#9670;&#160;</a></span>Sensor() <span class="overload">[1/2]</span></h2>
+<a id="a718cc528786fea9969420d28f6ce59e1" name="a718cc528786fea9969420d28f6ce59e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a718cc528786fea9969420d28f6ce59e1">&#9670;&#160;</a></span>Sensor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -184,22 +202,27 @@ Private 属性</h2></td></tr>
         <tr>
           <td class="memname">Sensor::Sensor </td>
           <td>(</td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>warn</em></span>, </td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>warningThreshold</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>acc</em></span>, </td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>accidentThreshold</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>unit</em></span>&#160;)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>unit</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::wstring</td>          <td class="paramname"><span class="paramname"><em>id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">L&quot;&quot;</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -211,8 +234,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a3ead507d235dedbeab5f4fb067a70c77" name="a3ead507d235dedbeab5f4fb067a70c77"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3ead507d235dedbeab5f4fb067a70c77">&#9670;&#160;</a></span>Sensor() <span class="overload">[2/2]</span></h2>
+<a id="a1754aefdd7c7533e4f6485a3184c44b4" name="a1754aefdd7c7533e4f6485a3184c44b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1754aefdd7c7533e4f6485a3184c44b4">&#9670;&#160;</a></span>~Sensor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221,29 +244,15 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Sensor::Sensor </td>
+          <td class="memname">Sensor::~Sensor </td>
           <td>(</td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>warn</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>acc</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>unit</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -251,8 +260,8 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
-<a id="a26f6e1b8da5d25c263c344194b33f8ed" name="a26f6e1b8da5d25c263c344194b33f8ed"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a26f6e1b8da5d25c263c344194b33f8ed">&#9670;&#160;</a></span>addObserver()</h2>
+<a id="ac519ac423e5e2aa3d15676c2cb060a8e" name="ac519ac423e5e2aa3d15676c2cb060a8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac519ac423e5e2aa3d15676c2cb060a8e">&#9670;&#160;</a></span>addObserver()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -263,7 +272,7 @@ Private 属性</h2></td></tr>
         <tr>
           <td class="memname">void Sensor::addObserver </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_observer.html">Observer</a> *</td>          <td class="paramname"><span class="paramname"><em>obs</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="class_observer.html">Observer</a> *</td>          <td class="paramname"><span class="paramname"><em>observer</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -276,8 +285,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a3a8ff73ef90816e7baa534e5c5a8fcdc" name="a3a8ff73ef90816e7baa534e5c5a8fcdc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a8ff73ef90816e7baa534e5c5a8fcdc">&#9670;&#160;</a></span>generateValue()</h2>
+<a id="ae523da1b27dc8c69ad143a5f70ff81a6" name="ae523da1b27dc8c69ad143a5f70ff81a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae523da1b27dc8c69ad143a5f70ff81a6">&#9670;&#160;</a></span>applyFault()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -286,7 +295,41 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void Sensor::generateValue </td>
+          <td class="memname">void Sensor::applyFault </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>active</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></td>          <td class="paramname"><span class="paramname"><em>severity</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>reason</em></span><span class="paramdefsep"> = </span><span class="paramdefval">L&quot;&quot;</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8668b96ecd8e854c6208dd8acdaa7b86" name="a8668b96ecd8e854c6208dd8acdaa7b86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8668b96ecd8e854c6208dd8acdaa7b86">&#9670;&#160;</a></span>clearFault()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::clearFault </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -301,49 +344,88 @@ Private 属性</h2></td></tr>
 <div class="dynheader">
 函数调用图:</div>
 <div class="dyncontent">
-<div class="center"><img src="class_sensor_a3a8ff73ef90816e7baa534e5c5a8fcdc_cgraph.png" border="0" usemap="#aclass_sensor_a3a8ff73ef90816e7baa534e5c5a8fcdc_cgraph" loading="lazy" alt=""/></div>
-<map name="aclass_sensor_a3a8ff73ef90816e7baa534e5c5a8fcdc_cgraph" id="aclass_sensor_a3a8ff73ef90816e7baa534e5c5a8fcdc_cgraph">
-<area shape="rect" title=" " alt="" coords="5,81,158,108"/>
-<area shape="rect" href="class_data_strategy.html#a53450587ba64b12f6db5b9ce0d358be2" title=" " alt="" coords="209,5,365,32"/>
-<area shape="poly" title=" " alt="" coords="113,78,205,42,227,36,223,39,207,46,116,83"/>
-<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="206,56,368,83"/>
-<area shape="poly" title=" " alt="" coords="158,83,193,80,188,82,159,88"/>
-<area shape="rect" href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb" title=" " alt="" coords="217,107,357,133"/>
-<area shape="poly" title=" " alt="" coords="158,101,203,109,198,110,159,107"/>
-<area shape="rect" href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3" title=" " alt="" coords="217,157,357,184"/>
-<area shape="poly" title=" " alt="" coords="115,106,207,143,228,152,222,152,205,148,114,111"/>
+<div class="center"><img src="class_sensor_a8668b96ecd8e854c6208dd8acdaa7b86_cgraph.png" border="0" usemap="#aclass_sensor_a8668b96ecd8e854c6208dd8acdaa7b86_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a8668b96ecd8e854c6208dd8acdaa7b86_cgraph" id="aclass_sensor_a8668b96ecd8e854c6208dd8acdaa7b86_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,133,32"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="181,5,331,32"/>
+<area shape="poly" title=" " alt="" coords="133,16,168,18,163,19,133,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ace55efb7e5cb9b7f8c1aad0e12f6649c" name="ace55efb7e5cb9b7f8c1aad0e12f6649c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace55efb7e5cb9b7f8c1aad0e12f6649c">&#9670;&#160;</a></span>evaluateState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::evaluateState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a847cc24e319021e6ea724456b67d5d68" name="a847cc24e319021e6ea724456b67d5d68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a847cc24e319021e6ea724456b67d5d68">&#9670;&#160;</a></span>generateValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::generateValue </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dtSeconds</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_a847cc24e319021e6ea724456b67d5d68_cgraph.png" border="0" usemap="#aclass_sensor_a847cc24e319021e6ea724456b67d5d68_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a847cc24e319021e6ea724456b67d5d68_cgraph" id="aclass_sensor_a847cc24e319021e6ea724456b67d5d68_cgraph">
+<area shape="rect" title=" " alt="" coords="5,56,158,83"/>
+<area shape="rect" href="class_data_strategy.html#a53450587ba64b12f6db5b9ce0d358be2" title=" " alt="" coords="206,31,362,57"/>
+<area shape="poly" title=" " alt="" coords="157,57,193,55,188,57,159,62"/>
+<area shape="rect" href="class_sensor.html#a5b8cd80a4e029a6f3ca135c0fea39ddb" title=" " alt="" coords="207,81,361,108"/>
+<area shape="poly" title=" " alt="" coords="158,76,194,82,189,84,159,82"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="416,5,566,32"/>
+<area shape="poly" title=" " alt="" coords="331,78,361,67,409,42,424,38,429,37,411,46,363,72,332,83"/>
+<area shape="rect" href="class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03" title=" " alt="" coords="431,56,551,83"/>
+<area shape="poly" title=" " alt="" coords="361,83,418,78,413,79,362,88"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="410,107,572,133"/>
+<area shape="poly" title=" " alt="" coords="361,101,397,108,392,108,361,107"/>
+<area shape="rect" href="class_sensor.html#a70cfeb919d6b7b60e91c65a9436b5de1" title=" " alt="" coords="421,157,561,184"/>
+<area shape="poly" title=" " alt="" coords="318,106,411,143,432,152,427,152,409,148,317,111"/>
 </map>
 </div>
 
 </div>
 </div>
 <a id="a85220bcfdceef6bfa0940a2400f99b37" name="a85220bcfdceef6bfa0940a2400f99b37"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85220bcfdceef6bfa0940a2400f99b37">&#9670;&#160;</a></span>getAccidentThreshold() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Sensor::getAccidentThreshold </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a85220bcfdceef6bfa0940a2400f99b37" name="a85220bcfdceef6bfa0940a2400f99b37"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85220bcfdceef6bfa0940a2400f99b37">&#9670;&#160;</a></span>getAccidentThreshold() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a85220bcfdceef6bfa0940a2400f99b37">&#9670;&#160;</a></span>getAccidentThreshold()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -368,7 +450,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a id="ac4acf1c2e2c09f4582632e9cb31fb358" name="ac4acf1c2e2c09f4582632e9cb31fb358"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4acf1c2e2c09f4582632e9cb31fb358">&#9670;&#160;</a></span>getAverage() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4acf1c2e2c09f4582632e9cb31fb358">&#9670;&#160;</a></span>getAverage()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -392,8 +474,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="ac4acf1c2e2c09f4582632e9cb31fb358" name="ac4acf1c2e2c09f4582632e9cb31fb358"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4acf1c2e2c09f4582632e9cb31fb358">&#9670;&#160;</a></span>getAverage() <span class="overload">[2/2]</span></h2>
+<a id="afca8f99a85e0d3ac9706145866cfafed" name="afca8f99a85e0d3ac9706145866cfafed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afca8f99a85e0d3ac9706145866cfafed">&#9670;&#160;</a></span>getFaultReason()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -402,7 +484,32 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::getAverage </td>
+          <td class="memname">std::wstring Sensor::getFaultReason </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2d12428981cdb6a09a76f3a3b302a96c" name="a2d12428981cdb6a09a76f3a3b302a96c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d12428981cdb6a09a76f3a3b302a96c">&#9670;&#160;</a></span>getId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring Sensor::getId </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -418,32 +525,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a id="a5f1100a4be4362b7dd7ff0cbd848690d" name="a5f1100a4be4362b7dd7ff0cbd848690d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f1100a4be4362b7dd7ff0cbd848690d">&#9670;&#160;</a></span>getMax() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Sensor::getMax </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a5f1100a4be4362b7dd7ff0cbd848690d" name="a5f1100a4be4362b7dd7ff0cbd848690d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f1100a4be4362b7dd7ff0cbd848690d">&#9670;&#160;</a></span>getMax() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f1100a4be4362b7dd7ff0cbd848690d">&#9670;&#160;</a></span>getMax()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -468,7 +550,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a id="a23b056ba0f09bbbc4f0809e5337a954f" name="a23b056ba0f09bbbc4f0809e5337a954f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23b056ba0f09bbbc4f0809e5337a954f">&#9670;&#160;</a></span>getMin() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a23b056ba0f09bbbc4f0809e5337a954f">&#9670;&#160;</a></span>getMin()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -492,8 +574,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a23b056ba0f09bbbc4f0809e5337a954f" name="a23b056ba0f09bbbc4f0809e5337a954f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23b056ba0f09bbbc4f0809e5337a954f">&#9670;&#160;</a></span>getMin() <span class="overload">[2/2]</span></h2>
+<a id="a9fefb0396c411763d0855960315915cc" name="a9fefb0396c411763d0855960315915cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fefb0396c411763d0855960315915cc">&#9670;&#160;</a></span>getName()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -502,7 +584,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::getMin </td>
+          <td class="memname">std::wstring Sensor::getName </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -517,8 +599,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="ada517e8a8047ed0aebf0e4445038334f" name="ada517e8a8047ed0aebf0e4445038334f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada517e8a8047ed0aebf0e4445038334f">&#9670;&#160;</a></span>getName() <span class="overload">[1/2]</span></h2>
+<a id="a4b8ded70c773846c120b80cb84e52017" name="a4b8ded70c773846c120b80cb84e52017"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b8ded70c773846c120b80cb84e52017">&#9670;&#160;</a></span>getSampleCount()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -527,32 +609,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wstring Sensor::getName </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ada517e8a8047ed0aebf0e4445038334f" name="ada517e8a8047ed0aebf0e4445038334f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada517e8a8047ed0aebf0e4445038334f">&#9670;&#160;</a></span>getName() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">wstring Sensor::getName </td>
+          <td class="memname">int Sensor::getSampleCount </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -568,7 +625,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a id="a488b695fefd551794ca8afe4131a3a69" name="a488b695fefd551794ca8afe4131a3a69"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a488b695fefd551794ca8afe4131a3a69">&#9670;&#160;</a></span>getState() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a488b695fefd551794ca8afe4131a3a69">&#9670;&#160;</a></span>getState()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -592,8 +649,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a488b695fefd551794ca8afe4131a3a69" name="a488b695fefd551794ca8afe4131a3a69"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a488b695fefd551794ca8afe4131a3a69">&#9670;&#160;</a></span>getState() <span class="overload">[2/2]</span></h2>
+<a id="a8fc9ae55d472d4421ac725d3f7c0b770" name="a8fc9ae55d472d4421ac725d3f7c0b770"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fc9ae55d472d4421ac725d3f7c0b770">&#9670;&#160;</a></span>getTimeIntegral()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -602,7 +659,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> Sensor::getState </td>
+          <td class="memname">double Sensor::getTimeIntegral </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -617,8 +674,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a6428a2ab865bac9ebd9465db725ccefa" name="a6428a2ab865bac9ebd9465db725ccefa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6428a2ab865bac9ebd9465db725ccefa">&#9670;&#160;</a></span>getUnit()</h2>
+<a id="a0bb744b2a9ce150af384d61262ee6f6c" name="a0bb744b2a9ce150af384d61262ee6f6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bb744b2a9ce150af384d61262ee6f6c">&#9670;&#160;</a></span>getUnit()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -627,7 +684,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wstring Sensor::getUnit </td>
+          <td class="memname">std::wstring Sensor::getUnit </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -639,36 +696,119 @@ Private 属性</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab8dcee9826f02076fb11b5b2b2822c76" name="ab8dcee9826f02076fb11b5b2b2822c76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8dcee9826f02076fb11b5b2b2822c76">&#9670;&#160;</a></span>getUtf8Id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Sensor::getUtf8Id </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_ab8dcee9826f02076fb11b5b2b2822c76_cgraph.png" border="0" usemap="#aclass_sensor_ab8dcee9826f02076fb11b5b2b2822c76_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_ab8dcee9826f02076fb11b5b2b2822c76_cgraph" id="aclass_sensor_ab8dcee9826f02076fb11b5b2b2822c76_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,130,56"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="178,29,265,56"/>
+<area shape="poly" title=" " alt="" coords="130,40,165,42,159,43,130,45"/>
+<area shape="poly" title=" " alt="" coords="194,28,190,21,193,11,204,5,221,3,240,5,251,15,246,14,238,10,221,8,206,10,197,14,195,20,199,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aae722fb7088be180ca9fb267c24082c4" name="aae722fb7088be180ca9fb267c24082c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae722fb7088be180ca9fb267c24082c4">&#9670;&#160;</a></span>getUtf8Name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Sensor::getUtf8Name </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_aae722fb7088be180ca9fb267c24082c4_cgraph.png" border="0" usemap="#aclass_sensor_aae722fb7088be180ca9fb267c24082c4_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_aae722fb7088be180ca9fb267c24082c4_cgraph" id="aclass_sensor_aae722fb7088be180ca9fb267c24082c4_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,154,56"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="202,29,289,56"/>
+<area shape="poly" title=" " alt="" coords="154,40,189,43,183,43,154,45"/>
+<area shape="poly" title=" " alt="" coords="217,28,212,21,215,11,227,5,245,3,265,5,277,15,272,14,264,10,245,8,228,10,219,15,217,20,221,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a27bff1edac816c962c696f1b4ad1f82e" name="a27bff1edac816c962c696f1b4ad1f82e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27bff1edac816c962c696f1b4ad1f82e">&#9670;&#160;</a></span>getUtf8Unit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Sensor::getUtf8Unit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_a27bff1edac816c962c696f1b4ad1f82e_cgraph.png" border="0" usemap="#aclass_sensor_a27bff1edac816c962c696f1b4ad1f82e_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a27bff1edac816c962c696f1b4ad1f82e_cgraph" id="aclass_sensor_a27bff1edac816c962c696f1b4ad1f82e_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,143,56"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="191,29,278,56"/>
+<area shape="poly" title=" " alt="" coords="143,40,178,42,172,43,143,45"/>
+<area shape="poly" title=" " alt="" coords="206,28,202,21,205,11,216,5,234,3,254,5,265,15,260,14,252,10,234,8,218,10,209,15,207,20,211,30"/>
+</map>
+</div>
 
 </div>
 </div>
 <a id="a198a671dfb2f14c574e6253b6a60d8b8" name="a198a671dfb2f14c574e6253b6a60d8b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a198a671dfb2f14c574e6253b6a60d8b8">&#9670;&#160;</a></span>getValue() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Sensor::getValue </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a198a671dfb2f14c574e6253b6a60d8b8" name="a198a671dfb2f14c574e6253b6a60d8b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a198a671dfb2f14c574e6253b6a60d8b8">&#9670;&#160;</a></span>getValue() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a198a671dfb2f14c574e6253b6a60d8b8">&#9670;&#160;</a></span>getValue()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -693,7 +833,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a id="affb7079325ce9c808efcc04e92489808" name="affb7079325ce9c808efcc04e92489808"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#affb7079325ce9c808efcc04e92489808">&#9670;&#160;</a></span>getWarningThreshold() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#affb7079325ce9c808efcc04e92489808">&#9670;&#160;</a></span>getWarningThreshold()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -717,8 +857,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="affb7079325ce9c808efcc04e92489808" name="affb7079325ce9c808efcc04e92489808"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#affb7079325ce9c808efcc04e92489808">&#9670;&#160;</a></span>getWarningThreshold() <span class="overload">[2/2]</span></h2>
+<a id="a8e8d5ece296a89ae1135cbba14bc8252" name="a8e8d5ece296a89ae1135cbba14bc8252"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e8d5ece296a89ae1135cbba14bc8252">&#9670;&#160;</a></span>hasFault()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -727,7 +867,61 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::getWarningThreshold </td>
+          <td class="memname">bool Sensor::hasFault </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab05cac1f457be2c3c45bb8111e116c03" name="ab05cac1f457be2c3c45bb8111e116c03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab05cac1f457be2c3c45bb8111e116c03">&#9670;&#160;</a></span>integrate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::integrate </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dtSeconds</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0c4928c2312f173fedf877ac8ff6a41d" name="a0c4928c2312f173fedf877ac8ff6a41d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c4928c2312f173fedf877ac8ff6a41d">&#9670;&#160;</a></span>isConnected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Sensor::isConnected </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -767,8 +961,167 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a15f180fe972349a4790d68d2029848be" name="a15f180fe972349a4790d68d2029848be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a15f180fe972349a4790d68d2029848be">&#9670;&#160;</a></span>setManualValue() <span class="overload">[1/2]</span></h2>
+<a id="a5b8cd80a4e029a6f3ca135c0fea39ddb" name="a5b8cd80a4e029a6f3ca135c0fea39ddb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b8cd80a4e029a6f3ca135c0fea39ddb">&#9670;&#160;</a></span>recordReading()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::recordReading </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dtSeconds</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_a5b8cd80a4e029a6f3ca135c0fea39ddb_cgraph.png" border="0" usemap="#aclass_sensor_a5b8cd80a4e029a6f3ca135c0fea39ddb_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a5b8cd80a4e029a6f3ca135c0fea39ddb_cgraph" id="aclass_sensor_a5b8cd80a4e029a6f3ca135c0fea39ddb_cgraph">
+<area shape="rect" title=" " alt="" coords="5,81,160,108"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="214,5,364,32"/>
+<area shape="poly" title=" " alt="" coords="114,78,207,42,229,36,225,39,209,46,117,83"/>
+<area shape="rect" href="class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03" title=" " alt="" coords="229,56,349,83"/>
+<area shape="poly" title=" " alt="" coords="160,83,216,77,211,80,161,88"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="208,107,370,133"/>
+<area shape="poly" title=" " alt="" coords="160,102,195,108,190,109,161,107"/>
+<area shape="rect" href="class_sensor.html#a70cfeb919d6b7b60e91c65a9436b5de1" title=" " alt="" coords="219,157,359,184"/>
+<area shape="poly" title=" " alt="" coords="116,106,209,143,230,152,224,152,207,148,115,111"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a49de302581e9abc2d25e154ac7da80e4" name="a49de302581e9abc2d25e154ac7da80e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49de302581e9abc2d25e154ac7da80e4">&#9670;&#160;</a></span>resetStatistics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::resetStatistics </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afe5100fee26df3c48a2be7a0cf8916c6" name="afe5100fee26df3c48a2be7a0cf8916c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe5100fee26df3c48a2be7a0cf8916c6">&#9670;&#160;</a></span>setConnected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::setConnected </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>connected</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>critical</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_afe5100fee26df3c48a2be7a0cf8916c6_cgraph.png" border="0" usemap="#aclass_sensor_afe5100fee26df3c48a2be7a0cf8916c6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_afe5100fee26df3c48a2be7a0cf8916c6_cgraph" id="aclass_sensor_afe5100fee26df3c48a2be7a0cf8916c6_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,157,57"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="211,5,361,32"/>
+<area shape="poly" title=" " alt="" coords="157,32,198,29,193,30,158,37"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="205,56,367,83"/>
+<area shape="poly" title=" " alt="" coords="157,51,192,57,187,58,157,56"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a99e504600739b688ec13b25fd1f4df14" name="a99e504600739b688ec13b25fd1f4df14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99e504600739b688ec13b25fd1f4df14">&#9670;&#160;</a></span>setFault()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Sensor::setFault </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>active</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></td>          <td class="paramname"><span class="paramname"><em>severity</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>reason</em></span><span class="paramdefsep"> = </span><span class="paramdefval">L&quot;&quot;</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_a99e504600739b688ec13b25fd1f4df14_cgraph.png" border="0" usemap="#aclass_sensor_a99e504600739b688ec13b25fd1f4df14_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a99e504600739b688ec13b25fd1f4df14_cgraph" id="aclass_sensor_a99e504600739b688ec13b25fd1f4df14_cgraph">
+<area shape="rect" title=" " alt="" coords="5,56,123,83"/>
+<area shape="rect" href="class_sensor.html#ae523da1b27dc8c69ad143a5f70ff81a6" title=" " alt="" coords="187,5,317,32"/>
+<area shape="poly" title=" " alt="" coords="116,53,187,35,183,38,117,58"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="177,56,327,83"/>
+<area shape="poly" title=" " alt="" coords="122,67,164,68,159,70,123,72"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="171,107,333,133"/>
+<area shape="poly" title=" " alt="" coords="117,81,188,101,183,103,116,86"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a96eee648f0c6b5877937f69a0fedb05c" name="a96eee648f0c6b5877937f69a0fedb05c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96eee648f0c6b5877937f69a0fedb05c">&#9670;&#160;</a></span>setManualValue()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -779,7 +1132,7 @@ Private 属性</h2></td></tr>
         <tr>
           <td class="memname">void Sensor::setManualValue </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -792,20 +1145,26 @@ Private 属性</h2></td></tr>
 <div class="dynheader">
 函数调用图:</div>
 <div class="dyncontent">
-<div class="center"><img src="class_sensor_a15f180fe972349a4790d68d2029848be_cgraph.png" border="0" usemap="#aclass_sensor_a15f180fe972349a4790d68d2029848be_cgraph" loading="lazy" alt=""/></div>
-<map name="aclass_sensor_a15f180fe972349a4790d68d2029848be_cgraph" id="aclass_sensor_a15f180fe972349a4790d68d2029848be_cgraph">
-<area shape="rect" title=" " alt="" coords="5,31,168,57"/>
-<area shape="rect" href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb" title=" " alt="" coords="216,5,356,32"/>
-<area shape="poly" title=" " alt="" coords="167,31,203,29,198,30,168,36"/>
-<area shape="rect" href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3" title=" " alt="" coords="216,56,356,83"/>
-<area shape="poly" title=" " alt="" coords="168,52,203,58,198,59,168,57"/>
+<div class="center"><img src="class_sensor_a96eee648f0c6b5877937f69a0fedb05c_cgraph.png" border="0" usemap="#aclass_sensor_a96eee648f0c6b5877937f69a0fedb05c_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a96eee648f0c6b5877937f69a0fedb05c_cgraph" id="aclass_sensor_a96eee648f0c6b5877937f69a0fedb05c_cgraph">
+<area shape="rect" title=" " alt="" coords="5,81,168,108"/>
+<area shape="rect" href="class_sensor.html#a5b8cd80a4e029a6f3ca135c0fea39ddb" title=" " alt="" coords="216,81,370,108"/>
+<area shape="poly" title=" " alt="" coords="168,92,203,94,198,95,169,97"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="424,5,574,32"/>
+<area shape="poly" title=" " alt="" coords="325,78,417,42,435,38,440,36,419,46,327,83"/>
+<area shape="rect" href="class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03" title=" " alt="" coords="439,56,559,83"/>
+<area shape="poly" title=" " alt="" coords="370,83,427,78,421,79,371,88"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="418,107,580,133"/>
+<area shape="poly" title=" " alt="" coords="371,102,405,108,400,108,371,107"/>
+<area shape="rect" href="class_sensor.html#a70cfeb919d6b7b60e91c65a9436b5de1" title=" " alt="" coords="429,157,569,184"/>
+<area shape="poly" title=" " alt="" coords="326,106,419,143,440,152,435,152,417,148,325,111"/>
 </map>
 </div>
 
 </div>
 </div>
-<a id="a15f180fe972349a4790d68d2029848be" name="a15f180fe972349a4790d68d2029848be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a15f180fe972349a4790d68d2029848be">&#9670;&#160;</a></span>setManualValue() <span class="overload">[2/2]</span></h2>
+<a id="a041306171fc3810e65eb1f784e49fb2e" name="a041306171fc3810e65eb1f784e49fb2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a041306171fc3810e65eb1f784e49fb2e">&#9670;&#160;</a></span>setOwnedStrategy()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -814,9 +1173,9 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void Sensor::setManualValue </td>
+          <td class="memname">void Sensor::setOwnedStrategy </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td class="paramtype">std::unique_ptr&lt; <a class="el" href="class_data_strategy.html">DataStrategy</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>strategy</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -826,23 +1185,11 @@ Private 属性</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="dynheader">
-函数调用图:</div>
-<div class="dyncontent">
-<div class="center"><img src="class_sensor_a15f180fe972349a4790d68d2029848be_cgraph.png" border="0" usemap="#aclass_sensor_a15f180fe972349a4790d68d2029848be_cgraph" loading="lazy" alt=""/></div>
-<map name="aclass_sensor_a15f180fe972349a4790d68d2029848be_cgraph" id="aclass_sensor_a15f180fe972349a4790d68d2029848be_cgraph">
-<area shape="rect" title=" " alt="" coords="5,31,168,57"/>
-<area shape="rect" href="class_sensor.html#a3b5ace7b1e67294e974b4c51cab921fb" title=" " alt="" coords="216,5,356,32"/>
-<area shape="poly" title=" " alt="" coords="167,31,203,29,198,30,168,36"/>
-<area shape="rect" href="class_sensor.html#aa57484c21690ec844b1eb02dc4ad7fd3" title=" " alt="" coords="216,56,356,83"/>
-<area shape="poly" title=" " alt="" coords="168,52,203,58,198,59,168,57"/>
-</map>
-</div>
 
 </div>
 </div>
-<a id="ab41db9d2a8dbbaac299e20f26cf71899" name="ab41db9d2a8dbbaac299e20f26cf71899"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab41db9d2a8dbbaac299e20f26cf71899">&#9670;&#160;</a></span>setStrategy()</h2>
+<a id="a8cb397c05c0a4e1ec0bf850e4956053f" name="a8cb397c05c0a4e1ec0bf850e4956053f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cb397c05c0a4e1ec0bf850e4956053f">&#9670;&#160;</a></span>setStrategy()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -853,7 +1200,7 @@ Private 属性</h2></td></tr>
         <tr>
           <td class="memname">void Sensor::setStrategy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_data_strategy.html">DataStrategy</a> *</td>          <td class="paramname"><span class="paramname"><em>strat</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="class_data_strategy.html">DataStrategy</a> *</td>          <td class="paramname"><span class="paramname"><em>strategy</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -867,7 +1214,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a id="a3b5ace7b1e67294e974b4c51cab921fb" name="a3b5ace7b1e67294e974b4c51cab921fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b5ace7b1e67294e974b4c51cab921fb">&#9670;&#160;</a></span>updateState() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b5ace7b1e67294e974b4c51cab921fb">&#9670;&#160;</a></span>updateState()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -888,36 +1235,21 @@ Private 属性</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_a3b5ace7b1e67294e974b4c51cab921fb_cgraph.png" border="0" usemap="#aclass_sensor_a3b5ace7b1e67294e974b4c51cab921fb_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_a3b5ace7b1e67294e974b4c51cab921fb_cgraph" id="aclass_sensor_a3b5ace7b1e67294e974b4c51cab921fb_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,146,32"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="194,5,344,32"/>
+<area shape="poly" title=" " alt="" coords="146,16,181,19,176,19,146,21"/>
+</map>
+</div>
 
 </div>
 </div>
-<a id="a3b5ace7b1e67294e974b4c51cab921fb" name="a3b5ace7b1e67294e974b4c51cab921fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b5ace7b1e67294e974b4c51cab921fb">&#9670;&#160;</a></span>updateState() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Sensor::updateState </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa57484c21690ec844b1eb02dc4ad7fd3" name="aa57484c21690ec844b1eb02dc4ad7fd3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa57484c21690ec844b1eb02dc4ad7fd3">&#9670;&#160;</a></span>updateStats() <span class="overload">[1/2]</span></h2>
+<a id="a70cfeb919d6b7b60e91c65a9436b5de1" name="a70cfeb919d6b7b60e91c65a9436b5de1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70cfeb919d6b7b60e91c65a9436b5de1">&#9670;&#160;</a></span>updateStats()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -928,32 +1260,7 @@ Private 属性</h2></td></tr>
         <tr>
           <td class="memname">void Sensor::updateStats </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa57484c21690ec844b1eb02dc4ad7fd3" name="aa57484c21690ec844b1eb02dc4ad7fd3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa57484c21690ec844b1eb02dc4ad7fd3">&#9670;&#160;</a></span>updateStats() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Sensor::updateStats </td>
-          <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -967,8 +1274,8 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">类成员变量说明</h2>
-<a id="a609910c1b6e6b6161b5835030a1b3d9c" name="a609910c1b6e6b6161b5835030a1b3d9c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a609910c1b6e6b6161b5835030a1b3d9c">&#9670;&#160;</a></span>accidentThreshold</h2>
+<a id="acf8d30333134353da8375e0a9ae7fa64" name="acf8d30333134353da8375e0a9ae7fa64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf8d30333134353da8375e0a9ae7fa64">&#9670;&#160;</a></span>accidentThreshold_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -977,7 +1284,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::accidentThreshold</td>
+          <td class="memname">double Sensor::accidentThreshold_</td>
         </tr>
       </table>
   </td>
@@ -989,8 +1296,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a67c286c0fd237d5acda6a5b4b99d8aad" name="a67c286c0fd237d5acda6a5b4b99d8aad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a67c286c0fd237d5acda6a5b4b99d8aad">&#9670;&#160;</a></span>count</h2>
+<a id="ac3b512170cb200169e6e747c9b061ab9" name="ac3b512170cb200169e6e747c9b061ab9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3b512170cb200169e6e747c9b061ab9">&#9670;&#160;</a></span>connected_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -999,7 +1306,161 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int Sensor::count = 0</td>
+          <td class="memname">bool Sensor::connected_ = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aca5d5be7a3b06f952b0f906226de7ea6" name="aca5d5be7a3b06f952b0f906226de7ea6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca5d5be7a3b06f952b0f906226de7ea6">&#9670;&#160;</a></span>criticalDisconnect_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Sensor::criticalDisconnect_ = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a90f476ae12e89a1d0540771926e60039" name="a90f476ae12e89a1d0540771926e60039"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90f476ae12e89a1d0540771926e60039">&#9670;&#160;</a></span>currentValue_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Sensor::currentValue_ = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad5d3cae3d05922d2a69825f910e51570" name="ad5d3cae3d05922d2a69825f910e51570"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5d3cae3d05922d2a69825f910e51570">&#9670;&#160;</a></span>deviceFault_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Sensor::deviceFault_ = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a10eaa078733c5eba8ad3be5e23afe9db" name="a10eaa078733c5eba8ad3be5e23afe9db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10eaa078733c5eba8ad3be5e23afe9db">&#9670;&#160;</a></span>faultReason_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring Sensor::faultReason_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a61704b457b0aca4f40e1e4f67fc5b95e" name="a61704b457b0aca4f40e1e4f67fc5b95e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61704b457b0aca4f40e1e4f67fc5b95e">&#9670;&#160;</a></span>forcedFaultState_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> Sensor::forcedFaultState_ = <a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">SensorState::ACCIDENT</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9bd63a542d6dea74c675bfad86943cba" name="a9bd63a542d6dea74c675bfad86943cba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bd63a542d6dea74c675bfad86943cba">&#9670;&#160;</a></span>id_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring Sensor::id_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a505d361494f15ddf0f12bec3d4f0b3f1" name="a505d361494f15ddf0f12bec3d4f0b3f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a505d361494f15ddf0f12bec3d4f0b3f1">&#9670;&#160;</a></span>maxValue_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Sensor::maxValue_ = 0.0</td>
         </tr>
       </table>
   </td>
@@ -1011,8 +1472,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a3a1c298314f7cb6993228d28f4f9a5d0" name="a3a1c298314f7cb6993228d28f4f9a5d0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a1c298314f7cb6993228d28f4f9a5d0">&#9670;&#160;</a></span>currentValue</h2>
+<a id="a087384b5e64281b02892a3be9c7c6938" name="a087384b5e64281b02892a3be9c7c6938"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a087384b5e64281b02892a3be9c7c6938">&#9670;&#160;</a></span>minValue_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1021,29 +1482,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::currentValue = 0.0</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa191010fe482f607c6f0cc17185ef873" name="aa191010fe482f607c6f0cc17185ef873"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa191010fe482f607c6f0cc17185ef873">&#9670;&#160;</a></span>maxVal</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Sensor::maxVal = 0.0</td>
+          <td class="memname">double Sensor::minValue_ = 0.0</td>
         </tr>
       </table>
   </td>
@@ -1055,8 +1494,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a17f3907ef97a5473513dee7ab85d3562" name="a17f3907ef97a5473513dee7ab85d3562"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a17f3907ef97a5473513dee7ab85d3562">&#9670;&#160;</a></span>minVal</h2>
+<a id="a4c7fe9a345fe935d9409e29e73af5b5b" name="a4c7fe9a345fe935d9409e29e73af5b5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c7fe9a345fe935d9409e29e73af5b5b">&#9670;&#160;</a></span>name_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1065,7 +1504,73 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::minVal = 0.0</td>
+          <td class="memname">std::wstring Sensor::name_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0b7e04ccd5279bc26cf2a61145db3075" name="a0b7e04ccd5279bc26cf2a61145db3075"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b7e04ccd5279bc26cf2a61145db3075">&#9670;&#160;</a></span>observers_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="class_observer.html">Observer</a>*&gt; Sensor::observers_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad04ae55181d03db899c56f402198931a" name="ad04ae55181d03db899c56f402198931a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad04ae55181d03db899c56f402198931a">&#9670;&#160;</a></span>ownedStrategy_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="class_data_strategy.html">DataStrategy</a>&gt; Sensor::ownedStrategy_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aba11ac2994b4700bdd4ebfb82c75a1c4" name="aba11ac2994b4700bdd4ebfb82c75a1c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba11ac2994b4700bdd4ebfb82c75a1c4">&#9670;&#160;</a></span>sampleCount_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Sensor::sampleCount_ = 0</td>
         </tr>
       </table>
   </td>
@@ -1077,8 +1582,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a3d4175b31ae3a254bd090f684324e9a3" name="a3d4175b31ae3a254bd090f684324e9a3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3d4175b31ae3a254bd090f684324e9a3">&#9670;&#160;</a></span>name</h2>
+<a id="adddcfa227305e2695294ccfea0efc3f8" name="adddcfa227305e2695294ccfea0efc3f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adddcfa227305e2695294ccfea0efc3f8">&#9670;&#160;</a></span>state_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1087,7 +1592,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wstring Sensor::name</td>
+          <td class="memname"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> Sensor::state_ = <a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a></td>
         </tr>
       </table>
   </td>
@@ -1099,8 +1604,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a42bb32db333ab2cb0eb7122cdfdd6cd6" name="a42bb32db333ab2cb0eb7122cdfdd6cd6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a42bb32db333ab2cb0eb7122cdfdd6cd6">&#9670;&#160;</a></span>observers</h2>
+<a id="ab23d546aad599183caf8f952daf6d7a6" name="ab23d546aad599183caf8f952daf6d7a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab23d546aad599183caf8f952daf6d7a6">&#9670;&#160;</a></span>strategy_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1109,7 +1614,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;<a class="el" href="class_observer.html">Observer</a>*&gt; Sensor::observers</td>
+          <td class="memname"><a class="el" href="class_data_strategy.html">DataStrategy</a>* Sensor::strategy_ = nullptr</td>
         </tr>
       </table>
   </td>
@@ -1121,8 +1626,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a35cd7f0c3314c989236dc195b5715d31" name="a35cd7f0c3314c989236dc195b5715d31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a35cd7f0c3314c989236dc195b5715d31">&#9670;&#160;</a></span>state</h2>
+<a id="a25907744382678de0a123872c1c8aaa3" name="a25907744382678de0a123872c1c8aaa3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25907744382678de0a123872c1c8aaa3">&#9670;&#160;</a></span>sum_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1131,51 +1636,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> Sensor::state = <a class="el" href="_file_name_8cpp.html#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">SensorState::NORMAL</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac2a003d48531b232d0855b2378396390" name="ac2a003d48531b232d0855b2378396390"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac2a003d48531b232d0855b2378396390">&#9670;&#160;</a></span>strategy</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="class_data_strategy.html">DataStrategy</a>* Sensor::strategy = nullptr</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="abd15a10a8a17125b964647553404538a" name="abd15a10a8a17125b964647553404538a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abd15a10a8a17125b964647553404538a">&#9670;&#160;</a></span>sum</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Sensor::sum = 0.0</td>
+          <td class="memname">double Sensor::sum_ = 0.0</td>
         </tr>
       </table>
   </td>
@@ -1187,8 +1648,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a9b6ed7c3b3641f4cc92f6a2d04dca92d" name="a9b6ed7c3b3641f4cc92f6a2d04dca92d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9b6ed7c3b3641f4cc92f6a2d04dca92d">&#9670;&#160;</a></span>unit</h2>
+<a id="a6d04f65781c200eebcb3d065e09f102f" name="a6d04f65781c200eebcb3d065e09f102f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d04f65781c200eebcb3d065e09f102f">&#9670;&#160;</a></span>timeIntegral_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1197,7 +1658,29 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wstring Sensor::unit</td>
+          <td class="memname">double Sensor::timeIntegral_ = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1c64e4fd004560a89c5bb18e04476446" name="a1c64e4fd004560a89c5bb18e04476446"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c64e4fd004560a89c5bb18e04476446">&#9670;&#160;</a></span>unit_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring Sensor::unit_</td>
         </tr>
       </table>
   </td>
@@ -1209,8 +1692,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="afb5eb39c10fbd12a93b6c607254638ec" name="afb5eb39c10fbd12a93b6c607254638ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afb5eb39c10fbd12a93b6c607254638ec">&#9670;&#160;</a></span>warningThreshold</h2>
+<a id="ad825bdbd504b8a52d0557b9d17488dd2" name="ad825bdbd504b8a52d0557b9d17488dd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad825bdbd504b8a52d0557b9d17488dd2">&#9670;&#160;</a></span>warningThreshold_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1219,7 +1702,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double Sensor::warningThreshold</td>
+          <td class="memname">double Sensor::warningThreshold_</td>
         </tr>
       </table>
   </td>
@@ -1232,7 +1715,6 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <hr/>该类的文档由以下文件生成:<ul>
-<li>homework/<a class="el" href="_file_name_8cpp.html">FileName.cpp</a></li>
 <li>homework/<a class="el" href="_sensor_8h_source.html">Sensor.h</a></li>
 </ul>
 </div><!-- contents -->
