@@ -1,0 +1,8 @@
+<map id="MonitoringSystem::addSensor" name="MonitoringSystem::addSensor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,202,56"/>
+<area shape="rect" id="Node000002" href="$class_sensor_factory.html#aacaf5d554d68051cf03543142fbd7e42" title=" " alt="" coords="250,29,400,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,40,237,43,232,43,202,45"/>
+<area shape="rect" id="Node000003" href="$_sensor_8h.html#a8d1714411a12e91a76a701e581581b96" title=" " alt="" coords="448,29,535,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,40,435,43,430,43,401,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="463,28,458,21,461,11,473,5,492,3,512,5,524,15,519,13,510,10,492,8,474,10,465,15,463,20,468,30"/>
+</map>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['consoleobserver_0',['ConsoleObserver',['../class_console_observer.html',1,'']]]
+  ['appconfig_0',['AppConfig',['../struct_app_config.html',1,'']]]
 ];

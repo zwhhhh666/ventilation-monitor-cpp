@@ -1,0 +1,13 @@
+<map id="Sensor::setManualValue" name="Sensor::setManualValue">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,168,108"/>
+<area shape="rect" id="Node000002" href="$class_sensor.html#a5b8cd80a4e029a6f3ca135c0fea39ddb" title=" " alt="" coords="216,81,370,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,92,203,94,198,95,169,97"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="424,5,574,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="325,78,417,42,435,38,440,36,419,46,327,83"/>
+<area shape="rect" id="Node000004" href="$class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03" title=" " alt="" coords="439,56,559,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="370,83,427,78,421,79,371,88"/>
+<area shape="rect" id="Node000005" href="$class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="418,107,580,133"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="371,102,405,108,400,108,371,107"/>
+<area shape="rect" id="Node000006" href="$class_sensor.html#a70cfeb919d6b7b60e91c65a9436b5de1" title=" " alt="" coords="429,157,569,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="326,106,419,143,440,152,435,152,417,148,325,111"/>
+</map>

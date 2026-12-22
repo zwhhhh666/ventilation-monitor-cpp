@@ -1,0 +1,7 @@
+<map id="MonitoringSystem::MonitoringSystem" name="MonitoringSystem::MonitoringSystem">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,200,65"/>
+<area shape="rect" id="Node000002" href="$class_monitoring_system.html#afcbea3ec4d9394edbc6d5d848a6978de" title=" " alt="" coords="248,5,417,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,31,234,29,229,30,201,36"/>
+<area shape="rect" id="Node000003" href="$struct_app_config.html#af90596774d61f6e59a6090dde701196c" title=" " alt="" coords="249,56,416,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,52,236,58,230,59,200,57"/>
+</map>

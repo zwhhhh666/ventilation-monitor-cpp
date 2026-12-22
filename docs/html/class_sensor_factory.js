@@ -1,4 +1,5 @@
 var class_sensor_factory =
 [
-    [ "createSensor", "class_sensor_factory.html#addfa64f6687ee5ae046576d69ce5d28a", null ]
+    [ "create", "class_sensor_factory.html#aacaf5d554d68051cf03543142fbd7e42", null ],
+    [ "createRaw", "class_sensor_factory.html#aa1ecd127aed0a6ce11954612e9516545", null ]
 ];

@@ -38,3 +38,25 @@
 [2026-12-22 00:22:06] HeaterTemp: 99.000000 C State: 2
 [2026-12-22 00:22:16] HeaterTemp: 55.000000 C State: 0
 [2026-12-22 00:22:22] ===== 程序退�?/ Завершение программы =====
+[2026-12-23 02:57:42] ===== Program started / 程序启动 =====
+[2026-12-23 02:57:42] Config loaded: C:\Users\zhaoweihe\OneDrive\Desktop\c++ homework\config\sensors.conf
+[2026-12-23 02:57:42] sensor=exhaust_fan_speed name="排风机转速 / Обороты вытяжного вентилятора" value=1376.63 unit="rpm" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] [ALARM] sensor=filter_pressure name="过滤器压差 / Перепад давления фильтра" value=340.799 unit="Pa" state=1 connected=1 fault=0
+[2026-12-23 02:57:42] [ALARM] sensor=heater_temp name="加热器温度 / Температура нагревателя" value=80.0134 unit="°C" state=2 connected=1 fault=0
+[2026-12-23 02:57:42] [ALARM] sensor=humidity name="湿度 / Влажность" value=90.4222 unit="%" state=2 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=supply_fan_speed name="送风机转速 / Обороты приточного вентилятора" value=1347.99 unit="rpm" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=supply_temp name="送风温度 / Температура притока" value=28.492 unit="°C" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=exhaust_fan_speed name="排风机转速 / Обороты вытяжного вентилятора" value=1256.76 unit="rpm" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=filter_pressure name="过滤器压差 / Перепад давления фильтра" value=156.661 unit="Pa" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] [ALARM] sensor=heater_temp name="加热器温度 / Температура нагревателя" value=62.2178 unit="°C" state=1 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=humidity name="湿度 / Влажность" value=36.8491 unit="%" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=supply_fan_speed name="送风机转速 / Обороты приточного вентилятора" value=1421.87 unit="rpm" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=supply_temp name="送风温度 / Температура притока" value=26.8666 unit="°C" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=exhaust_fan_speed name="排风机转速 / Обороты вытяжного вентилятора" value=1351.41 unit="rpm" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=filter_pressure name="过滤器压差 / Перепад давления фильтра" value=209.225 unit="Pa" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] [ALARM] sensor=heater_temp name="加热器温度 / Температура нагревателя" value=71.4496 unit="°C" state=1 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=humidity name="湿度 / Влажность" value=53.5454 unit="%" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=supply_fan_speed name="送风机转速 / Обороты приточного вентилятора" value=1371.07 unit="rpm" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=supply_temp name="送风温度 / Температура притока" value=44.8969 unit="°C" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] sensor=filter_pressure name="过滤器压差 / Перепад давления фильтра" value=80 unit="Pa" state=0 connected=1 fault=0
+[2026-12-23 02:57:42] ===== Program stopped / Программа завершена =====

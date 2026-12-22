@@ -1,0 +1,11 @@
+<map id="MonitoringSystem::setSensorConnected" name="MonitoringSystem::setSensorConnected">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,199,65"/>
+<area shape="rect" id="Node000002" href="$class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="247,5,429,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,31,234,29,229,31,200,36"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#afe5100fee26df3c48a2be7a0cf8916c6" title=" " alt="" coords="262,56,414,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="199,52,249,59,244,60,199,57"/>
+<area shape="rect" id="Node000004" href="$class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="483,31,633,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="414,58,465,55,470,54,414,63"/>
+<area shape="rect" id="Node000005" href="$class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="477,81,639,108"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="414,75,464,84,459,84,414,81"/>
+</map>
