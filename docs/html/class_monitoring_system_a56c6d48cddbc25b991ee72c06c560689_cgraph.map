@@ -1,0 +1,44 @@
+<map id="MonitoringSystem::generateReport" name="MonitoringSystem::generateReport">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,523,190,565"/>
+<area shape="rect" id="Node000002" href="$class_monitoring_system.html#aa6663fc63718e2f09388db55e4a5fa6c" title=" " alt="" coords="241,13,440,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,522,97,435,102,374,113,308,130,238,155,170,190,106,211,77,236,50,242,47,239,51,240,54,215,80,194,109,160,172,135,240,118,309,107,375,102,435,101,522"/>
+<area shape="rect" id="Node000004" href="$class_monitoring_system.html#a627030d9b5027c294f755a5c4b649c51" title=" " alt="" coords="238,64,443,91"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="96,522,100,443,107,389,119,329,136,268,161,207,194,150,236,101,243,97,240,102,240,105,198,153,166,209,141,269,124,331,113,390,106,443,101,523"/>
+<area shape="rect" id="Node000005" href="$_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="277,139,404,165"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="98,522,106,455,128,361,146,311,169,261,199,215,236,175,264,160,261,165,239,179,203,219,174,264,151,313,133,363,112,456,103,523"/>
+<area shape="rect" id="Node000006" href="$class_ventilation_metrics.html#aa431d5908561d6a837ffff4f38374593" title=" " alt="" coords="246,189,434,232"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="100,522,113,466,139,391,157,351,179,311,205,274,236,242,243,239,240,243,239,246,209,278,183,314,162,353,144,393,119,467,105,523"/>
+<area shape="rect" id="Node000007" href="$class_ventilation_metrics.html#a249acfccc7eed3336e9952de52ad98d7" title=" " alt="" coords="257,256,424,299"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="103,521,121,477,148,420,187,360,210,333,236,309,245,304,242,308,239,313,214,336,191,363,153,422,125,479,108,523"/>
+<area shape="rect" id="Node000008" href="$class_ventilation_metrics.html#ac54093dbc297540eb0133948b5f55e3f" title=" " alt="" coords="261,323,420,365"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="109,521,159,450,195,410,236,375,249,370,245,374,239,379,198,414,163,453,114,523"/>
+<area shape="rect" id="Node000009" href="$class_ventilation_metrics.html#ab5cb138be589f6fbe8aa28da26c0f0b6" title=" " alt="" coords="243,389,438,432"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="122,521,173,481,236,442,251,436,248,440,239,446,176,485,126,524"/>
+<area shape="rect" id="Node000010" href="$class_ventilation_metrics.html#a43bcfab67c8b33e1a68dd80f080b328b" title=" " alt="" coords="262,456,418,499"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="176,520,249,501,245,505,179,524"/>
+<area shape="rect" id="Node000011" href="$class_ventilation_metrics.html#a1c86c0bfa479246e3815b25be6f93d79" title=" " alt="" coords="247,523,434,565"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="189,542,233,542,229,546,192,546"/>
+<area shape="rect" id="Node000012" href="$class_maintenance_log.html#a7181aaba2333850a90db4319d673a0a8" title=" " alt="" coords="256,589,425,616"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="188,563,269,584,265,586,190,568"/>
+<area shape="rect" id="Node000013" href="$class_ventilation_metrics.html#a564f4effd79d2c49cfa7b00e3fb72986" title=" " alt="" coords="248,640,433,683"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="130,563,181,595,239,626,254,633,249,635,237,630,178,599,131,568"/>
+<area shape="rect" id="Node000014" href="$class_ventilation_metrics.html#a0eef62a20bbe5126e00962dee7a584be" title=" " alt="" coords="252,707,428,749"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="113,563,166,627,200,662,239,692,248,699,243,700,236,697,197,666,162,631,114,568"/>
+<area shape="rect" id="Node000015" href="$class_ventilation_metrics.html#a7cc1dfcbbc435be2def6917bcb8e5a73" title=" " alt="" coords="247,773,434,816"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="107,563,127,606,155,658,193,713,215,737,239,759,246,765,240,766,236,763,211,741,188,716,150,661,122,608,107,568"/>
+<area shape="rect" id="Node000016" href="$class_ventilation_metrics.html#af2f1bb153ab0f927dc96e070837a4710" title=" " alt="" coords="266,840,414,883"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="103,563,120,618,146,688,185,762,210,796,239,826,255,838,250,839,236,830,206,800,181,765,141,690,115,619,103,568"/>
+<area shape="rect" id="Node000017" href="$class_maintenance_log.html#a174fe0865ed23e0fe24b2a542942e7ab" title=" " alt="" coords="258,907,422,933"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="101,563,113,630,135,718,153,766,176,812,205,855,239,893,247,900,242,900,236,897,200,859,171,815,148,768,130,720,108,631,101,568"/>
+<area shape="rect" id="Node000019" href="$_sensor_8h.html#a22dff75cf363406620931085f8690fdb" title=" " alt="" coords="277,981,404,1008"/>
+<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="101,563,113,636,135,735,153,790,176,845,205,897,240,944,258,960,281,975,276,975,255,964,236,947,200,900,171,847,148,792,130,737,108,637,100,568"/>
+<area shape="rect" id="Node000020" href="$_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="297,1056,384,1083"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="99,563,108,647,127,767,145,833,168,899,200,962,240,1018,260,1036,285,1052,280,1051,257,1040,236,1022,195,964,164,901,139,834,122,768,102,648,99,568"/>
+<area shape="rect" id="Node000003" href="$class_monitoring_system.html#a7d9cbe0e23ab4b7bdd06727d9a6361a0" title=" " alt="" coords="505,5,681,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="438,24,492,25,487,28,441,29"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="299,139,292,130,297,120,314,114,340,112,370,115,386,123,381,125,368,120,340,117,315,119,301,124,298,129,304,138"/>
+<area shape="rect" id="Node000018" href="$class_maintenance_log.html#a15ad8f5b012abfee12b4a02bd3855b55" title=" " alt="" coords="491,907,695,933"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="422,917,478,919,473,921,423,923"/>
+<area shape="poly" id="edge20_Node000019_Node000019" title=" " alt="" coords="299,980,292,973,297,963,314,957,340,955,370,957,386,967,381,966,368,962,340,960,315,962,301,967,298,972,304,982"/>
+<area shape="poly" id="edge22_Node000020_Node000020" title=" " alt="" coords="299,1055,292,1047,297,1037,314,1031,340,1029,370,1032,386,1042,381,1041,368,1037,340,1035,315,1037,301,1041,298,1047,304,1057"/>
+</map>

@@ -111,21 +111,104 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_monitori
   <div class="headertitle"><div class="title">MonitoringSystem类 参考</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_sensor_8h_source.html">Sensor.h</a>&gt;</code></p>
+<div class="dynheader">
+MonitoringSystem 的协作图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system__coll__graph.png" border="0" usemap="#a_monitoring_system_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="a_monitoring_system_coll__map" id="a_monitoring_system_coll__map">
+<area shape="rect" title=" " alt="" coords="111,104,238,131"/>
+<area shape="rect" href="struct_app_config.html" title=" " alt="" coords="5,5,88,32"/>
+<area shape="poly" title=" " alt="" coords="73,40,121,78,157,103,151,104,118,82,71,45"/>
+<area shape="rect" href="class_ventilation_metrics.html" title=" " alt="" coords="112,5,237,32"/>
+<area shape="poly" title=" " alt="" coords="177,46,177,105,172,103,172,49"/>
+<area shape="rect" href="class_maintenance_log.html" title=" " alt="" coords="260,5,377,32"/>
+<area shape="poly" title=" " alt="" coords="294,41,240,82,200,106,198,101,237,78,289,43"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">图例</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
-<tr class="memitem:ad678504acbf3370a2e0adbe058d019d9" id="r_ad678504acbf3370a2e0adbe058d019d9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad678504acbf3370a2e0adbe058d019d9">addSensor</a> (<a class="el" href="class_sensor.html">Sensor</a> *sensor)</td></tr>
-<tr class="memitem:aaf2a915dc6eb9bebb445448e848816f8" id="r_aaf2a915dc6eb9bebb445448e848816f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf2a915dc6eb9bebb445448e848816f8">updateAll</a> ()</td></tr>
-<tr class="memitem:ac1990155e8d1f0237717b054ed2d75c3" id="r_ac1990155e8d1f0237717b054ed2d75c3"><td class="memItemLeft">const vector&lt; <a class="el" href="class_sensor.html">Sensor</a> * &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac1990155e8d1f0237717b054ed2d75c3">getSensorList</a> () const</td></tr>
-<tr class="memitem:a5301f1214e55c5c37a581361db8968bb" id="r_a5301f1214e55c5c37a581361db8968bb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5301f1214e55c5c37a581361db8968bb">printReport</a> () const</td></tr>
-<tr class="memitem:a255934217b9efa098eadc735ad77d078" id="r_a255934217b9efa098eadc735ad77d078"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a255934217b9efa098eadc735ad77d078">printCurrentStatus</a> () const</td></tr>
+<tr class="memitem:a2711df5daa71660e050b0ec5bb0e45e0" id="r_a2711df5daa71660e050b0ec5bb0e45e0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2711df5daa71660e050b0ec5bb0e45e0">MonitoringSystem</a> (<a class="el" href="struct_app_config.html">AppConfig</a> config=<a class="el" href="struct_app_config.html#af90596774d61f6e59a6090dde701196c">AppConfig::defaultConfig</a>())</td></tr>
 <tr class="memitem:a353aeebcbfeba667031f3391edb763cd" id="r_a353aeebcbfeba667031f3391edb763cd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a353aeebcbfeba667031f3391edb763cd">~MonitoringSystem</a> ()</td></tr>
+<tr class="memitem:ad105d062251f89712e59be2ed0e9e148" id="r_ad105d062251f89712e59be2ed0e9e148"><td class="memItemLeft"><a class="el" href="class_sensor.html">Sensor</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ad105d062251f89712e59be2ed0e9e148">addSensor</a> (const <a class="el" href="struct_sensor_config.html">SensorConfig</a> &amp;sensorConfig)</td></tr>
+<tr class="memitem:a710a358241f2e4e6f2d60e24f38e1e65" id="r_a710a358241f2e4e6f2d60e24f38e1e65"><td class="memItemLeft"><a class="el" href="class_sensor.html">Sensor</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a710a358241f2e4e6f2d60e24f38e1e65">addSensor</a> (const std::wstring &amp;name, double warning, double accident, const std::wstring &amp;unit, const std::wstring &amp;id=L&quot;&quot;)</td></tr>
+<tr class="memitem:ab3815a24c26cc59f7210fb0ea45771b7" id="r_ab3815a24c26cc59f7210fb0ea45771b7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab3815a24c26cc59f7210fb0ea45771b7">addObserverToAll</a> (<a class="el" href="class_observer.html">Observer</a> *observer)</td></tr>
+<tr class="memitem:aaa09eadca6c69731e07bf6aead85fd44" id="r_aaa09eadca6c69731e07bf6aead85fd44"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaa09eadca6c69731e07bf6aead85fd44">sampleAll</a> (double dtSeconds)</td></tr>
+<tr class="memitem:aaf2a915dc6eb9bebb445448e848816f8" id="r_aaf2a915dc6eb9bebb445448e848816f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf2a915dc6eb9bebb445448e848816f8">updateAll</a> ()</td></tr>
+<tr class="memitem:a33e0cb82390adbb4a6f77b74c9875f3f" id="r_a33e0cb82390adbb4a6f77b74c9875f3f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a33e0cb82390adbb4a6f77b74c9875f3f">setManualIntervention</a> (bool value)</td></tr>
+<tr class="memitem:a8c2486ebc81b0bebbcf67e4969ab0d65" id="r_a8c2486ebc81b0bebbcf67e4969ab0d65"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8c2486ebc81b0bebbcf67e4969ab0d65">manualIntervention</a> () const</td></tr>
+<tr class="memitem:a7b3e177414c43f0df80024384d1340f3" id="r_a7b3e177414c43f0df80024384d1340f3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7b3e177414c43f0df80024384d1340f3">setFanFault</a> (bool active)</td></tr>
+<tr class="memitem:adc5305bc50905d83605fff3282da737d" id="r_adc5305bc50905d83605fff3282da737d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adc5305bc50905d83605fff3282da737d">setHeaterFault</a> (bool active)</td></tr>
+<tr class="memitem:ad9e4465d2652d65e9a71de26daf6d52d" id="r_ad9e4465d2652d65e9a71de26daf6d52d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad9e4465d2652d65e9a71de26daf6d52d">setSensorConnected</a> (const std::string &amp;id, bool connected, bool critical=false)</td></tr>
+<tr class="memitem:a9c2697d34a71099b14401403a40966d7" id="r_a9c2697d34a71099b14401403a40966d7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9c2697d34a71099b14401403a40966d7">replaceFilter</a> (const std::string &amp;note=&quot;Scheduled replacement / 计划更换&quot;)</td></tr>
+<tr class="memitem:a7d9cbe0e23ab4b7bdd06727d9a6361a0" id="r_a7d9cbe0e23ab4b7bdd06727d9a6361a0"><td class="memItemLeft"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7d9cbe0e23ab4b7bdd06727d9a6361a0">highestState</a> () const</td></tr>
+<tr class="memitem:a627030d9b5027c294f755a5c4b649c51" id="r_a627030d9b5027c294f755a5c4b649c51"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a627030d9b5027c294f755a5c4b649c51">controlMode</a> () const</td></tr>
+<tr class="memitem:aa6663fc63718e2f09388db55e4a5fa6c" id="r_aa6663fc63718e2f09388db55e4a5fa6c"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa6663fc63718e2f09388db55e4a5fa6c">alarmMode</a> () const</td></tr>
+<tr class="memitem:a56c6d48cddbc25b991ee72c06c560689" id="r_a56c6d48cddbc25b991ee72c06c560689"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a56c6d48cddbc25b991ee72c06c560689">generateReport</a> () const</td></tr>
+<tr class="memitem:ada962800eadcc209155ab3c3c6a1cb34" id="r_ada962800eadcc209155ab3c3c6a1cb34"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ada962800eadcc209155ab3c3c6a1cb34">saveReport</a> (const std::filesystem::path &amp;path) const</td></tr>
+<tr class="memitem:aadf4fc7273d8f63d72f10cf2960d5871" id="r_aadf4fc7273d8f63d72f10cf2960d5871"><td class="memItemLeft"><a class="el" href="class_sensor.html">Sensor</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aadf4fc7273d8f63d72f10cf2960d5871">findById</a> (const std::string &amp;id) const</td></tr>
+<tr class="memitem:a9f83482b809a93b27da18d0e165858eb" id="r_a9f83482b809a93b27da18d0e165858eb"><td class="memItemLeft">const std::vector&lt; <a class="el" href="class_sensor.html">Sensor</a> * &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9f83482b809a93b27da18d0e165858eb">getSensorList</a> () const</td></tr>
+<tr class="memitem:ac4fe0a469600b6f71f8dfb5ac1453e11" id="r_ac4fe0a469600b6f71f8dfb5ac1453e11"><td class="memItemLeft"><a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac4fe0a469600b6f71f8dfb5ac1453e11">metrics</a> ()</td></tr>
+<tr class="memitem:af114d20fa18cf698addc273db942fc72" id="r_af114d20fa18cf698addc273db942fc72"><td class="memItemLeft">const <a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#af114d20fa18cf698addc273db942fc72">metrics</a> () const</td></tr>
+<tr class="memitem:a0d2fd98b5218c6769a322bbb75c5d34e" id="r_a0d2fd98b5218c6769a322bbb75c5d34e"><td class="memItemLeft"><a class="el" href="class_maintenance_log.html">MaintenanceLog</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0d2fd98b5218c6769a322bbb75c5d34e">maintenance</a> ()</td></tr>
+<tr class="memitem:afcbea3ec4d9394edbc6d5d848a6978de" id="r_afcbea3ec4d9394edbc6d5d848a6978de"><td class="memItemLeft">const <a class="el" href="struct_app_config.html">AppConfig</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afcbea3ec4d9394edbc6d5d848a6978de">config</a> () const</td></tr>
+<tr class="memitem:aa01a978f129099c2256bcf119383d38f" id="r_aa01a978f129099c2256bcf119383d38f"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa01a978f129099c2256bcf119383d38f">lastError</a> () const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private 属性</h2></td></tr>
-<tr class="memitem:a0df53e66948f03749a0cd11c6f2e1269" id="r_a0df53e66948f03749a0cd11c6f2e1269"><td class="memItemLeft">vector&lt; <a class="el" href="class_sensor.html">Sensor</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0df53e66948f03749a0cd11c6f2e1269">sensors</a></td></tr>
+<tr class="memitem:a41488ebad39103c7ef68bbf8db065a6e" id="r_a41488ebad39103c7ef68bbf8db065a6e"><td class="memItemLeft"><a class="el" href="struct_app_config.html">AppConfig</a>&#160;</td><td class="memItemRight"><a class="el" href="#a41488ebad39103c7ef68bbf8db065a6e">config_</a></td></tr>
+<tr class="memitem:afc7a4b1c37b18f8d42c71435bd6d0393" id="r_afc7a4b1c37b18f8d42c71435bd6d0393"><td class="memItemLeft"><a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a>&#160;</td><td class="memItemRight"><a class="el" href="#afc7a4b1c37b18f8d42c71435bd6d0393">metrics_</a></td></tr>
+<tr class="memitem:a5baab516f860d7b1d4aa1e7ae7ded3f2" id="r_a5baab516f860d7b1d4aa1e7ae7ded3f2"><td class="memItemLeft"><a class="el" href="class_maintenance_log.html">MaintenanceLog</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5baab516f860d7b1d4aa1e7ae7ded3f2">maintenance_</a></td></tr>
+<tr class="memitem:aab4e40a5f9c69f579db5b789818c48ec" id="r_aab4e40a5f9c69f579db5b789818c48ec"><td class="memItemLeft">std::vector&lt; <a class="el" href="class_sensor.html">Sensor</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aab4e40a5f9c69f579db5b789818c48ec">sensors_</a></td></tr>
+<tr class="memitem:a3c9408c826e069c8e2b9ad6165615580" id="r_a3c9408c826e069c8e2b9ad6165615580"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a3c9408c826e069c8e2b9ad6165615580">filterId_</a> = &quot;filter_pressure&quot;</td></tr>
+<tr class="memitem:a2f1e22dbd287ad0140f81341dd14b782" id="r_a2f1e22dbd287ad0140f81341dd14b782"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a2f1e22dbd287ad0140f81341dd14b782">supplyFanId_</a> = &quot;supply_fan_speed&quot;</td></tr>
+<tr class="memitem:a18972120d0192c9e16b072997a54a8a5" id="r_a18972120d0192c9e16b072997a54a8a5"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a18972120d0192c9e16b072997a54a8a5">exhaustFanId_</a> = &quot;exhaust_fan_speed&quot;</td></tr>
+<tr class="memitem:a866d0c74b9c420211642ce961c9cb863" id="r_a866d0c74b9c420211642ce961c9cb863"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a866d0c74b9c420211642ce961c9cb863">heaterId_</a> = &quot;heater_temp&quot;</td></tr>
+<tr class="memitem:aae4a3c2a06f6cf6b6b5ea852f29672df" id="r_aae4a3c2a06f6cf6b6b5ea852f29672df"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aae4a3c2a06f6cf6b6b5ea852f29672df">fanFault_</a> = false</td></tr>
+<tr class="memitem:a475832c7660bf78abe49944fdba5659c" id="r_a475832c7660bf78abe49944fdba5659c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a475832c7660bf78abe49944fdba5659c">heaterFault_</a> = false</td></tr>
+<tr class="memitem:a2b916977dafa9c6e1e367428411b447d" id="r_a2b916977dafa9c6e1e367428411b447d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2b916977dafa9c6e1e367428411b447d">manualIntervention_</a> = false</td></tr>
+<tr class="memitem:a82c52b4b69871039d95ca2fdf831d470" id="r_a82c52b4b69871039d95ca2fdf831d470"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a82c52b4b69871039d95ca2fdf831d470">lastError_</a></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="a2711df5daa71660e050b0ec5bb0e45e0" name="a2711df5daa71660e050b0ec5bb0e45e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2711df5daa71660e050b0ec5bb0e45e0">&#9670;&#160;</a></span>MonitoringSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">MonitoringSystem::MonitoringSystem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_app_config.html">AppConfig</a></td>          <td class="paramname"><span class="paramname"><em>config</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="struct_app_config.html#af90596774d61f6e59a6090dde701196c">AppConfig::defaultConfig</a>()</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_a2711df5daa71660e050b0ec5bb0e45e0_cgraph.png" border="0" usemap="#aclass_monitoring_system_a2711df5daa71660e050b0ec5bb0e45e0_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_a2711df5daa71660e050b0ec5bb0e45e0_cgraph" id="aclass_monitoring_system_a2711df5daa71660e050b0ec5bb0e45e0_cgraph">
+<area shape="rect" title=" " alt="" coords="5,23,200,65"/>
+<area shape="rect" href="class_monitoring_system.html#afcbea3ec4d9394edbc6d5d848a6978de" title=" " alt="" coords="248,5,417,32"/>
+<area shape="poly" title=" " alt="" coords="200,31,234,29,229,30,201,36"/>
+<area shape="rect" href="struct_app_config.html#af90596774d61f6e59a6090dde701196c" title=" " alt="" coords="249,56,416,83"/>
+<area shape="poly" title=" " alt="" coords="200,52,236,58,230,59,200,57"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a353aeebcbfeba667031f3391edb763cd" name="a353aeebcbfeba667031f3391edb763cd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a353aeebcbfeba667031f3391edb763cd">&#9670;&#160;</a></span>~MonitoringSystem()</h2>
 
@@ -152,8 +235,8 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
-<a id="ad678504acbf3370a2e0adbe058d019d9" name="ad678504acbf3370a2e0adbe058d019d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad678504acbf3370a2e0adbe058d019d9">&#9670;&#160;</a></span>addSensor()</h2>
+<a id="ab3815a24c26cc59f7210fb0ea45771b7" name="ab3815a24c26cc59f7210fb0ea45771b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3815a24c26cc59f7210fb0ea45771b7">&#9670;&#160;</a></span>addObserverToAll()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -162,9 +245,9 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void MonitoringSystem::addSensor </td>
+          <td class="memname">void MonitoringSystem::addObserverToAll </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_sensor.html">Sensor</a> *</td>          <td class="paramname"><span class="paramname"><em>sensor</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="class_observer.html">Observer</a> *</td>          <td class="paramname"><span class="paramname"><em>observer</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -177,8 +260,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="ac1990155e8d1f0237717b054ed2d75c3" name="ac1990155e8d1f0237717b054ed2d75c3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac1990155e8d1f0237717b054ed2d75c3">&#9670;&#160;</a></span>getSensorList()</h2>
+<a id="ad105d062251f89712e59be2ed0e9e148" name="ad105d062251f89712e59be2ed0e9e148"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad105d062251f89712e59be2ed0e9e148">&#9670;&#160;</a></span>addSensor() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -187,7 +270,136 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const vector&lt; <a class="el" href="class_sensor.html">Sensor</a> * &gt; &amp; MonitoringSystem::getSensorList </td>
+          <td class="memname"><a class="el" href="class_sensor.html">Sensor</a> * MonitoringSystem::addSensor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_sensor_config.html">SensorConfig</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sensorConfig</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_ad105d062251f89712e59be2ed0e9e148_cgraph.png" border="0" usemap="#aclass_monitoring_system_ad105d062251f89712e59be2ed0e9e148_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_ad105d062251f89712e59be2ed0e9e148_cgraph" id="aclass_monitoring_system_ad105d062251f89712e59be2ed0e9e148_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,202,56"/>
+<area shape="rect" href="class_sensor_factory.html#aacaf5d554d68051cf03543142fbd7e42" title=" " alt="" coords="250,29,400,56"/>
+<area shape="poly" title=" " alt="" coords="202,40,237,43,232,43,202,45"/>
+<area shape="rect" href="_sensor_8h.html#a8d1714411a12e91a76a701e581581b96" title=" " alt="" coords="448,29,535,56"/>
+<area shape="poly" title=" " alt="" coords="401,40,435,43,430,43,401,45"/>
+<area shape="poly" title=" " alt="" coords="463,28,458,21,461,11,473,5,492,3,512,5,524,15,519,13,510,10,492,8,474,10,465,15,463,20,468,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a710a358241f2e4e6f2d60e24f38e1e65" name="a710a358241f2e4e6f2d60e24f38e1e65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a710a358241f2e4e6f2d60e24f38e1e65">&#9670;&#160;</a></span>addSensor() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_sensor.html">Sensor</a> * MonitoringSystem::addSensor </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>warning</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>accident</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>unit</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">L&quot;&quot;</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_a710a358241f2e4e6f2d60e24f38e1e65_cgraph.png" border="0" usemap="#aclass_monitoring_system_a710a358241f2e4e6f2d60e24f38e1e65_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_a710a358241f2e4e6f2d60e24f38e1e65_cgraph" id="aclass_monitoring_system_a710a358241f2e4e6f2d60e24f38e1e65_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,202,32"/>
+<area shape="rect" href="class_sensor_factory.html#aa1ecd127aed0a6ce11954612e9516545" title=" " alt="" coords="250,5,427,32"/>
+<area shape="poly" title=" " alt="" coords="202,16,236,19,231,19,202,21"/>
+<area shape="rect" href="class_sensor.html#a718cc528786fea9969420d28f6ce59e1" title=" " alt="" coords="475,5,586,32"/>
+<area shape="poly" title=" " alt="" coords="427,16,462,19,457,19,427,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa6663fc63718e2f09388db55e4a5fa6c" name="aa6663fc63718e2f09388db55e4a5fa6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6663fc63718e2f09388db55e4a5fa6c">&#9670;&#160;</a></span>alarmMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::alarmMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_aa6663fc63718e2f09388db55e4a5fa6c_cgraph.png" border="0" usemap="#aclass_monitoring_system_aa6663fc63718e2f09388db55e4a5fa6c_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_aa6663fc63718e2f09388db55e4a5fa6c_cgraph" id="aclass_monitoring_system_aa6663fc63718e2f09388db55e4a5fa6c_cgraph">
+<area shape="rect" title=" " alt="" coords="5,13,204,40"/>
+<area shape="rect" href="class_monitoring_system.html#a7d9cbe0e23ab4b7bdd06727d9a6361a0" title=" " alt="" coords="252,5,428,48"/>
+<area shape="poly" title=" " alt="" coords="204,24,239,26,233,27,204,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="afcbea3ec4d9394edbc6d5d848a6978de" name="afcbea3ec4d9394edbc6d5d848a6978de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcbea3ec4d9394edbc6d5d848a6978de">&#9670;&#160;</a></span>config()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_app_config.html">AppConfig</a> &amp; MonitoringSystem::config </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -202,8 +414,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a255934217b9efa098eadc735ad77d078" name="a255934217b9efa098eadc735ad77d078"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a255934217b9efa098eadc735ad77d078">&#9670;&#160;</a></span>printCurrentStatus()</h2>
+<a id="a627030d9b5027c294f755a5c4b649c51" name="a627030d9b5027c294f755a5c4b649c51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a627030d9b5027c294f755a5c4b649c51">&#9670;&#160;</a></span>controlMode()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -212,7 +424,7 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void MonitoringSystem::printCurrentStatus </td>
+          <td class="memname">std::string MonitoringSystem::controlMode </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -227,8 +439,8 @@ Private 属性</h2></td></tr>
 
 </div>
 </div>
-<a id="a5301f1214e55c5c37a581361db8968bb" name="a5301f1214e55c5c37a581361db8968bb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5301f1214e55c5c37a581361db8968bb">&#9670;&#160;</a></span>printReport()</h2>
+<a id="aadf4fc7273d8f63d72f10cf2960d5871" name="aadf4fc7273d8f63d72f10cf2960d5871"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadf4fc7273d8f63d72f10cf2960d5871">&#9670;&#160;</a></span>findById()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -237,7 +449,32 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void MonitoringSystem::printReport </td>
+          <td class="memname"><a class="el" href="class_sensor.html">Sensor</a> * MonitoringSystem::findById </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a56c6d48cddbc25b991ee72c06c560689" name="a56c6d48cddbc25b991ee72c06c560689"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56c6d48cddbc25b991ee72c06c560689">&#9670;&#160;</a></span>generateReport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::generateReport </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -249,6 +486,583 @@ Private 属性</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_a56c6d48cddbc25b991ee72c06c560689_cgraph.png" border="0" usemap="#aclass_monitoring_system_a56c6d48cddbc25b991ee72c06c560689_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_a56c6d48cddbc25b991ee72c06c560689_cgraph" id="aclass_monitoring_system_a56c6d48cddbc25b991ee72c06c560689_cgraph">
+<area shape="rect" title=" " alt="" coords="5,523,190,565"/>
+<area shape="rect" href="class_monitoring_system.html#aa6663fc63718e2f09388db55e4a5fa6c" title=" " alt="" coords="241,13,440,40"/>
+<area shape="poly" title=" " alt="" coords="95,522,97,435,102,374,113,308,130,238,155,170,190,106,211,77,236,50,242,47,239,51,240,54,215,80,194,109,160,172,135,240,118,309,107,375,102,435,101,522"/>
+<area shape="rect" href="class_monitoring_system.html#a627030d9b5027c294f755a5c4b649c51" title=" " alt="" coords="238,64,443,91"/>
+<area shape="poly" title=" " alt="" coords="96,522,100,443,107,389,119,329,136,268,161,207,194,150,236,101,243,97,240,102,240,105,198,153,166,209,141,269,124,331,113,390,106,443,101,523"/>
+<area shape="rect" href="_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="277,139,404,165"/>
+<area shape="poly" title=" " alt="" coords="98,522,106,455,128,361,146,311,169,261,199,215,236,175,264,160,261,165,239,179,203,219,174,264,151,313,133,363,112,456,103,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#aa431d5908561d6a837ffff4f38374593" title=" " alt="" coords="246,189,434,232"/>
+<area shape="poly" title=" " alt="" coords="100,522,113,466,139,391,157,351,179,311,205,274,236,242,243,239,240,243,239,246,209,278,183,314,162,353,144,393,119,467,105,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#a249acfccc7eed3336e9952de52ad98d7" title=" " alt="" coords="257,256,424,299"/>
+<area shape="poly" title=" " alt="" coords="103,521,121,477,148,420,187,360,210,333,236,309,245,304,242,308,239,313,214,336,191,363,153,422,125,479,108,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#ac54093dbc297540eb0133948b5f55e3f" title=" " alt="" coords="261,323,420,365"/>
+<area shape="poly" title=" " alt="" coords="109,521,159,450,195,410,236,375,249,370,245,374,239,379,198,414,163,453,114,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#ab5cb138be589f6fbe8aa28da26c0f0b6" title=" " alt="" coords="243,389,438,432"/>
+<area shape="poly" title=" " alt="" coords="122,521,173,481,236,442,251,436,248,440,239,446,176,485,126,524"/>
+<area shape="rect" href="class_ventilation_metrics.html#a43bcfab67c8b33e1a68dd80f080b328b" title=" " alt="" coords="262,456,418,499"/>
+<area shape="poly" title=" " alt="" coords="176,520,249,501,245,505,179,524"/>
+<area shape="rect" href="class_ventilation_metrics.html#a1c86c0bfa479246e3815b25be6f93d79" title=" " alt="" coords="247,523,434,565"/>
+<area shape="poly" title=" " alt="" coords="189,542,233,542,229,546,192,546"/>
+<area shape="rect" href="class_maintenance_log.html#a7181aaba2333850a90db4319d673a0a8" title=" " alt="" coords="256,589,425,616"/>
+<area shape="poly" title=" " alt="" coords="188,563,269,584,265,586,190,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#a564f4effd79d2c49cfa7b00e3fb72986" title=" " alt="" coords="248,640,433,683"/>
+<area shape="poly" title=" " alt="" coords="130,563,181,595,239,626,254,633,249,635,237,630,178,599,131,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#a0eef62a20bbe5126e00962dee7a584be" title=" " alt="" coords="252,707,428,749"/>
+<area shape="poly" title=" " alt="" coords="113,563,166,627,200,662,239,692,248,699,243,700,236,697,197,666,162,631,114,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#a7cc1dfcbbc435be2def6917bcb8e5a73" title=" " alt="" coords="247,773,434,816"/>
+<area shape="poly" title=" " alt="" coords="107,563,127,606,155,658,193,713,215,737,239,759,246,765,240,766,236,763,211,741,188,716,150,661,122,608,107,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#af2f1bb153ab0f927dc96e070837a4710" title=" " alt="" coords="266,840,414,883"/>
+<area shape="poly" title=" " alt="" coords="103,563,120,618,146,688,185,762,210,796,239,826,255,838,250,839,236,830,206,800,181,765,141,690,115,619,103,568"/>
+<area shape="rect" href="class_maintenance_log.html#a174fe0865ed23e0fe24b2a542942e7ab" title=" " alt="" coords="258,907,422,933"/>
+<area shape="poly" title=" " alt="" coords="101,563,113,630,135,718,153,766,176,812,205,855,239,893,247,900,242,900,236,897,200,859,171,815,148,768,130,720,108,631,101,568"/>
+<area shape="rect" href="_sensor_8h.html#a22dff75cf363406620931085f8690fdb" title=" " alt="" coords="277,981,404,1008"/>
+<area shape="poly" title=" " alt="" coords="101,563,113,636,135,735,153,790,176,845,205,897,240,944,258,960,281,975,276,975,255,964,236,947,200,900,171,847,148,792,130,737,108,637,100,568"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="297,1056,384,1083"/>
+<area shape="poly" title=" " alt="" coords="99,563,108,647,127,767,145,833,168,899,200,962,240,1018,260,1036,285,1052,280,1051,257,1040,236,1022,195,964,164,901,139,834,122,768,102,648,99,568"/>
+<area shape="rect" href="class_monitoring_system.html#a7d9cbe0e23ab4b7bdd06727d9a6361a0" title=" " alt="" coords="505,5,681,48"/>
+<area shape="poly" title=" " alt="" coords="438,24,492,25,487,28,441,29"/>
+<area shape="poly" title=" " alt="" coords="299,139,292,130,297,120,314,114,340,112,370,115,386,123,381,125,368,120,340,117,315,119,301,124,298,129,304,138"/>
+<area shape="rect" href="class_maintenance_log.html#a15ad8f5b012abfee12b4a02bd3855b55" title=" " alt="" coords="491,907,695,933"/>
+<area shape="poly" title=" " alt="" coords="422,917,478,919,473,921,423,923"/>
+<area shape="poly" title=" " alt="" coords="299,980,292,973,297,963,314,957,340,955,370,957,386,967,381,966,368,962,340,960,315,962,301,967,298,972,304,982"/>
+<area shape="poly" title=" " alt="" coords="299,1055,292,1047,297,1037,314,1031,340,1029,370,1032,386,1042,381,1041,368,1037,340,1035,315,1037,301,1041,298,1047,304,1057"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a9f83482b809a93b27da18d0e165858eb" name="a9f83482b809a93b27da18d0e165858eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f83482b809a93b27da18d0e165858eb">&#9670;&#160;</a></span>getSensorList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; <a class="el" href="class_sensor.html">Sensor</a> * &gt; &amp; MonitoringSystem::getSensorList </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7d9cbe0e23ab4b7bdd06727d9a6361a0" name="a7d9cbe0e23ab4b7bdd06727d9a6361a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d9cbe0e23ab4b7bdd06727d9a6361a0">&#9670;&#160;</a></span>highestState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_sensor_8h.html#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> MonitoringSystem::highestState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa01a978f129099c2256bcf119383d38f" name="aa01a978f129099c2256bcf119383d38f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa01a978f129099c2256bcf119383d38f">&#9670;&#160;</a></span>lastError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::lastError </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0d2fd98b5218c6769a322bbb75c5d34e" name="a0d2fd98b5218c6769a322bbb75c5d34e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d2fd98b5218c6769a322bbb75c5d34e">&#9670;&#160;</a></span>maintenance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_maintenance_log.html">MaintenanceLog</a> &amp; MonitoringSystem::maintenance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8c2486ebc81b0bebbcf67e4969ab0d65" name="a8c2486ebc81b0bebbcf67e4969ab0d65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c2486ebc81b0bebbcf67e4969ab0d65">&#9670;&#160;</a></span>manualIntervention()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::manualIntervention </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac4fe0a469600b6f71f8dfb5ac1453e11" name="ac4fe0a469600b6f71f8dfb5ac1453e11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4fe0a469600b6f71f8dfb5ac1453e11">&#9670;&#160;</a></span>metrics() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a> &amp; MonitoringSystem::metrics </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af114d20fa18cf698addc273db942fc72" name="af114d20fa18cf698addc273db942fc72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af114d20fa18cf698addc273db942fc72">&#9670;&#160;</a></span>metrics() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a> &amp; MonitoringSystem::metrics </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9c2697d34a71099b14401403a40966d7" name="a9c2697d34a71099b14401403a40966d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c2697d34a71099b14401403a40966d7">&#9670;&#160;</a></span>replaceFilter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::replaceFilter </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>note</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;Scheduled&#160;replacement&#160;/&#160;计划更换&quot;</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_a9c2697d34a71099b14401403a40966d7_cgraph.png" border="0" usemap="#aclass_monitoring_system_a9c2697d34a71099b14401403a40966d7_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_a9c2697d34a71099b14401403a40966d7_cgraph" id="aclass_monitoring_system_a9c2697d34a71099b14401403a40966d7_cgraph">
+<area shape="rect" title=" " alt="" coords="5,161,182,204"/>
+<area shape="rect" href="class_maintenance_log.html#af8d0497afe66557a86fbbf60dcfb0348" title=" " alt="" coords="230,43,473,69"/>
+<area shape="poly" title=" " alt="" coords="115,159,165,118,196,97,229,79,249,73,245,76,231,84,198,101,168,122,119,163"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="260,93,442,120"/>
+<area shape="poly" title=" " alt="" coords="146,159,229,129,263,122,258,125,230,135,149,163"/>
+<area shape="rect" href="class_maintenance_log.html#a7181aaba2333850a90db4319d673a0a8" title=" " alt="" coords="267,144,436,171"/>
+<area shape="poly" title=" " alt="" coords="181,172,254,166,249,169,183,176"/>
+<area shape="rect" href="class_sensor.html#ab8dcee9826f02076fb11b5b2b2822c76" title=" " alt="" coords="289,195,414,221"/>
+<area shape="poly" title=" " alt="" coords="182,189,276,199,271,202,183,194"/>
+<area shape="rect" href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8" title=" " alt="" coords="291,245,412,272"/>
+<area shape="poly" title=" " alt="" coords="147,202,230,231,279,244,274,246,229,236,147,207"/>
+<area shape="rect" href="class_sensor.html#a96eee648f0c6b5877937f69a0fedb05c" title=" " alt="" coords="270,296,432,323"/>
+<area shape="poly" title=" " alt="" coords="117,202,168,243,198,264,231,282,259,293,253,294,229,286,196,269,165,248,117,207"/>
+<area shape="rect" href="class_maintenance_log.html#a40b89541e4e19354d4ad6f6fdaa4c304" title=" " alt="" coords="521,5,687,32"/>
+<area shape="poly" title=" " alt="" coords="445,40,508,32,503,34,447,45"/>
+<area shape="rect" href="_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="541,80,667,107"/>
+<area shape="poly" title=" " alt="" coords="446,67,528,81,523,83,447,73"/>
+<area shape="rect" href="class_maintenance_log.html#aea22a72d0e9fb717ba5ddd812dc968e3" title=" " alt="" coords="735,5,925,32"/>
+<area shape="poly" title=" " alt="" coords="687,16,722,18,717,19,689,21"/>
+<area shape="poly" title=" " alt="" coords="566,79,559,71,564,61,579,55,604,53,631,56,647,65,641,65,630,61,604,59,580,61,568,65,565,71,571,80"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="560,195,648,221"/>
+<area shape="poly" title=" " alt="" coords="413,205,548,207,542,209,414,211"/>
+<area shape="poly" title=" " alt="" coords="566,193,559,186,564,176,579,170,604,168,631,171,647,179,641,179,630,176,604,173,580,175,568,180,565,185,571,195"/>
+<area shape="rect" href="class_sensor.html#a5b8cd80a4e029a6f3ca135c0fea39ddb" title=" " alt="" coords="527,296,681,323"/>
+<area shape="poly" title=" " alt="" coords="433,307,514,309,509,310,433,312"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="755,220,905,247"/>
+<area shape="poly" title=" " alt="" coords="637,293,734,256,757,252,762,251,736,261,639,298"/>
+<area shape="rect" href="class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03" title=" " alt="" coords="770,271,890,297"/>
+<area shape="poly" title=" " alt="" coords="681,298,757,292,752,293,682,303"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="749,321,911,348"/>
+<area shape="poly" title=" " alt="" coords="682,315,736,324,731,324,682,321"/>
+<area shape="rect" href="class_sensor.html#a70cfeb919d6b7b60e91c65a9436b5de1" title=" " alt="" coords="760,372,900,399"/>
+<area shape="poly" title=" " alt="" coords="639,321,736,357,762,368,757,367,734,363,638,326"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aaa09eadca6c69731e07bf6aead85fd44" name="aaa09eadca6c69731e07bf6aead85fd44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa09eadca6c69731e07bf6aead85fd44">&#9670;&#160;</a></span>sampleAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MonitoringSystem::sampleAll </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dtSeconds</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_aaa09eadca6c69731e07bf6aead85fd44_cgraph.png" border="0" usemap="#aclass_monitoring_system_aaa09eadca6c69731e07bf6aead85fd44_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_aaa09eadca6c69731e07bf6aead85fd44_cgraph" id="aclass_monitoring_system_aaa09eadca6c69731e07bf6aead85fd44_cgraph">
+<area shape="rect" title=" " alt="" coords="5,123,197,149"/>
+<area shape="rect" href="class_ventilation_metrics.html#ac6c31e205ac3f07692c8331caa979457" title=" " alt="" coords="267,5,405,48"/>
+<area shape="poly" title=" " alt="" coords="124,120,178,90,244,58,260,53,256,56,246,62,181,95,128,124"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="245,72,427,99"/>
+<area shape="poly" title=" " alt="" coords="165,120,258,101,254,104,167,125"/>
+<area shape="rect" href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8" title=" " alt="" coords="276,123,396,149"/>
+<area shape="poly" title=" " alt="" coords="197,133,263,135,258,137,198,139"/>
+<area shape="rect" href="class_sensor.html#a0c4928c2312f173fedf877ac8ff6a41d" title=" " alt="" coords="264,173,408,200"/>
+<area shape="poly" title=" " alt="" coords="166,147,258,168,253,171,166,153"/>
+<area shape="rect" href="class_ventilation_metrics.html#afabfedc74d97372ab5e477a8b870a16f" title=" " alt="" coords="274,224,398,267"/>
+<area shape="poly" title=" " alt="" coords="126,147,181,177,246,210,262,218,257,218,244,214,178,182,126,153"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ada962800eadcc209155ab3c3c6a1cb34" name="ada962800eadcc209155ab3c3c6a1cb34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada962800eadcc209155ab3c3c6a1cb34">&#9670;&#160;</a></span>saveReport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::saveReport </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_ada962800eadcc209155ab3c3c6a1cb34_cgraph.png" border="0" usemap="#aclass_monitoring_system_ada962800eadcc209155ab3c3c6a1cb34_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_ada962800eadcc209155ab3c3c6a1cb34_cgraph" id="aclass_monitoring_system_ada962800eadcc209155ab3c3c6a1cb34_cgraph">
+<area shape="rect" title=" " alt="" coords="5,531,207,557"/>
+<area shape="rect" href="class_monitoring_system.html#a56c6d48cddbc25b991ee72c06c560689" title=" " alt="" coords="255,523,439,565"/>
+<area shape="poly" title=" " alt="" coords="206,542,241,542,237,546,209,546"/>
+<area shape="rect" href="class_monitoring_system.html#aa6663fc63718e2f09388db55e4a5fa6c" title=" " alt="" coords="490,13,689,40"/>
+<area shape="poly" title=" " alt="" coords="345,521,346,435,352,374,362,308,379,238,404,170,439,106,461,77,485,50,492,47,489,51,489,54,465,80,444,109,409,172,384,240,367,309,357,375,351,435,350,523"/>
+<area shape="rect" href="class_monitoring_system.html#a627030d9b5027c294f755a5c4b649c51" title=" " alt="" coords="487,64,692,91"/>
+<area shape="poly" title=" " alt="" coords="345,522,350,443,357,389,368,329,386,268,410,207,443,150,485,101,492,97,489,101,489,105,447,153,415,209,391,269,373,331,362,390,355,443,351,523"/>
+<area shape="rect" href="_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="526,139,653,165"/>
+<area shape="poly" title=" " alt="" coords="347,522,356,455,378,361,395,311,419,261,448,215,485,175,513,161,510,165,489,179,453,219,423,264,400,313,383,363,361,456,352,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#aa431d5908561d6a837ffff4f38374593" title=" " alt="" coords="496,189,684,232"/>
+<area shape="poly" title=" " alt="" coords="350,521,363,466,388,391,406,351,428,311,454,274,485,242,492,239,489,243,489,246,458,278,433,314,411,353,393,393,368,467,355,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#a249acfccc7eed3336e9952de52ad98d7" title=" " alt="" coords="506,256,673,299"/>
+<area shape="poly" title=" " alt="" coords="353,521,370,477,398,420,436,360,459,333,485,309,495,304,491,308,489,313,463,336,440,363,402,422,375,479,358,523"/>
+<area shape="rect" href="class_ventilation_metrics.html#ac54093dbc297540eb0133948b5f55e3f" title=" " alt="" coords="510,323,669,365"/>
+<area shape="poly" title=" " alt="" coords="358,521,408,450,444,410,485,375,498,370,494,373,489,379,448,414,412,453,363,524"/>
+<area shape="rect" href="class_ventilation_metrics.html#ab5cb138be589f6fbe8aa28da26c0f0b6" title=" " alt="" coords="492,389,687,432"/>
+<area shape="poly" title=" " alt="" coords="371,520,423,481,486,442,501,437,497,440,488,446,426,485,375,524"/>
+<area shape="rect" href="class_ventilation_metrics.html#a43bcfab67c8b33e1a68dd80f080b328b" title=" " alt="" coords="512,456,668,499"/>
+<area shape="poly" title=" " alt="" coords="426,520,498,501,494,504,429,524"/>
+<area shape="rect" href="class_ventilation_metrics.html#a1c86c0bfa479246e3815b25be6f93d79" title=" " alt="" coords="496,523,683,565"/>
+<area shape="poly" title=" " alt="" coords="439,542,483,543,478,545,441,546"/>
+<area shape="rect" href="class_maintenance_log.html#a7181aaba2333850a90db4319d673a0a8" title=" " alt="" coords="505,589,674,616"/>
+<area shape="poly" title=" " alt="" coords="437,563,519,584,514,586,439,569"/>
+<area shape="rect" href="class_ventilation_metrics.html#a564f4effd79d2c49cfa7b00e3fb72986" title=" " alt="" coords="497,640,682,683"/>
+<area shape="poly" title=" " alt="" coords="379,563,430,595,488,626,503,633,498,634,486,630,428,599,380,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#a0eef62a20bbe5126e00962dee7a584be" title=" " alt="" coords="502,707,678,749"/>
+<area shape="poly" title=" " alt="" coords="363,563,415,627,450,662,489,692,498,699,492,700,485,697,446,666,411,631,362,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#a7cc1dfcbbc435be2def6917bcb8e5a73" title=" " alt="" coords="496,773,683,816"/>
+<area shape="poly" title=" " alt="" coords="357,563,377,606,404,658,442,713,464,737,489,759,495,765,490,765,485,763,460,741,438,716,400,661,372,608,356,568"/>
+<area shape="rect" href="class_ventilation_metrics.html#af2f1bb153ab0f927dc96e070837a4710" title=" " alt="" coords="516,840,664,883"/>
+<area shape="poly" title=" " alt="" coords="353,563,369,618,395,688,434,762,460,796,489,826,504,839,499,838,485,830,456,800,430,765,390,690,364,619,352,568"/>
+<area shape="rect" href="class_maintenance_log.html#a174fe0865ed23e0fe24b2a542942e7ab" title=" " alt="" coords="508,907,672,933"/>
+<area shape="poly" title=" " alt="" coords="351,563,362,630,385,718,402,766,425,812,454,855,489,893,497,901,491,900,485,897,450,859,421,815,398,768,380,720,357,631,349,568"/>
+<area shape="rect" href="_sensor_8h.html#a22dff75cf363406620931085f8690fdb" title=" " alt="" coords="526,981,653,1008"/>
+<area shape="poly" title=" " alt="" coords="351,563,362,636,385,735,402,790,425,845,454,897,489,944,508,960,531,975,525,974,504,964,485,947,449,900,420,847,397,792,379,737,357,637,349,568"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="546,1056,633,1083"/>
+<area shape="poly" title=" " alt="" coords="349,563,357,647,376,767,394,833,418,899,449,962,489,1018,509,1036,534,1052,529,1051,506,1040,485,1022,445,964,413,901,389,834,371,768,352,648,348,568"/>
+<area shape="rect" href="class_monitoring_system.html#a7d9cbe0e23ab4b7bdd06727d9a6361a0" title=" " alt="" coords="754,5,931,48"/>
+<area shape="poly" title=" " alt="" coords="688,24,741,25,737,28,690,29"/>
+<area shape="poly" title=" " alt="" coords="548,138,542,130,547,120,563,114,590,112,619,115,636,123,630,125,618,120,590,117,564,119,550,124,547,129,554,138"/>
+<area shape="rect" href="class_maintenance_log.html#a15ad8f5b012abfee12b4a02bd3855b55" title=" " alt="" coords="740,907,945,933"/>
+<area shape="poly" title=" " alt="" coords="672,917,728,920,722,920,672,923"/>
+<area shape="poly" title=" " alt="" coords="549,980,542,973,547,963,563,957,590,955,619,957,636,967,630,966,618,962,590,960,564,962,550,967,547,972,554,982"/>
+<area shape="poly" title=" " alt="" coords="549,1054,542,1047,547,1037,563,1031,590,1029,619,1032,636,1042,630,1041,618,1037,590,1035,564,1037,550,1041,547,1047,554,1057"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7b3e177414c43f0df80024384d1340f3" name="a7b3e177414c43f0df80024384d1340f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b3e177414c43f0df80024384d1340f3">&#9670;&#160;</a></span>setFanFault()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MonitoringSystem::setFanFault </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>active</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_a7b3e177414c43f0df80024384d1340f3_cgraph.png" border="0" usemap="#aclass_monitoring_system_a7b3e177414c43f0df80024384d1340f3_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_a7b3e177414c43f0df80024384d1340f3_cgraph" id="aclass_monitoring_system_a7b3e177414c43f0df80024384d1340f3_cgraph">
+<area shape="rect" title=" " alt="" coords="5,48,180,91"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="228,5,410,32"/>
+<area shape="poly" title=" " alt="" coords="179,47,244,35,239,37,181,52"/>
+<area shape="rect" href="class_sensor.html#afe5100fee26df3c48a2be7a0cf8916c6" title=" " alt="" coords="243,56,394,83"/>
+<area shape="poly" title=" " alt="" coords="180,67,230,68,225,70,181,72"/>
+<area shape="rect" href="class_sensor.html#a99e504600739b688ec13b25fd1f4df14" title=" " alt="" coords="260,107,378,133"/>
+<area shape="poly" title=" " alt="" coords="180,86,248,103,242,104,180,92"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="464,107,614,133"/>
+<area shape="poly" title=" " alt="" coords="380,81,466,102,461,103,380,86"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="458,56,620,83"/>
+<area shape="poly" title=" " alt="" coords="395,67,445,69,440,70,395,72"/>
+<area shape="poly" title=" " alt="" coords="378,117,451,120,445,120,378,123"/>
+<area shape="poly" title=" " alt="" coords="377,104,461,87,466,86,379,109"/>
+<area shape="rect" href="class_sensor.html#ae523da1b27dc8c69ad143a5f70ff81a6" title=" " alt="" coords="474,157,604,184"/>
+<area shape="poly" title=" " alt="" coords="378,131,466,153,461,153,378,136"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="adc5305bc50905d83605fff3282da737d" name="adc5305bc50905d83605fff3282da737d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc5305bc50905d83605fff3282da737d">&#9670;&#160;</a></span>setHeaterFault()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MonitoringSystem::setHeaterFault </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>active</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_adc5305bc50905d83605fff3282da737d_cgraph.png" border="0" usemap="#aclass_monitoring_system_adc5305bc50905d83605fff3282da737d_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_adc5305bc50905d83605fff3282da737d_cgraph" id="aclass_monitoring_system_adc5305bc50905d83605fff3282da737d_cgraph">
+<area shape="rect" title=" " alt="" coords="5,48,197,91"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="245,5,427,32"/>
+<area shape="poly" title=" " alt="" coords="196,46,258,35,253,37,198,51"/>
+<area shape="rect" href="class_sensor.html#afe5100fee26df3c48a2be7a0cf8916c6" title=" " alt="" coords="260,56,412,83"/>
+<area shape="poly" title=" " alt="" coords="197,67,247,68,242,70,198,72"/>
+<area shape="rect" href="class_sensor.html#a99e504600739b688ec13b25fd1f4df14" title=" " alt="" coords="277,107,394,133"/>
+<area shape="poly" title=" " alt="" coords="197,87,265,104,260,105,197,93"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="481,107,631,133"/>
+<area shape="poly" title=" " alt="" coords="397,81,483,102,478,103,397,86"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="475,56,637,83"/>
+<area shape="poly" title=" " alt="" coords="412,67,462,69,457,70,412,72"/>
+<area shape="poly" title=" " alt="" coords="395,117,468,120,462,120,395,123"/>
+<area shape="poly" title=" " alt="" coords="394,104,478,87,483,86,396,109"/>
+<area shape="rect" href="class_sensor.html#ae523da1b27dc8c69ad143a5f70ff81a6" title=" " alt="" coords="491,157,621,184"/>
+<area shape="poly" title=" " alt="" coords="395,131,483,153,478,153,395,136"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a33e0cb82390adbb4a6f77b74c9875f3f" name="a33e0cb82390adbb4a6f77b74c9875f3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33e0cb82390adbb4a6f77b74c9875f3f">&#9670;&#160;</a></span>setManualIntervention()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MonitoringSystem::setManualIntervention </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad9e4465d2652d65e9a71de26daf6d52d" name="ad9e4465d2652d65e9a71de26daf6d52d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9e4465d2652d65e9a71de26daf6d52d">&#9670;&#160;</a></span>setSensorConnected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::setSensorConnected </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>connected</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>critical</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_ad9e4465d2652d65e9a71de26daf6d52d_cgraph.png" border="0" usemap="#aclass_monitoring_system_ad9e4465d2652d65e9a71de26daf6d52d_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_ad9e4465d2652d65e9a71de26daf6d52d_cgraph" id="aclass_monitoring_system_ad9e4465d2652d65e9a71de26daf6d52d_cgraph">
+<area shape="rect" title=" " alt="" coords="5,23,199,65"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="247,5,429,32"/>
+<area shape="poly" title=" " alt="" coords="199,31,234,29,229,31,200,36"/>
+<area shape="rect" href="class_sensor.html#afe5100fee26df3c48a2be7a0cf8916c6" title=" " alt="" coords="262,56,414,83"/>
+<area shape="poly" title=" " alt="" coords="199,52,249,59,244,60,199,57"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="483,31,633,57"/>
+<area shape="poly" title=" " alt="" coords="414,58,465,55,470,54,414,63"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="477,81,639,108"/>
+<area shape="poly" title=" " alt="" coords="414,75,464,84,459,84,414,81"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -274,12 +1088,32 @@ Private 属性</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_monitoring_system_aaf2a915dc6eb9bebb445448e848816f8_cgraph.png" border="0" usemap="#aclass_monitoring_system_aaf2a915dc6eb9bebb445448e848816f8_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_monitoring_system_aaf2a915dc6eb9bebb445448e848816f8_cgraph" id="aclass_monitoring_system_aaf2a915dc6eb9bebb445448e848816f8_cgraph">
+<area shape="rect" title=" " alt="" coords="5,123,194,149"/>
+<area shape="rect" href="class_monitoring_system.html#aaa09eadca6c69731e07bf6aead85fd44" title=" " alt="" coords="242,123,433,149"/>
+<area shape="poly" title=" " alt="" coords="193,133,229,135,224,137,195,139"/>
+<area shape="rect" href="class_ventilation_metrics.html#ac6c31e205ac3f07692c8331caa979457" title=" " alt="" coords="503,5,641,48"/>
+<area shape="poly" title=" " alt="" coords="361,120,415,90,480,58,497,53,492,55,482,62,417,95,364,124"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="481,72,663,99"/>
+<area shape="poly" title=" " alt="" coords="402,119,495,102,490,103,403,125"/>
+<area shape="rect" href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8" title=" " alt="" coords="512,123,632,149"/>
+<area shape="poly" title=" " alt="" coords="433,133,499,136,494,136,434,139"/>
+<area shape="rect" href="class_sensor.html#a0c4928c2312f173fedf877ac8ff6a41d" title=" " alt="" coords="500,173,644,200"/>
+<area shape="poly" title=" " alt="" coords="403,147,495,169,489,170,403,153"/>
+<area shape="rect" href="class_ventilation_metrics.html#afabfedc74d97372ab5e477a8b870a16f" title=" " alt="" coords="510,224,634,267"/>
+<area shape="poly" title=" " alt="" coords="363,147,417,177,482,210,498,219,493,218,480,214,415,182,362,153"/>
+</map>
+</div>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">类成员变量说明</h2>
-<a id="a0df53e66948f03749a0cd11c6f2e1269" name="a0df53e66948f03749a0cd11c6f2e1269"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0df53e66948f03749a0cd11c6f2e1269">&#9670;&#160;</a></span>sensors</h2>
+<a id="a41488ebad39103c7ef68bbf8db065a6e" name="a41488ebad39103c7ef68bbf8db065a6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41488ebad39103c7ef68bbf8db065a6e">&#9670;&#160;</a></span>config_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -288,7 +1122,249 @@ Private 属性</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;<a class="el" href="class_sensor.html">Sensor</a>*&gt; MonitoringSystem::sensors</td>
+          <td class="memname"><a class="el" href="struct_app_config.html">AppConfig</a> MonitoringSystem::config_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a18972120d0192c9e16b072997a54a8a5" name="a18972120d0192c9e16b072997a54a8a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18972120d0192c9e16b072997a54a8a5">&#9670;&#160;</a></span>exhaustFanId_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::exhaustFanId_ = &quot;exhaust_fan_speed&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aae4a3c2a06f6cf6b6b5ea852f29672df" name="aae4a3c2a06f6cf6b6b5ea852f29672df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae4a3c2a06f6cf6b6b5ea852f29672df">&#9670;&#160;</a></span>fanFault_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::fanFault_ = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3c9408c826e069c8e2b9ad6165615580" name="a3c9408c826e069c8e2b9ad6165615580"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c9408c826e069c8e2b9ad6165615580">&#9670;&#160;</a></span>filterId_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::filterId_ = &quot;filter_pressure&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a475832c7660bf78abe49944fdba5659c" name="a475832c7660bf78abe49944fdba5659c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a475832c7660bf78abe49944fdba5659c">&#9670;&#160;</a></span>heaterFault_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::heaterFault_ = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a866d0c74b9c420211642ce961c9cb863" name="a866d0c74b9c420211642ce961c9cb863"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a866d0c74b9c420211642ce961c9cb863">&#9670;&#160;</a></span>heaterId_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::heaterId_ = &quot;heater_temp&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a82c52b4b69871039d95ca2fdf831d470" name="a82c52b4b69871039d95ca2fdf831d470"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82c52b4b69871039d95ca2fdf831d470">&#9670;&#160;</a></span>lastError_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::lastError_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5baab516f860d7b1d4aa1e7ae7ded3f2" name="a5baab516f860d7b1d4aa1e7ae7ded3f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5baab516f860d7b1d4aa1e7ae7ded3f2">&#9670;&#160;</a></span>maintenance_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_maintenance_log.html">MaintenanceLog</a> MonitoringSystem::maintenance_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2b916977dafa9c6e1e367428411b447d" name="a2b916977dafa9c6e1e367428411b447d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b916977dafa9c6e1e367428411b447d">&#9670;&#160;</a></span>manualIntervention_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MonitoringSystem::manualIntervention_ = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afc7a4b1c37b18f8d42c71435bd6d0393" name="afc7a4b1c37b18f8d42c71435bd6d0393"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc7a4b1c37b18f8d42c71435bd6d0393">&#9670;&#160;</a></span>metrics_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_ventilation_metrics.html">VentilationMetrics</a> MonitoringSystem::metrics_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aab4e40a5f9c69f579db5b789818c48ec" name="aab4e40a5f9c69f579db5b789818c48ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab4e40a5f9c69f579db5b789818c48ec">&#9670;&#160;</a></span>sensors_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="class_sensor.html">Sensor</a>*&gt; MonitoringSystem::sensors_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f1e22dbd287ad0140f81341dd14b782" name="a2f1e22dbd287ad0140f81341dd14b782"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f1e22dbd287ad0140f81341dd14b782">&#9670;&#160;</a></span>supplyFanId_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string MonitoringSystem::supplyFanId_ = &quot;supply_fan_speed&quot;</td>
         </tr>
       </table>
   </td>
@@ -301,7 +1377,7 @@ Private 属性</h2></td></tr>
 </div>
 </div>
 <hr/>该类的文档由以下文件生成:<ul>
-<li>homework/<a class="el" href="_file_name_8cpp.html">FileName.cpp</a></li>
+<li>homework/<a class="el" href="_sensor_8h_source.html">Sensor.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -1,321 +1,243 @@
+// FileName.cpp
+// Консольное приложение «Система регистрации и мониторинга параметров объекта».
+// “对象参数登记与监控系统”控制台入口。
+
+#include "Sensor.h"
+
 #include <iostream>
-#include <string>
-#include <vector>
-#include <algorithm>
-#include <fstream>
-#include <ctime>
-#include <cstdlib>
-#include <filesystem>
+#include <limits>
+
+#ifdef _WIN32
 #include <windows.h>
-#include <locale>
-#include <iomanip>
-#include <sstream>
+#endif
 
-using namespace std;
+namespace {
 
-// ==================== 单例模式 (Singleton): 日志器 (Логгер) ====================
-class Logger {
-public:
-    static Logger& instance() {
-        static Logger inst;
-        return inst;
-    }
-
-    // 获取当前时间戳字符串 / Получить текущую метку времени
-    static string currentTimestamp() {
-        time_t t = time(nullptr);
-        tm tmBuf;
-        localtime_s(&tmBuf, &t);  // Windows 安全版 / безопасная версия для Windows
-        ostringstream oss;
-        oss << put_time(&tmBuf, "%Y-%m-%d %H:%M:%S");
-        return oss.str();
-    }
-
-    // 日志带时间戳写入 / Лог с меткой времени
-    void log(const string& message) {
-        string line = "[" + currentTimestamp() + "] " + message;
-        if (fileStream.is_open()) fileStream << line << endl;
-        else wcerr << L"LOG: " << line.c_str() << endl;
-    }
-
-    void setFile(const string& filename) {
-        std::filesystem::path p(filename);
-        if (p.has_parent_path()) {
-            std::filesystem::create_directories(p.parent_path());
-        }
-        fileStream.open(filename, ios::app);
-        if (fileStream.is_open()) {
-            wcout << L"日志文件已生成 / Файл лога создан: "
-                << std::filesystem::absolute(p).wstring() << endl;
-            // 写入一条分隔记录，标记本次启动 / Запись-маркер запуска
-            log("===== 程序启动 / Запуск программы =====");
-        }
-        else {
-            wcout << L"打开失败，日志输出到控制台 / Ошибка, вывод в консоль" << endl;
-        }
-    }
-private:
-    ofstream fileStream;
-};
-
-// ==================== 策略模式 (Strategy): 数据生成策略 ====================
-class DataStrategy {
-public:
-    virtual double getValue() = 0;
-};
-
-class RandomStrategy : public DataStrategy {
-public:
-    double getValue() override { return rand() % 100; }
-};
-
-// ==================== 观察者模式 (Observer) ====================
-class Sensor;
-class Observer {
-public:
-    virtual void update(Sensor* sensor) = 0;
-};
-
-enum class SensorState { NORMAL = 0, WARNING = 1, ACCIDENT = 2 };
-
-// ==================== 传感器类 (Класс датчика) ====================
-class Sensor {
-public:
-    Sensor(const wstring& name, double warn, double acc, const wstring& unit)
-        : name(name), warningThreshold(warn), accidentThreshold(acc), unit(unit) {}
-
-    void setStrategy(DataStrategy* strat) { strategy = strat; }
-
-    void generateValue() {
-        if (strategy) currentValue = strategy->getValue();
-        updateState();
-        notifyObservers();
-        updateStats(currentValue);
-    }
-
-    // 手动设置数值 / Ручная установка значения
-    void setManualValue(double val) {
-        currentValue = val;
-        updateState();
-        notifyObservers();
-        updateStats(currentValue);
-    }
-
-    void updateState() {
-        if (accidentThreshold > 0 && currentValue > accidentThreshold) state = SensorState::ACCIDENT;
-        else if (warningThreshold > 0 && currentValue > warningThreshold) state = SensorState::WARNING;
-        else state = SensorState::NORMAL;
-    }
-
-    void addObserver(Observer* obs) { observers.push_back(obs); }
-    void notifyObservers() { for (auto obs : observers) obs->update(this); }
-
-    void updateStats(double val) const {
-        if (count == 0) minVal = maxVal = val;
-        sum += val; count++;
-        minVal = min(minVal, val);
-        maxVal = max(maxVal, val);
-    }
-
-    wstring getName() const { return name; }
-    double getValue() const { return currentValue; }
-    wstring getUnit() const { return unit; }
-    SensorState getState() const { return state; }
-    double getAverage() const { return count > 0 ? sum / count : 0; }
-    double getMin() const { return minVal; }
-    double getMax() const { return maxVal; }
-    double getWarningThreshold() const { return warningThreshold; }
-    double getAccidentThreshold() const { return accidentThreshold; }
-
-private:
-    wstring name;
-    double warningThreshold;
-    double accidentThreshold;
-    wstring unit;
-    double currentValue = 0.0;
-    SensorState state = SensorState::NORMAL;
-    DataStrategy* strategy = nullptr;
-    vector<Observer*> observers;
-    mutable double sum = 0.0;
-    mutable int count = 0;
-    mutable double minVal = 0.0;
-    mutable double maxVal = 0.0;
-};
-
-// ==================== 宽字符转窄字符 (UTF-8) 辅助函数 ====================
-inline string wstringToString(const wstring& ws) {
-    if (ws.empty()) return "";
-    int sz = WideCharToMultiByte(CP_UTF8, 0, ws.c_str(), (int)ws.size(),
-        nullptr, 0, nullptr, nullptr);
-    string out(sz, '\0');
-    WideCharToMultiByte(CP_UTF8, 0, ws.c_str(), (int)ws.size(),
-        &out[0], sz, nullptr, nullptr);
-    return out;
+void setupConsole() {
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
+#endif
+    std::cout.setf(std::ios::unitbuf);
 }
 
-// ==================== 具体观察者 (Конкретные наблюдатели) ====================
-class ConsoleObserver : public Observer {
-public:
-    void update(Sensor* sensor) override {
-        if (sensor->getState() == SensorState::WARNING || sensor->getState() == SensorState::ACCIDENT) {
-            wcout << L"[警报 / ТРЕВОГА] " << sensor->getName()
-                << L" 值 / значение " << sensor->getValue() << L" " << sensor->getUnit()
-                << L" 超过阈值 / превышает порог!" << endl;
-        }
-        wcout << sensor->getName() << L": " << sensor->getValue() << L" " << sensor->getUnit()
-            << L" State: " << static_cast<int>(sensor->getState()) << endl;
+void printMenu() {
+    std::cout
+        << "\n========== 通风监控系统 / Система мониторинга вентиляции ==========\n"
+        << "1. 模拟 3 个采集周期 / Имитировать 3 цикла сбора\n"
+        << "2. 生成生产报告 / Сформировать производственный отчет\n"
+        << "3. 当前传感器状态 / Текущее состояние датчиков\n"
+        << "4. 手动输入数值 / Ввести значение вручную\n"
+        << "5. 登记过滤器更换 / Зарегистрировать замену фильтра\n"
+        << "6. 模拟/恢复风机故障 / Имитировать/сбросить неисправность вентилятора\n"
+        << "7. 模拟传感器断线/恢复 / Имитировать обрыв/восстановление датчика\n"
+        << "8. 保存报告到文件 / Сохранить отчет в файл\n"
+        << "0. 退出 / Выход\n"
+        << "==================================================================\n"
+        << "请选择 / Выберите действие: ";
+}
+
+void printStatus(const MonitoringSystem& system) {
+    std::cout << "\n------- 当前状态 / Текущее состояние -------\n";
+    for (const Sensor* sensor : system.getSensorList()) {
+        if (!sensor) continue;
+        std::cout << sensor->getUtf8Name()
+                  << " [" << sensor->getUtf8Id() << "] = "
+                  << sensor->getValue() << " " << sensor->getUtf8Unit()
+                  << " -> " << wideToUtf8(sensorStateName(sensor->getState()));
+        if (!sensor->isConnected()) std::cout << " (disconnected / нет связи)";
+        if (sensor->hasFault()) std::cout << " (fault / неисправность)";
+        std::cout << "\n";
     }
-};
+    std::cout << "模式 / Режим: " << system.controlMode()
+              << "; " << system.alarmMode() << "\n";
+    std::cout << "---------------------------------------------\n";
+}
 
-class FileObserver : public Observer {
-public:
-    void update(Sensor* sensor) override {
-        string name = wstringToString(sensor->getName());
-        string unit = wstringToString(sensor->getUnit());
-        string msg = name + ": " + to_string(sensor->getValue()) + " " + unit
-            + " State: " + to_string(static_cast<int>(sensor->getState()));
-        if (sensor->getState() == SensorState::WARNING || sensor->getState() == SensorState::ACCIDENT) {
-            Logger::instance().log("[ALARM / ТРЕВОГА] " + name + " value / значение " + to_string(sensor->getValue()) + " exceeds threshold / превышает порог!");
-        }
-        Logger::instance().log(msg);
-    }
-};
-
-// ==================== 工厂方法模式 (Factory Method) ====================
-class SensorFactory {
-public:
-    static Sensor* createSensor(const wstring& type, const wstring& name,
-        double warning, double accident, const wstring& unit) {
-        return new Sensor(name, warning, accident, unit);
-    }
-};
-
-// ==================== 监控系统 (Система мониторинга) ====================
-class MonitoringSystem {
-public:
-    void addSensor(Sensor* sensor) { sensors.push_back(sensor); }
-    void updateAll() { for (auto s : sensors) s->generateValue(); }
-
-    const vector<Sensor*>& getSensorList() const { return sensors; }
-
-    void printReport() const {
-        wcout << L"\n======= 生产指标报告 / Отчет производственных показателей =======" << endl;
-        for (auto s : sensors) {
-            wcout << s->getName() << L" - Avg: " << s->getAverage()
-                << L" | Min: " << s->getMin() << L" | Max: " << s->getMax() << endl;
-        }
-        wcout << L"=================================================================" << endl;
+int chooseSensor(const MonitoringSystem& system) {
+    const auto& sensors = system.getSensorList();
+    std::cout << "\n--- 选择传感器 / Выберите датчик ---\n";
+    for (std::size_t i = 0; i < sensors.size(); ++i) {
+        const Sensor* s = sensors[i];
+        if (!s) continue;
+        std::cout << (i + 1) << ". " << s->getUtf8Name()
+                  << " [" << s->getUtf8Id() << "]"
+                  << " current/тек: " << s->getValue() << " " << s->getUtf8Unit()
+                  << ", warn/предупр: " << s->getWarningThreshold()
+                  << ", accident/авария: " << s->getAccidentThreshold() << "\n";
     }
 
-    void printCurrentStatus() const {
-        wcout << L"\n------- 当前状态快照 / Текущий снимок состояния -------" << endl;
-        for (auto s : sensors) {
-            wcout << s->getName() << L": " << s->getValue() << L" " << s->getUnit()
-                << L" [State: " << static_cast<int>(s->getState()) << L"]" << endl;
-        }
-        wcout << L"--------------------------------------------------------" << endl;
+    std::cout << "编号 / Номер: ";
+    int index = -1;
+    if (!(std::cin >> index) || index < 1 ||
+        index > static_cast<int>(sensors.size())) {
+        std::cin.clear();
+        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+        std::cout << "编号无效 / Неверный номер.\n";
+        return -1;
+    }
+    return index - 1;
+}
+
+}  // namespace
+
+int main(int argc, char** argv) {
+    setupConsole();
+    std::srand(static_cast<unsigned int>(std::time(nullptr)));
+
+    const std::filesystem::path projectRoot = findProjectRoot();
+    const std::filesystem::path configPath =
+        argc > 1 ? std::filesystem::path(argv[1])
+                 : projectRoot / "config" / "sensors.conf";
+
+    std::vector<std::string> configWarnings;
+    AppConfig config = ConfigLoader::loadOrDefault(configPath, &configWarnings);
+
+    config.logFile = resolveProjectPath(projectRoot, config.logFile).wstring();
+    config.reportFile = resolveProjectPath(projectRoot, config.reportFile).wstring();
+    config.maintenanceFile =
+        resolveProjectPath(projectRoot, config.maintenanceFile).wstring();
+
+    Logger::instance().setFile(config.logFile);
+    Logger::instance().log("Config loaded: " + configPath.string());
+
+    MonitoringSystem system(config);
+    ConsoleObserver consoleObserver;
+    FileObserver fileObserver;
+
+    for (const SensorConfig& sensorConfig : config.sensors) {
+        Sensor* sensor = system.addSensor(sensorConfig);
+        if (sensor) sensor->addObserver(&consoleObserver);
+        if (sensor) sensor->addObserver(&fileObserver);
     }
 
-    ~MonitoringSystem() { for (auto s : sensors) delete s; }
-private:
-    vector<Sensor*> sensors;
-};
-
-// ==================== 主函数与菜单 (Главная функция и меню) ====================
-int main() {
-    // ===== 解决控制台乱码：设置宽字符输出 =====
-    SetConsoleOutputCP(65001);
-    SetConsoleCP(65001);
-    wcout.imbue(locale(""));
-    // =======================================
-
-    srand(time(nullptr));
-    Logger::instance().setFile("C:/Users/zhaoweihe/OneDrive/Desktop/c++ homework/log.txt");
-
-    MonitoringSystem system;
-    ConsoleObserver consoleObs;
-    FileObserver fileObs;
-    RandomStrategy random;
-
-    Sensor* temp = SensorFactory::createSensor(L"Temperature", L"SupplyAirTemp", 60.0, 75.0, L"C");
-    Sensor* hum = SensorFactory::createSensor(L"Humidity", L"Humidity", 70.0, 85.0, L"%");
-    Sensor* press = SensorFactory::createSensor(L"Pressure", L"FilterDiff", 250.0, 400.0, L"Pa");
-    Sensor* fan = SensorFactory::createSensor(L"FanSpeed", L"FanSpeed", 0.0, 0.0, L"rpm");
-    Sensor* heat = SensorFactory::createSensor(L"Temperature", L"HeaterTemp", 60.0, 75.0, L"C");
-
-    for (auto s : { temp, hum, press, fan, heat }) {
-        s->setStrategy(&random);
-        s->addObserver(&consoleObs);
-        s->addObserver(&fileObs);
-        system.addSensor(s);
+    for (const std::string& warning : configWarnings) {
+        Logger::instance().log(warning);
+        std::cout << "[CONFIG WARNING] " << warning << "\n";
     }
 
-    int choice;
+    std::cout << "送排风通风装置监控系统 / Система мониторинга приточно-вытяжной вентиляции\n";
+    std::cout << "配置文件 / Конфигурация: " << configPath.string() << "\n";
+    std::cout << "日志文件 / Лог-файл: " << wideToUtf8(config.logFile) << "\n";
+    std::cout << "维护日志 / Журнал обслуживания: "
+              << wideToUtf8(config.maintenanceFile) << "\n";
+
+    bool fanFault = false;
+    int choice = -1;
+
     while (true) {
-        wcout << L"\n========== 通风监控系统菜单 / Меню системы мониторинга вентиляции ==========" << endl;
-        wcout << L"1. 运行模拟数据采集 (3次) / 1. Запустить симуляцию сбора данных (3 раза)" << endl;
-        wcout << L"2. 查看生产指标报告 / 2. Просмотр отчета производственных показателей" << endl;
-        wcout << L"3. 查看当前传感器状态 / 3. Просмотр текущего состояния датчиков" << endl;
-        wcout << L"4. 手动设置传感器数值 / 4. Ручная установка значения датчика" << endl;
-        wcout << L"5. 退出程序 / 5. Выход из программы" << endl;
-        wcout << L"=============================================================================" << endl;
-        wcout << L"请输入选项 / Пожалуйста, введите опцию: ";
-
-        if (!(cin >> choice)) {
-            cin.clear();
-            cin.ignore(1000, '\n');
-            wcout << L"输入无效，请输入数字！ / Неверный ввод, пожалуйста, введите число!" << endl;
-            continue;
+        printMenu();
+        if (!(std::cin >> choice)) {
+            std::cout << "\n输入结束，程序退出。 / Ввод завершен, выход.\n";
+            break;
         }
 
         switch (choice) {
-        case 1:
-            wcout << L"\n--- 开始模拟3次数据采集 / Начало симуляции сбора данных (3 раза) ---" << endl;
-            for (int i = 0; i < 3; ++i) {
-                system.updateAll();
-                wcout << endl;
-            }
-            wcout << L"--- 模拟完成 / Симуляция завершена ---" << endl;
-            break;
-        case 2: system.printReport(); break;
-        case 3: system.printCurrentStatus(); break;
-        case 4: {
-            const auto& list = system.getSensorList();
-            wcout << L"\n--- 选择传感器 / Выберите датчик ---" << endl;
-            for (size_t i = 0; i < list.size(); ++i) {
-                wcout << (i + 1) << L". " << list[i]->getName()
-                    << L" (当前/тек: " << list[i]->getValue() << list[i]->getUnit()
-                    << L", 预警/warn: " << list[i]->getWarningThreshold()
-                    << L", 事故/acc: " << list[i]->getAccidentThreshold() << L")" << endl;
-            }
-            wcout << L"请输入传感器编号 / Введите номер датчика: ";
-            int idx;
-            if (!(cin >> idx) || idx < 1 || idx >(int)list.size()) {
-                cin.clear();
-                cin.ignore(1000, '\n');
-                wcout << L"编号无效！ / Неверный номер!" << endl;
+            case 1: {
+                std::cout << "\n--- 3 个模拟周期，每周期 "
+                          << config.intervalSeconds << " 秒 / 3 цикла по "
+                          << config.intervalSeconds << " с ---\n";
+                for (int i = 0; i < 3; ++i) {
+                    std::cout << "\n[Cycle / Цикл " << (i + 1) << "]\n";
+                    system.sampleAll(config.intervalSeconds);
+                }
+                std::cout << "--- 模拟完成 / Симуляция завершена ---\n";
                 break;
             }
-            wcout << L"请输入数值 / Введите значение: ";
-            double val;
-            if (!(cin >> val)) {
-                cin.clear();
-                cin.ignore(1000, '\n');
-                wcout << L"数值无效！ / Неверное значение!" << endl;
+
+            case 2:
+                std::cout << "\n" << system.generateReport();
+                break;
+
+            case 3:
+                printStatus(system);
+                break;
+
+            case 4: {
+                const int index = chooseSensor(system);
+                if (index < 0) break;
+
+                std::cout << "输入新值 / Введите значение: ";
+                double value = 0.0;
+                if (!(std::cin >> value)) {
+                    std::cin.clear();
+                    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                    std::cout << "数值无效 / Неверное значение.\n";
+                    break;
+                }
+
+                system.getSensorList()[static_cast<std::size_t>(index)]
+                    ->setManualValue(value);
+                system.setManualIntervention(true);
+                Logger::instance().log("Manual sensor value entered by operator.");
                 break;
             }
-            wcout << L"\n--- 手动设置结果 / Результат ручной установки ---" << endl;
-            list[idx - 1]->setManualValue(val);
-            wcout << L"--- 设置完成 / Установка завершена ---" << endl;
-            break;
-        }
-        case 5:
-            Logger::instance().log("===== 程序退出 / Завершение программы =====");
-            wcout << L"程序退出。 / Программа завершена." << endl;
-            return 0;
-        default:
-            wcout << L"无效选项，请重新输入！ / Неверная опция, попробуйте снова!" << endl;
+
+            case 5: {
+                if (system.replaceFilter("Operator registered filter replacement.")) {
+                    std::cout << "过滤器更换已写入维护日志。\n"
+                              << "Замена фильтра записана в журнал: "
+                              << wideToUtf8(config.maintenanceFile) << "\n";
+                } else {
+                    std::cout << "写入失败 / Ошибка записи: "
+                              << system.lastError() << "\n";
+                }
+                break;
+            }
+
+            case 6: {
+                fanFault = !fanFault;
+                system.setFanFault(fanFault);
+                std::cout << (fanFault
+                                  ? "已模拟送风机故障。 / Неисправность приточного вентилятора активирована.\n"
+                                  : "风机故障已恢复。 / Неисправность вентилятора сброшена.\n");
+                break;
+            }
+
+            case 7: {
+                const int index = chooseSensor(system);
+                if (index < 0) break;
+
+                Sensor* sensor =
+                    system.getSensorList()[static_cast<std::size_t>(index)];
+                std::cout << "1. 普通断线预警 / Предупреждение об обрыве\n"
+                          << "2. 严重断线事故 / Аварийный обрыв\n"
+                          << "3. 恢复连接 / Восстановить связь\n"
+                          << "选择 / Выбор: ";
+                int action = 0;
+                if (!(std::cin >> action)) {
+                    std::cin.clear();
+                    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                    break;
+                }
+
+                if (action == 1) sensor->setConnected(false, false);
+                else if (action == 2) sensor->setConnected(false, true);
+                else if (action == 3) sensor->setConnected(true);
+                else std::cout << "无效操作 / Неверное действие.\n";
+                break;
+            }
+
+            case 8: {
+                if (system.saveReport(config.reportFile)) {
+                    std::cout << "报告已保存 / Отчет сохранен: "
+                              << wideToUtf8(config.reportFile) << "\n";
+                } else {
+                    std::cout << "报告保存失败 / Не удалось сохранить отчет.\n";
+                }
+                break;
+            }
+
+            case 0:
+                Logger::instance().log("===== Program stopped / Программа завершена =====");
+                std::cout << "程序退出。 / Программа завершена.\n";
+                return 0;
+
+            default:
+                std::cout << "无效选项 / Неверная опция.\n";
+                break;
         }
     }
+
     return 0;
 }

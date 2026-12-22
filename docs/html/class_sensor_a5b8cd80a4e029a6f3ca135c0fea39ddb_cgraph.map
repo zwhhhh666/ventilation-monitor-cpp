@@ -1,0 +1,11 @@
+<map id="Sensor::recordReading" name="Sensor::recordReading">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,160,108"/>
+<area shape="rect" id="Node000002" href="$class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="214,5,364,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,78,207,42,229,36,225,39,209,46,117,83"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03" title=" " alt="" coords="229,56,349,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,83,216,77,211,80,161,88"/>
+<area shape="rect" id="Node000004" href="$class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="208,107,370,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="160,102,195,108,190,109,161,107"/>
+<area shape="rect" id="Node000005" href="$class_sensor.html#a70cfeb919d6b7b60e91c65a9436b5de1" title=" " alt="" coords="219,157,359,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="116,106,209,143,230,152,224,152,207,148,115,111"/>
+</map>

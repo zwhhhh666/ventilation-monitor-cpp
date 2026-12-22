@@ -1,7 +1,10 @@
 var searchData=
 [
-  ['main_0',['main',['../_file_name_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'FileName.cpp']]],
-  ['maxval_1',['maxVal',['../class_sensor.html#aa191010fe482f607c6f0cc17185ef873',1,'Sensor']]],
-  ['minval_2',['minVal',['../class_sensor.html#a17f3907ef97a5473513dee7ab85d3562',1,'Sensor']]],
-  ['monitoringsystem_3',['MonitoringSystem',['../class_monitoring_system.html',1,'']]]
+  ['id_0',['id',['../struct_sensor_config.html#a9fc46bf5b2127a72049ef06ac50561be',1,'SensorConfig']]],
+  ['id_5f_1',['id_',['../class_sensor.html#a9bd63a542d6dea74c675bfad86943cba',1,'Sensor']]],
+  ['instance_2',['instance',['../class_logger.html#aebb248e608f8e2724de20b482cb2a15f',1,'Logger']]],
+  ['integrate_3',['integrate',['../class_sensor.html#ab05cac1f457be2c3c45bb8111e116c03',1,'Sensor']]],
+  ['intervalseconds_4',['intervalSeconds',['../struct_app_config.html#a74acd25ba415046b475bd0c51fbb59d5',1,'AppConfig']]],
+  ['isconnected_5',['isConnected',['../class_sensor.html#a0c4928c2312f173fedf877ac8ff6a41d',1,'Sensor']]],
+  ['isopen_6',['isOpen',['../class_log_file_strategy.html#a6abc630807f5f575cb1147985423d3d4',1,'LogFileStrategy']]]
 ];

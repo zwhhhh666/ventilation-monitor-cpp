@@ -111,14 +111,17 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_sensor_f
   <div class="headertitle"><div class="title">SensorFactory类 参考</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_sensor_8h_source.html">Sensor.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
-<tr class="memitem:addfa64f6687ee5ae046576d69ce5d28a" id="r_addfa64f6687ee5ae046576d69ce5d28a"><td class="memItemLeft">static <a class="el" href="class_sensor.html">Sensor</a> *&#160;</td><td class="memItemRight"><a class="el" href="#addfa64f6687ee5ae046576d69ce5d28a">createSensor</a> (const wstring &amp;type, const wstring &amp;name, double warning, double accident, const wstring &amp;unit)</td></tr>
+<tr class="memitem:aacaf5d554d68051cf03543142fbd7e42" id="r_aacaf5d554d68051cf03543142fbd7e42"><td class="memItemLeft">static std::unique_ptr&lt; <a class="el" href="class_sensor.html">Sensor</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aacaf5d554d68051cf03543142fbd7e42">create</a> (const <a class="el" href="struct_sensor_config.html">SensorConfig</a> &amp;config)</td></tr>
+<tr class="memitem:aa1ecd127aed0a6ce11954612e9516545" id="r_aa1ecd127aed0a6ce11954612e9516545"><td class="memItemLeft">static <a class="el" href="class_sensor.html">Sensor</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aa1ecd127aed0a6ce11954612e9516545">createRaw</a> (const std::wstring &amp;name, double warning, double accident, const std::wstring &amp;unit, const std::wstring &amp;id=L&quot;&quot;)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
-<a id="addfa64f6687ee5ae046576d69ce5d28a" name="addfa64f6687ee5ae046576d69ce5d28a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#addfa64f6687ee5ae046576d69ce5d28a">&#9670;&#160;</a></span>createSensor()</h2>
+<a id="aacaf5d554d68051cf03543142fbd7e42" name="aacaf5d554d68051cf03543142fbd7e42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacaf5d554d68051cf03543142fbd7e42">&#9670;&#160;</a></span>create()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -127,14 +130,45 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_sensor_f
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_sensor.html">Sensor</a> * SensorFactory::createSensor </td>
+          <td class="memname">std::unique_ptr&lt; <a class="el" href="class_sensor.html">Sensor</a> &gt; SensorFactory::create </td>
           <td>(</td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">const <a class="el" href="struct_sensor_config.html">SensorConfig</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_sensor_factory_aacaf5d554d68051cf03543142fbd7e42_cgraph.png" border="0" usemap="#aclass_sensor_factory_aacaf5d554d68051cf03543142fbd7e42_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_factory_aacaf5d554d68051cf03543142fbd7e42_cgraph" id="aclass_sensor_factory_aacaf5d554d68051cf03543142fbd7e42_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,156,56"/>
+<area shape="rect" href="_sensor_8h.html#a8d1714411a12e91a76a701e581581b96" title=" " alt="" coords="204,29,291,56"/>
+<area shape="poly" title=" " alt="" coords="156,40,191,43,185,43,156,45"/>
+<area shape="poly" title=" " alt="" coords="218,28,213,21,217,11,229,5,247,3,267,5,279,15,274,14,266,10,247,8,230,10,221,15,219,20,223,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa1ecd127aed0a6ce11954612e9516545" name="aa1ecd127aed0a6ce11954612e9516545"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1ecd127aed0a6ce11954612e9516545">&#9670;&#160;</a></span>createRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_sensor.html">Sensor</a> * SensorFactory::createRaw </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -149,7 +183,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_sensor_f
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>unit</em></span>&#160;)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>unit</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">L&quot;&quot;</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -161,18 +200,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_sensor_f
 <div class="dynheader">
 函数调用图:</div>
 <div class="dyncontent">
-<div class="center"><img src="class_sensor_factory_addfa64f6687ee5ae046576d69ce5d28a_cgraph.png" border="0" usemap="#aclass_sensor_factory_addfa64f6687ee5ae046576d69ce5d28a_cgraph" loading="lazy" alt=""/></div>
-<map name="aclass_sensor_factory_addfa64f6687ee5ae046576d69ce5d28a_cgraph" id="aclass_sensor_factory_addfa64f6687ee5ae046576d69ce5d28a_cgraph">
-<area shape="rect" title=" " alt="" coords="5,5,197,32"/>
-<area shape="rect" href="class_sensor.html#a3ead507d235dedbeab5f4fb067a70c77" title=" " alt="" coords="245,5,356,32"/>
-<area shape="poly" title=" " alt="" coords="197,16,232,19,226,19,197,21"/>
+<div class="center"><img src="class_sensor_factory_aa1ecd127aed0a6ce11954612e9516545_cgraph.png" border="0" usemap="#aclass_sensor_factory_aa1ecd127aed0a6ce11954612e9516545_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_sensor_factory_aa1ecd127aed0a6ce11954612e9516545_cgraph" id="aclass_sensor_factory_aa1ecd127aed0a6ce11954612e9516545_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,183,32"/>
+<area shape="rect" href="class_sensor.html#a718cc528786fea9969420d28f6ce59e1" title=" " alt="" coords="231,5,342,32"/>
+<area shape="poly" title=" " alt="" coords="183,16,218,19,213,19,183,21"/>
 </map>
 </div>
 
 </div>
 </div>
 <hr/>该类的文档由以下文件生成:<ul>
-<li>homework/<a class="el" href="_file_name_8cpp.html">FileName.cpp</a></li>
+<li>homework/<a class="el" href="_sensor_8h_source.html">Sensor.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

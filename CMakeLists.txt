@@ -24,8 +24,24 @@ add_executable(VentMonitor ${MAIN_SOURCES})
 target_include_directories(VentMonitor PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/homework")
 
 # 3. 单元测试
-add_executable(SensorTests Sample-Test1/test.cpp)
+file(GLOB TEST_SOURCES CONFIGURE_DEPENDS
+    "${CMAKE_CURRENT_SOURCE_DIR}/Sample-Test1/*.cpp")
+add_executable(SensorTests ${TEST_SOURCES})
 target_include_directories(SensorTests PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/homework")
+
+# Копируем конфигурацию рядом с каталогом сборки.
+# 将配置文件复制到构建目录，便于直接运行。
+configure_file(
+    "${CMAKE_CURRENT_SOURCE_DIR}/config/sensors.conf"
+    "${CMAKE_BINARY_DIR}/config/sensors.conf"
+    COPYONLY
+)
+add_custom_command(TARGET VentMonitor POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+        "${CMAKE_CURRENT_SOURCE_DIR}/config"
+        "$<TARGET_FILE_DIR:VentMonitor>/config"
+    COMMENT "Copying sensor configuration to output directory"
+)
 
 # 4. 链接 gtest（必须在 FetchContent 之后）
 target_link_libraries(SensorTests PRIVATE GTest::gtest_main)

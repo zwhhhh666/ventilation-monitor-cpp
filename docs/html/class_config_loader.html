@@ -1,0 +1,386 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Ventilation Monitor: ConfigLoader类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Ventilation Monitor
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_config_loader.html','','class_config_loader-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">ConfigLoader类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_sensor_8h_source.html">Sensor.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:afe70c8fedc48820f436e2b01cdeebf0b" id="r_afe70c8fedc48820f436e2b01cdeebf0b"><td class="memItemLeft">static <a class="el" href="struct_app_config.html">AppConfig</a>&#160;</td><td class="memItemRight"><a class="el" href="#afe70c8fedc48820f436e2b01cdeebf0b">loadOrDefault</a> (const std::filesystem::path &amp;path, std::vector&lt; std::string &gt; *warnings=nullptr)</td></tr>
+<tr class="memitem:ab172bab2fd2942006f0a864900f3f629" id="r_ab172bab2fd2942006f0a864900f3f629"><td class="memItemLeft">static <a class="el" href="struct_app_config.html">AppConfig</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab172bab2fd2942006f0a864900f3f629">load</a> (const std::filesystem::path &amp;path)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+静态 Private 成员函数</h2></td></tr>
+<tr class="memitem:ae7ed358a1338f48f0bfda806110e1c31" id="r_ae7ed358a1338f48f0bfda806110e1c31"><td class="memItemLeft">static std::string&#160;</td><td class="memItemRight"><a class="el" href="#ae7ed358a1338f48f0bfda806110e1c31">trim</a> (const std::string &amp;value)</td></tr>
+<tr class="memitem:ae928e921e8f1439f1f732208595b473d" id="r_ae928e921e8f1439f1f732208595b473d"><td class="memItemLeft">static double&#160;</td><td class="memItemRight"><a class="el" href="#ae928e921e8f1439f1f732208595b473d">toDouble</a> (const std::string &amp;value, double fallback)</td></tr>
+<tr class="memitem:afbc3fc9c917a275eace44825154cac0c" id="r_afbc3fc9c917a275eace44825154cac0c"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#afbc3fc9c917a275eace44825154cac0c">toBool</a> (const std::string &amp;value, bool fallback)</td></tr>
+<tr class="memitem:a0fd92fc7cfdde4cbd9acb3d5b6ce03e7" id="r_a0fd92fc7cfdde4cbd9acb3d5b6ce03e7"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0fd92fc7cfdde4cbd9acb3d5b6ce03e7">parseSensorKey</a> (const std::string &amp;key, const std::string &amp;rawValue, std::map&lt; std::string, <a class="el" href="struct_sensor_config.html">SensorConfig</a> &gt; &amp;sensors)</td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="ab172bab2fd2942006f0a864900f3f629" name="ab172bab2fd2942006f0a864900f3f629"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab172bab2fd2942006f0a864900f3f629">&#9670;&#160;</a></span>load()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_app_config.html">AppConfig</a> ConfigLoader::load </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_config_loader_ab172bab2fd2942006f0a864900f3f629_cgraph.png" border="0" usemap="#aclass_config_loader_ab172bab2fd2942006f0a864900f3f629_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_config_loader_ab172bab2fd2942006f0a864900f3f629_cgraph" id="aclass_config_loader_ab172bab2fd2942006f0a864900f3f629_cgraph">
+<area shape="rect" title=" " alt="" coords="5,107,136,133"/>
+<area shape="rect" href="struct_app_config.html#af90596774d61f6e59a6090dde701196c" title=" " alt="" coords="201,5,368,32"/>
+<area shape="poly" title=" " alt="" coords="89,104,131,76,183,48,220,36,215,39,185,53,134,81,93,108"/>
+<area shape="rect" href="class_config_loader.html#a0fd92fc7cfdde4cbd9acb3d5b6ce03e7" title=" " alt="" coords="184,107,386,133"/>
+<area shape="poly" title=" " alt="" coords="135,117,171,119,166,121,137,123"/>
+<area shape="rect" href="class_config_loader.html#ae928e921e8f1439f1f732208595b473d" title=" " alt="" coords="434,56,592,83"/>
+<area shape="poly" title=" " alt="" coords="125,104,183,92,306,78,421,72,416,74,306,83,184,97,127,109"/>
+<area shape="rect" href="_sensor_8h.html#a8d1714411a12e91a76a701e581581b96" title=" " alt="" coords="470,181,557,208"/>
+<area shape="poly" title=" " alt="" coords="130,131,184,143,330,167,457,187,452,188,329,172,183,148,130,137"/>
+<area shape="rect" href="class_config_loader.html#ae7ed358a1338f48f0bfda806110e1c31" title=" " alt="" coords="221,208,349,235"/>
+<area shape="poly" title=" " alt="" coords="91,131,134,159,185,187,220,203,215,203,183,192,131,164,90,136"/>
+<area shape="rect" href="class_config_loader.html#afbc3fc9c917a275eace44825154cac0c" title=" " alt="" coords="442,107,585,133"/>
+<area shape="poly" title=" " alt="" coords="386,117,428,120,423,120,387,123"/>
+<area shape="poly" title=" " alt="" coords="348,103,437,86,432,87,349,109"/>
+<area shape="poly" title=" " alt="" coords="330,131,387,149,460,176,455,176,385,155,330,137"/>
+<area shape="poly" title=" " alt="" coords="474,180,468,173,473,163,488,157,513,155,541,157,557,167,551,166,539,162,513,160,489,162,476,167,473,172,479,182"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="afe70c8fedc48820f436e2b01cdeebf0b" name="afe70c8fedc48820f436e2b01cdeebf0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe70c8fedc48820f436e2b01cdeebf0b">&#9670;&#160;</a></span>loadOrDefault()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_app_config.html">AppConfig</a> ConfigLoader::loadOrDefault </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; std::string &gt; *</td>          <td class="paramname"><span class="paramname"><em>warnings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_config_loader_afe70c8fedc48820f436e2b01cdeebf0b_cgraph.png" border="0" usemap="#aclass_config_loader_afe70c8fedc48820f436e2b01cdeebf0b_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_config_loader_afe70c8fedc48820f436e2b01cdeebf0b_cgraph" id="aclass_config_loader_afe70c8fedc48820f436e2b01cdeebf0b_cgraph">
+<area shape="rect" title=" " alt="" coords="5,56,192,83"/>
+<area shape="rect" href="struct_app_config.html#af90596774d61f6e59a6090dde701196c" title=" " alt="" coords="436,5,603,32"/>
+<area shape="poly" title=" " alt="" coords="191,56,421,28,418,33,193,61"/>
+<area shape="rect" href="class_config_loader.html#ab172bab2fd2942006f0a864900f3f629" title=" " alt="" coords="240,81,370,108"/>
+<area shape="poly" title=" " alt="" coords="192,78,227,84,222,86,193,83"/>
+<area shape="poly" title=" " alt="" coords="332,78,417,42,444,36,439,38,419,46,334,83"/>
+<area shape="rect" href="class_config_loader.html#a0fd92fc7cfdde4cbd9acb3d5b6ce03e7" title=" " alt="" coords="418,157,620,184"/>
+<area shape="poly" title=" " alt="" coords="340,106,419,136,461,152,455,152,417,141,339,111"/>
+<area shape="rect" href="class_config_loader.html#ae928e921e8f1439f1f732208595b473d" title=" " alt="" coords="668,107,827,133"/>
+<area shape="poly" title=" " alt="" coords="371,96,655,113,651,116,371,101"/>
+<area shape="rect" href="_sensor_8h.html#a8d1714411a12e91a76a701e581581b96" title=" " alt="" coords="704,232,791,259"/>
+<area shape="poly" title=" " alt="" coords="318,106,360,151,388,175,419,194,489,219,561,234,630,242,691,247,686,247,630,247,560,239,487,224,417,198,385,179,356,155,316,111"/>
+<area shape="rect" href="class_config_loader.html#ae7ed358a1338f48f0bfda806110e1c31" title=" " alt="" coords="455,56,583,83"/>
+<area shape="poly" title=" " alt="" coords="370,84,442,78,437,80,371,90"/>
+<area shape="rect" href="class_config_loader.html#afbc3fc9c917a275eace44825154cac0c" title=" " alt="" coords="676,157,819,184"/>
+<area shape="poly" title=" " alt="" coords="621,168,663,170,657,171,621,173"/>
+<area shape="poly" title=" " alt="" coords="582,154,667,138,672,137,583,159"/>
+<area shape="poly" title=" " alt="" coords="563,182,692,227,687,227,562,187"/>
+<area shape="poly" title=" " alt="" coords="709,230,702,223,707,213,722,207,748,205,775,208,791,218,786,217,774,213,747,211,723,213,710,217,707,223,714,233"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0fd92fc7cfdde4cbd9acb3d5b6ce03e7" name="a0fd92fc7cfdde4cbd9acb3d5b6ce03e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fd92fc7cfdde4cbd9acb3d5b6ce03e7">&#9670;&#160;</a></span>parseSensorKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConfigLoader::parseSensorKey </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>rawValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::map&lt; std::string, <a class="el" href="struct_sensor_config.html">SensorConfig</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>sensors</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_config_loader_a0fd92fc7cfdde4cbd9acb3d5b6ce03e7_cgraph.png" border="0" usemap="#aclass_config_loader_a0fd92fc7cfdde4cbd9acb3d5b6ce03e7_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_config_loader_a0fd92fc7cfdde4cbd9acb3d5b6ce03e7_cgraph" id="aclass_config_loader_a0fd92fc7cfdde4cbd9acb3d5b6ce03e7_cgraph">
+<area shape="rect" title=" " alt="" coords="5,56,208,83"/>
+<area shape="rect" href="class_config_loader.html#afbc3fc9c917a275eace44825154cac0c" title=" " alt="" coords="263,5,406,32"/>
+<area shape="poly" title=" " alt="" coords="169,53,259,35,254,37,171,58"/>
+<area shape="rect" href="class_config_loader.html#ae928e921e8f1439f1f732208595b473d" title=" " alt="" coords="256,56,414,83"/>
+<area shape="poly" title=" " alt="" coords="208,67,243,69,237,70,209,72"/>
+<area shape="rect" href="_sensor_8h.html#a8d1714411a12e91a76a701e581581b96" title=" " alt="" coords="291,131,378,157"/>
+<area shape="poly" title=" " alt="" coords="150,81,279,124,275,127,149,86"/>
+<area shape="poly" title=" " alt="" coords="296,129,289,122,294,112,310,106,335,104,362,107,378,116,373,115,361,112,335,109,311,111,298,116,295,121,301,131"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="afbc3fc9c917a275eace44825154cac0c" name="afbc3fc9c917a275eace44825154cac0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbc3fc9c917a275eace44825154cac0c">&#9670;&#160;</a></span>toBool()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConfigLoader::toBool </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>fallback</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae928e921e8f1439f1f732208595b473d" name="ae928e921e8f1439f1f732208595b473d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae928e921e8f1439f1f732208595b473d">&#9670;&#160;</a></span>toDouble()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ConfigLoader::toDouble </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>fallback</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae7ed358a1338f48f0bfda806110e1c31" name="ae7ed358a1338f48f0bfda806110e1c31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7ed358a1338f48f0bfda806110e1c31">&#9670;&#160;</a></span>trim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ConfigLoader::trim </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>homework/<a class="el" href="_sensor_8h_source.html">Sensor.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_config_loader.html">ConfigLoader</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<map id="Logger::setFile" name="Logger::setFile">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,113,56"/>
+<area shape="rect" id="Node000002" href="$class_logger.html#af5bd3aa615eb67a5a49c02d8040812db" title=" " alt="" coords="161,29,246,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,40,148,42,143,43,113,45"/>
+<area shape="rect" id="Node000003" href="$_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="294,29,420,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="246,40,281,43,276,43,246,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="330,28,326,21,329,11,340,5,357,3,376,5,387,15,382,13,374,10,357,8,341,10,333,14,331,20,335,30"/>
+</map>

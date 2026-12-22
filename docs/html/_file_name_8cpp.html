@@ -111,115 +111,54 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_file_name_8cp
   <div class="headertitle"><div class="title">FileName.cpp 文件参考</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;iostream&gt;</code><br />
-<code>#include &lt;string&gt;</code><br />
-<code>#include &lt;vector&gt;</code><br />
-<code>#include &lt;algorithm&gt;</code><br />
-<code>#include &lt;fstream&gt;</code><br />
-<code>#include &lt;ctime&gt;</code><br />
-<code>#include &lt;cstdlib&gt;</code><br />
-<code>#include &lt;filesystem&gt;</code><br />
-<code>#include &lt;windows.h&gt;</code><br />
-<code>#include &lt;locale&gt;</code><br />
-<code>#include &lt;iomanip&gt;</code><br />
-<code>#include &lt;sstream&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="_sensor_8h_source.html">Sensor.h</a>&quot;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 FileName.cpp 的引用(Include)关系图:</div>
 <div class="dyncontent">
 <div class="center"><img src="_file_name_8cpp__incl.png" border="0" usemap="#ahomework_2_file_name_8cpp" loading="lazy" alt=""/></div>
 <map name="ahomework_2_file_name_8cpp" id="ahomework_2_file_name_8cpp">
-<area shape="rect" title=" " alt="" coords="431,5,598,32"/>
-<area shape="rect" title=" " alt="" coords="5,80,77,107"/>
-<area shape="poly" title=" " alt="" coords="428,30,278,52,92,82,91,77,277,46,433,29"/>
-<area shape="rect" title=" " alt="" coords="101,80,154,107"/>
-<area shape="poly" title=" " alt="" coords="428,32,311,53,170,82,169,77,310,48,433,31"/>
-<area shape="rect" title=" " alt="" coords="179,80,236,107"/>
-<area shape="poly" title=" " alt="" coords="455,33,252,82,251,77,450,32"/>
-<area shape="rect" title=" " alt="" coords="260,80,334,107"/>
-<area shape="poly" title=" " alt="" coords="479,32,350,77,348,72,474,33"/>
-<area shape="rect" title=" " alt="" coords="358,80,423,107"/>
-<area shape="poly" title=" " alt="" coords="495,32,426,74,424,70,490,33"/>
-<area shape="rect" title=" " alt="" coords="448,80,501,107"/>
-<area shape="poly" title=" " alt="" coords="510,31,490,68,487,64,505,34"/>
-<area shape="rect" title=" " alt="" coords="525,80,584,107"/>
-<area shape="poly" title=" " alt="" coords="523,30,542,67,538,65,520,35"/>
-<area shape="rect" title=" " alt="" coords="608,80,690,107"/>
-<area shape="poly" title=" " alt="" coords="538,30,615,73,609,72,537,35"/>
-<area shape="rect" title=" " alt="" coords="714,80,797,107"/>
-<area shape="poly" title=" " alt="" coords="557,30,702,75,697,75,556,35"/>
-<area shape="rect" title=" " alt="" coords="821,80,877,107"/>
-<area shape="poly" title=" " alt="" coords="586,30,687,50,808,80,803,79,685,55,585,35"/>
-<area shape="rect" title=" " alt="" coords="901,80,968,107"/>
-<area shape="poly" title=" " alt="" coords="598,28,730,48,888,80,883,80,729,53,598,34"/>
-<area shape="rect" title=" " alt="" coords="992,80,1060,107"/>
-<area shape="poly" title=" " alt="" coords="598,25,769,45,980,80,974,80,768,50,598,30"/>
+<area shape="rect" title=" " alt="" coords="422,5,588,32"/>
+<area shape="rect" href="_sensor_8h.html" title=" " alt="" coords="468,80,542,107"/>
+<area shape="poly" title=" " alt="" coords="507,31,507,66,503,63,503,35"/>
+<area shape="rect" title=" " alt="" coords="5,155,77,181"/>
+<area shape="poly" title=" " alt="" coords="466,35,92,153,91,148,464,30"/>
+<area shape="rect" title=" " alt="" coords="566,80,618,107"/>
+<area shape="poly" title=" " alt="" coords="521,30,568,70,563,70,519,35"/>
+<area shape="rect" title=" " alt="" coords="101,155,176,181"/>
+<area shape="poly" title=" " alt="" coords="468,104,191,157,190,152,467,98"/>
+<area shape="rect" title=" " alt="" coords="200,155,253,181"/>
+<area shape="poly" title=" " alt="" coords="471,104,269,157,268,152,465,103"/>
+<area shape="rect" title=" " alt="" coords="278,155,359,181"/>
+<area shape="poly" title=" " alt="" coords="475,107,366,151,364,146,470,108"/>
+<area shape="rect" title=" " alt="" coords="383,155,448,181"/>
+<area shape="poly" title=" " alt="" coords="492,106,444,147,442,142,487,108"/>
+<area shape="rect" title=" " alt="" coords="472,155,538,181"/>
+<area shape="poly" title=" " alt="" coords="507,105,507,141,503,137,503,109"/>
+<area shape="poly" title=" " alt="" coords="465,99,309,122,92,157,91,152,308,116,471,98"/>
+<area shape="rect" title=" " alt="" coords="562,155,608,181"/>
+<area shape="poly" title=" " alt="" coords="520,105,563,145,558,144,518,110"/>
+<area shape="rect" title=" " alt="" coords="632,155,700,181"/>
+<area shape="poly" title=" " alt="" coords="534,105,627,148,622,148,533,110"/>
+<area shape="rect" title=" " alt="" coords="725,155,792,181"/>
+<area shape="poly" title=" " alt="" coords="542,102,713,153,707,153,541,108"/>
+<area shape="rect" title=" " alt="" coords="816,155,884,181"/>
+<area shape="poly" title=" " alt="" coords="542,102,554,104,676,127,803,154,798,154,675,133,552,109,542,107"/>
+<area shape="rect" title=" " alt="" coords="909,155,962,181"/>
+<area shape="poly" title=" " alt="" coords="542,102,553,104,647,119,722,126,798,135,896,154,891,154,797,140,722,132,647,124,553,109,542,107"/>
+<area shape="rect" title=" " alt="" coords="987,155,1044,181"/>
+<area shape="poly" title=" " alt="" coords="542,102,553,104,669,120,761,127,854,134,974,155,969,155,853,139,761,132,668,126,553,109,542,107"/>
 </map>
 </div>
 </div><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-类</h2></td></tr>
-<tr class="memitem:Logger" id="r_Logger"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_logger.html">Logger</a></td></tr>
-<tr class="memitem:DataStrategy" id="r_DataStrategy"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_data_strategy.html">DataStrategy</a></td></tr>
-<tr class="memitem:RandomStrategy" id="r_RandomStrategy"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_random_strategy.html">RandomStrategy</a></td></tr>
-<tr class="memitem:Observer" id="r_Observer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_observer.html">Observer</a></td></tr>
-<tr class="memitem:Sensor" id="r_Sensor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_sensor.html">Sensor</a></td></tr>
-<tr class="memitem:ConsoleObserver" id="r_ConsoleObserver"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_console_observer.html">ConsoleObserver</a></td></tr>
-<tr class="memitem:FileObserver" id="r_FileObserver"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_file_observer.html">FileObserver</a></td></tr>
-<tr class="memitem:SensorFactory" id="r_SensorFactory"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_sensor_factory.html">SensorFactory</a></td></tr>
-<tr class="memitem:MonitoringSystem" id="r_MonitoringSystem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_monitoring_system.html">MonitoringSystem</a></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
-枚举</h2></td></tr>
-<tr class="memitem:a4e26684045a9059b9df2181c65cf2a00" id="r_a4e26684045a9059b9df2181c65cf2a00"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a> { <br />
-&#160;&#160;<a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">NORMAL</a> = 0
-, <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">WARNING</a> = 1
-, <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">ACCIDENT</a> = 2
-, <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051">NORMAL</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="#a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b">WARNING</a> = 1
-, <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256">ACCIDENT</a> = 2
-<br />
- }</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 函数</h2></td></tr>
-<tr class="memitem:a3c126bdab979eedfd51273b7961efe08" id="r_a3c126bdab979eedfd51273b7961efe08"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a3c126bdab979eedfd51273b7961efe08">wstringToString</a> (const wstring &amp;ws)</td></tr>
-<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memitem:a3c04138a5bfe5d72780bb7e82a18e627" id="r_a3c04138a5bfe5d72780bb7e82a18e627"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3c04138a5bfe5d72780bb7e82a18e627">main</a> (int argc, char **argv)</td></tr>
 </table>
-<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">枚举类型说明</h2>
-<a id="a4e26684045a9059b9df2181c65cf2a00" name="a4e26684045a9059b9df2181c65cf2a00"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e26684045a9059b9df2181c65cf2a00">&#9670;&#160;</a></span>SensorState</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum class <a class="el" href="#a4e26684045a9059b9df2181c65cf2a00">SensorState</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051" name="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051"></a>NORMAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b" name="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b"></a>WARNING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256" name="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256"></a>ACCIDENT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051" name="a4e26684045a9059b9df2181c65cf2a00a1e23852820b9154316c7c06e2b7ba051"></a>NORMAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b" name="a4e26684045a9059b9df2181c65cf2a00a059e9861e0400dfbe05c98a841f3f96b"></a>WARNING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256" name="a4e26684045a9059b9df2181c65cf2a00aa269c0caf5ed6edaaf0dfe6af2756256"></a>ACCIDENT&#160;</td><td class="fielddoc"></td></tr>
-</table>
-
-</div>
-</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">函数说明</h2>
-<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+<a id="a3c04138a5bfe5d72780bb7e82a18e627" name="a3c04138a5bfe5d72780bb7e82a18e627"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c04138a5bfe5d72780bb7e82a18e627">&#9670;&#160;</a></span>main()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -227,75 +166,139 @@ FileName.cpp 的引用(Include)关系图:</div>
         <tr>
           <td class="memname">int main </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
         </tr>
-      </table>
-</div><div class="memdoc">
-<div class="dynheader">
-函数调用图:</div>
-<div class="dyncontent">
-<div class="center"><img src="_file_name_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph.png" border="0" usemap="#a_file_name_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph" loading="lazy" alt=""/></div>
-<map name="a_file_name_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph" id="a_file_name_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph">
-<area shape="rect" title=" " alt="" coords="15,208,64,235"/>
-<area shape="poly" title=" " alt="" coords="12,211,4,202,6,191,18,184,40,181,66,186,76,197,71,198,63,190,40,187,20,189,10,194,9,200,17,209"/>
-<area shape="rect" href="class_monitoring_system.html#ad678504acbf3370a2e0adbe058d019d9" title=" " alt="" coords="121,5,318,32"/>
-<area shape="poly" title=" " alt="" coords="40,207,45,173,57,129,78,82,93,61,110,42,118,38,115,43,114,46,97,64,83,85,62,130,50,174,45,208"/>
-<area shape="rect" href="class_sensor_factory.html#addfa64f6687ee5ae046576d69ce5d28a" title=" " alt="" coords="124,56,315,83"/>
-<area shape="poly" title=" " alt="" coords="42,207,64,151,84,119,111,93,120,88,117,92,114,97,88,123,69,153,47,208"/>
-<area shape="rect" href="class_monitoring_system.html#ac1990155e8d1f0237717b054ed2d75c3" title=" " alt="" coords="112,107,327,133"/>
-<area shape="poly" title=" " alt="" coords="47,207,73,174,111,143,125,138,122,142,114,148,77,178,52,209"/>
-<area shape="rect" href="class_logger.html#aebb248e608f8e2724de20b482cb2a15f" title=" " alt="" coords="161,157,278,184"/>
-<area shape="poly" title=" " alt="" coords="63,212,156,187,153,191,66,217"/>
-<area shape="rect" href="class_logger.html#a1a3abaafda419289c8b0c678cf9a835e" title=" " alt="" coords="388,292,473,319"/>
-<area shape="poly" title=" " alt="" coords="64,218,180,219,254,227,327,244,366,261,401,283,395,283,363,265,326,249,253,232,179,224,66,223"/>
-<area shape="rect" href="class_monitoring_system.html#a255934217b9efa098eadc735ad77d078" title=" " alt="" coords="118,259,321,301"/>
-<area shape="poly" title=" " alt="" coords="64,227,140,252,135,255,65,232"/>
-<area shape="rect" href="class_monitoring_system.html#a5301f1214e55c5c37a581361db8968bb" title=" " alt="" coords="120,325,319,352"/>
-<area shape="poly" title=" " alt="" coords="48,233,75,273,93,294,114,311,124,318,119,319,111,316,89,298,70,276,48,238"/>
-<area shape="rect" href="class_logger.html#a9cf2b3f528140803d4d8523f18f2b445" title=" " alt="" coords="166,376,273,403"/>
-<area shape="poly" title=" " alt="" coords="44,233,54,262,67,297,87,332,114,362,131,373,153,382,148,383,129,377,111,366,82,335,62,299,49,263,44,238"/>
-<area shape="rect" href="class_monitoring_system.html#aaf2a915dc6eb9bebb445448e848816f8" title=" " alt="" coords="125,427,314,453"/>
-<area shape="poly" title=" " alt="" coords="42,232,49,271,60,319,81,370,96,393,114,413,119,418,114,418,110,417,91,396,76,372,55,321,44,272,41,238"/>
-<area shape="rect" href="class_sensor.html#a3ead507d235dedbeab5f4fb067a70c77" title=" " alt="" coords="375,56,486,83"/>
-<area shape="poly" title=" " alt="" coords="315,67,361,68,356,71,317,72"/>
-<area shape="rect" href="class_logger.html#a7c924676b5d399b76551f236d9a864bf" title=" " alt="" coords="534,292,707,319"/>
-<area shape="poly" title=" " alt="" coords="473,303,521,305,516,306,474,308"/>
-<area shape="poly" title=" " alt="" coords="273,377,326,362,362,344,394,328,399,326,364,349,328,366,274,382"/>
-</map>
-</div>
-
-</div>
-</div>
-<a id="a3c126bdab979eedfd51273b7961efe08" name="a3c126bdab979eedfd51273b7961efe08"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3c126bdab979eedfd51273b7961efe08">&#9670;&#160;</a></span>wstringToString()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
         <tr>
-          <td class="memname">string wstringToString </td>
-          <td>(</td>
-          <td class="paramtype">const wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>ws</em></span></td><td>)</td>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">char **</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 <div class="dynheader">
 函数调用图:</div>
 <div class="dyncontent">
-<div class="center"><img src="_file_name_8cpp_a3c126bdab979eedfd51273b7961efe08_cgraph.png" border="0" usemap="#a_file_name_8cpp_a3c126bdab979eedfd51273b7961efe08_cgraph" loading="lazy" alt=""/></div>
-<map name="a_file_name_8cpp_a3c126bdab979eedfd51273b7961efe08_cgraph" id="a_file_name_8cpp_a3c126bdab979eedfd51273b7961efe08_cgraph">
-<area shape="rect" title=" " alt="" coords="5,29,117,56"/>
-<area shape="poly" title=" " alt="" coords="41,29,38,20,40,11,48,5,61,3,75,5,83,14,78,14,72,10,61,8,50,10,44,14,43,20,46,29"/>
+<div class="center"><img src="_file_name_8cpp_a3c04138a5bfe5d72780bb7e82a18e627_cgraph.png" border="0" usemap="#a_file_name_8cpp_a3c04138a5bfe5d72780bb7e82a18e627_cgraph" loading="lazy" alt=""/></div>
+<map name="a_file_name_8cpp_a3c04138a5bfe5d72780bb7e82a18e627_cgraph" id="a_file_name_8cpp_a3c04138a5bfe5d72780bb7e82a18e627_cgraph">
+<area shape="rect" title=" " alt="" coords="15,909,64,936"/>
+<area shape="poly" title=" " alt="" coords="12,913,4,903,6,892,18,885,40,883,66,887,76,898,71,900,63,892,40,888,20,890,10,895,9,902,17,911"/>
+<area shape="rect" href="class_sensor.html#ac519ac423e5e2aa3d15676c2cb060a8e" title=" " alt="" coords="147,376,292,403"/>
+<area shape="poly" title=" " alt="" coords="38,909,40,811,48,662,57,584,70,513,87,454,98,430,110,413,134,397,131,402,114,417,102,433,92,455,75,514,62,585,53,663,45,811,44,909"/>
+<area shape="rect" href="class_monitoring_system.html#ad105d062251f89712e59be2ed0e9e148" title=" " alt="" coords="121,427,318,453"/>
+<area shape="poly" title=" " alt="" coords="38,909,41,820,51,686,60,617,73,553,89,500,110,464,116,460,114,465,114,467,94,502,78,554,65,617,57,687,47,820,44,909"/>
+<area shape="rect" href="_sensor_8h.html#a97930585c6aacdcffeaae160a60220c7" title=" " alt="" coords="164,501,275,528"/>
+<area shape="poly" title=" " alt="" coords="39,909,45,834,57,725,78,617,93,574,110,545,128,531,151,522,147,526,130,535,114,548,98,577,83,619,62,726,50,834,44,909"/>
+<area shape="rect" href="class_monitoring_system.html#a56c6d48cddbc25b991ee72c06c560689" title=" " alt="" coords="404,544,588,587"/>
+<area shape="poly" title=" " alt="" coords="38,909,40,866,50,807,72,744,89,715,110,690,137,670,163,659,188,655,213,654,265,654,294,650,325,639,349,622,373,604,408,591,404,594,376,609,352,627,328,644,295,655,266,660,213,660,188,660,164,664,140,675,114,694,93,718,76,747,55,809,46,867,43,909"/>
+<area shape="rect" href="_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="725,1048,812,1075"/>
+<area shape="poly" title=" " alt="" coords="63,919,116,919,183,926,258,942,294,955,328,972,344,988,353,1005,360,1020,376,1034,417,1052,462,1064,507,1072,552,1077,638,1076,712,1071,707,1072,639,1081,552,1082,506,1078,460,1070,416,1057,373,1038,356,1024,348,1007,340,991,325,977,292,960,256,947,182,931,115,925,66,924"/>
+<area shape="rect" href="class_monitoring_system.html#a9f83482b809a93b27da18d0e165858eb" title=" " alt="" coords="112,1104,327,1131"/>
+<area shape="poly" title=" " alt="" coords="43,934,52,966,65,1006,85,1048,114,1083,132,1096,127,1098,110,1087,80,1051,60,1008,47,968,43,939"/>
+<area shape="rect" href="class_logger.html#aebb248e608f8e2724de20b482cb2a15f" title=" " alt="" coords="161,1155,278,1181"/>
+<area shape="poly" title=" " alt="" coords="41,934,47,977,56,1032,78,1091,94,1117,114,1141,129,1151,148,1160,143,1162,127,1156,110,1145,89,1121,73,1093,51,1033,41,977,41,939"/>
+<area shape="rect" href="class_monitoring_system.html#aa01a978f129099c2256bcf119383d38f" title=" " alt="" coords="128,1205,311,1232"/>
+<area shape="poly" title=" " alt="" coords="43,934,68,1069,89,1144,101,1172,114,1192,118,1196,113,1197,110,1195,96,1175,84,1145,63,1070,42,939"/>
+<area shape="rect" href="class_config_loader.html#afe70c8fedc48820f436e2b01cdeebf0b" title=" " alt="" coords="126,1256,313,1283"/>
+<area shape="poly" title=" " alt="" coords="42,934,52,1001,65,1094,86,1184,99,1219,114,1242,118,1247,113,1247,110,1246,94,1221,81,1186,60,1095,46,1002,42,939"/>
+<area shape="rect" href="class_logger.html#af5bd3aa615eb67a5a49c02d8040812db" title=" " alt="" coords="454,443,539,469"/>
+<area shape="poly" title=" " alt="" coords="39,909,46,841,59,745,80,651,94,614,110,589,136,568,162,558,188,555,214,556,267,557,296,552,325,538,340,524,348,509,357,494,373,479,405,465,440,458,436,462,407,470,376,484,361,497,353,512,344,527,328,542,297,557,268,563,214,561,188,560,164,563,139,573,114,592,99,617,85,653,64,746,51,842,45,909"/>
+<area shape="rect" href="class_monitoring_system.html#a9c2697d34a71099b14401403a40966d7" title=" " alt="" coords="131,755,308,797"/>
+<area shape="poly" title=" " alt="" coords="55,908,181,805,179,810,59,911"/>
+<area shape="rect" href="_sensor_8h.html#ac5301ee7aa095db8b86b63d0fdf3ba8f" title=" " alt="" coords="154,1331,285,1357"/>
+<area shape="poly" title=" " alt="" coords="42,934,51,1009,64,1116,85,1222,99,1264,114,1293,131,1309,153,1323,148,1324,128,1313,110,1296,94,1266,80,1223,59,1117,46,1010,42,939"/>
+<area shape="rect" href="class_monitoring_system.html#aaa09eadca6c69731e07bf6aead85fd44" title=" " alt="" coords="124,883,315,909"/>
+<area shape="poly" title=" " alt="" coords="63,917,112,910,108,914,67,921"/>
+<area shape="rect" href="class_monitoring_system.html#ada962800eadcc209155ab3c3c6a1cb34" title=" " alt="" coords="119,704,320,731"/>
+<area shape="poly" title=" " alt="" coords="39,909,45,875,57,829,78,782,92,760,110,741,118,737,116,741,114,745,97,763,82,784,62,831,50,876,45,909"/>
+<area shape="rect" href="class_sensor.html#afe5100fee26df3c48a2be7a0cf8916c6" title=" " alt="" coords="421,1149,572,1176"/>
+<area shape="poly" title=" " alt="" coords="45,934,70,987,89,1015,114,1039,142,1056,167,1064,217,1068,268,1070,297,1076,328,1090,343,1101,353,1113,362,1125,376,1135,408,1149,403,1150,373,1140,358,1128,348,1116,339,1105,325,1094,295,1081,268,1075,217,1074,166,1070,140,1061,111,1043,85,1019,66,989,45,939"/>
+<area shape="rect" href="class_monitoring_system.html#a7b3e177414c43f0df80024384d1340f3" title=" " alt="" coords="132,987,307,1029"/>
+<area shape="poly" title=" " alt="" coords="59,934,113,966,142,979,138,982,111,970,61,939"/>
+<area shape="rect" href="class_logger.html#a8ddcbc55069f7760553a7c004281a13a" title=" " alt="" coords="166,603,273,629"/>
+<area shape="poly" title=" " alt="" coords="37,909,38,860,46,790,54,752,67,714,86,678,110,646,128,632,152,623,149,628,131,637,114,650,90,681,72,716,59,753,51,791,43,860,43,909"/>
+<area shape="rect" href="class_monitoring_system.html#a33e0cb82390adbb4a6f77b74c9875f3f" title=" " alt="" coords="122,1381,317,1424"/>
+<area shape="poly" title=" " alt="" coords="41,934,48,1023,58,1153,67,1220,79,1282,95,1333,114,1368,116,1371,111,1370,110,1371,90,1335,74,1283,62,1221,53,1153,42,1023,41,939"/>
+<area shape="rect" href="class_sensor_factory.html#aacaf5d554d68051cf03543142fbd7e42" title=" " alt="" coords="421,392,571,419"/>
+<area shape="poly" title=" " alt="" coords="317,426,407,415,403,418,320,430"/>
+<area shape="poly" title=" " alt="" coords="188,501,183,493,187,483,199,477,219,475,241,477,254,485,249,487,239,482,219,480,201,482,191,487,188,492,193,500"/>
+<area shape="rect" href="class_monitoring_system.html#aa6663fc63718e2f09388db55e4a5fa6c" title=" " alt="" coords="669,405,868,432"/>
+<area shape="poly" title=" " alt="" coords="587,547,616,530,633,509,639,487,646,464,664,442,674,438,670,441,668,446,651,467,644,489,638,512,620,534,591,551"/>
+<area shape="rect" href="class_monitoring_system.html#a627030d9b5027c294f755a5c4b649c51" title=" " alt="" coords="666,456,871,483"/>
+<area shape="poly" title=" " alt="" coords="587,542,617,530,631,521,640,511,650,502,665,492,683,486,679,490,667,497,653,506,644,515,634,525,619,534,591,546"/>
+<area shape="rect" href="_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="705,29,832,56"/>
+<area shape="poly" title=" " alt="" coords="587,551,603,542,616,530,637,501,650,472,658,443,660,415,653,357,639,300,624,242,617,184,620,155,628,125,642,96,664,66,692,49,689,53,668,70,647,99,633,127,625,156,623,184,629,241,644,299,659,356,665,415,663,444,655,474,641,504,620,534,606,546,591,555"/>
+<area shape="rect" href="class_ventilation_metrics.html#aa431d5908561d6a837ffff4f38374593" title=" " alt="" coords="674,507,863,549"/>
+<area shape="poly" title=" " alt="" coords="588,550,661,541,657,544,590,555"/>
+<area shape="rect" href="class_ventilation_metrics.html#a249acfccc7eed3336e9952de52ad98d7" title=" " alt="" coords="685,573,852,616"/>
+<area shape="poly" title=" " alt="" coords="588,573,673,583,668,585,590,578"/>
+<area shape="rect" href="class_ventilation_metrics.html#ac54093dbc297540eb0133948b5f55e3f" title=" " alt="" coords="689,640,848,683"/>
+<area shape="poly" title=" " alt="" coords="567,585,619,603,667,626,685,634,680,635,665,630,617,608,569,590"/>
+<area shape="rect" href="class_ventilation_metrics.html#ab5cb138be589f6fbe8aa28da26c0f0b6" title=" " alt="" coords="671,707,866,749"/>
+<area shape="poly" title=" " alt="" coords="589,585,620,603,637,626,644,649,651,671,668,693,673,698,668,698,664,697,646,674,639,651,633,629,616,607,589,590"/>
+<area shape="rect" href="class_ventilation_metrics.html#a43bcfab67c8b33e1a68dd80f080b328b" title=" " alt="" coords="690,773,847,816"/>
+<area shape="poly" title=" " alt="" coords="588,582,620,603,635,624,642,644,645,683,647,722,654,741,668,760,680,770,674,771,664,763,649,743,642,723,639,684,637,645,630,626,616,607,589,588"/>
+<area shape="rect" href="class_ventilation_metrics.html#a1c86c0bfa479246e3815b25be6f93d79" title=" " alt="" coords="675,840,862,883"/>
+<area shape="poly" title=" " alt="" coords="588,581,620,603,639,632,647,661,648,689,645,717,641,744,642,772,650,799,668,826,670,830,665,830,664,830,645,801,637,772,636,744,639,716,642,689,642,662,634,635,616,607,589,587"/>
+<area shape="rect" href="class_maintenance_log.html#a7181aaba2333850a90db4319d673a0a8" title=" " alt="" coords="684,973,853,1000"/>
+<area shape="poly" title=" " alt="" coords="588,580,606,591,620,604,636,627,647,650,656,696,652,741,643,785,633,829,630,873,633,894,640,916,651,938,668,960,674,966,668,966,664,963,647,941,635,918,628,895,625,873,628,828,638,784,647,740,651,696,642,652,632,630,616,607,603,595,589,586"/>
+<area shape="rect" href="class_ventilation_metrics.html#a564f4effd79d2c49cfa7b00e3fb72986" title=" " alt="" coords="676,907,861,949"/>
+<area shape="poly" title=" " alt="" coords="588,581,606,591,620,604,643,641,652,678,651,715,644,750,638,786,637,821,645,857,668,893,670,896,665,896,664,896,641,859,632,822,633,785,639,750,645,714,647,679,638,643,616,607,603,595,589,586"/>
+<area shape="rect" href="class_ventilation_metrics.html#a0eef62a20bbe5126e00962dee7a584be" title=" " alt="" coords="680,80,857,123"/>
+<area shape="poly" title=" " alt="" coords="587,551,603,542,616,530,634,505,646,481,653,457,656,432,652,384,641,335,629,286,624,236,627,210,634,185,646,159,664,133,670,130,667,134,668,136,650,162,639,187,632,211,630,236,634,285,646,334,657,383,661,432,658,458,651,483,639,508,620,534,606,546,590,555"/>
+<area shape="rect" href="class_ventilation_metrics.html#a7cc1dfcbbc435be2def6917bcb8e5a73" title=" " alt="" coords="675,147,862,189"/>
+<area shape="poly" title=" " alt="" coords="587,551,603,542,616,530,631,510,642,490,651,449,648,409,640,368,632,327,629,285,638,243,648,221,664,200,669,198,666,202,668,203,653,224,643,244,635,285,637,326,646,367,654,408,656,450,647,491,636,513,620,534,606,546,591,554"/>
+<area shape="rect" href="class_ventilation_metrics.html#af2f1bb153ab0f927dc96e070837a4710" title=" " alt="" coords="694,213,843,256"/>
+<area shape="poly" title=" " alt="" coords="587,550,616,530,637,498,646,466,645,434,640,401,635,368,634,335,642,301,664,266,682,253,679,257,668,270,647,303,639,335,640,368,645,400,650,433,651,467,642,500,620,534,591,554"/>
+<area shape="rect" href="class_maintenance_log.html#a174fe0865ed23e0fe24b2a542942e7ab" title=" " alt="" coords="686,280,851,307"/>
+<area shape="poly" title=" " alt="" coords="587,550,616,530,634,504,642,478,642,452,639,425,636,398,637,371,645,344,664,317,674,311,671,315,668,320,649,346,642,372,641,398,644,425,647,452,647,479,639,507,620,534,591,554"/>
+<area shape="rect" href="_sensor_8h.html#a22dff75cf363406620931085f8690fdb" title=" " alt="" coords="705,355,832,381"/>
+<area shape="poly" title=" " alt="" coords="587,549,616,530,629,514,636,497,639,462,642,427,650,409,664,391,692,376,689,380,668,395,654,411,647,428,644,463,641,498,634,516,620,534,591,552"/>
+<area shape="poly" title=" " alt="" coords="546,584,587,611,605,628,620,648,643,699,650,746,648,791,641,834,634,876,633,919,643,963,668,1010,688,1029,713,1045,708,1045,684,1034,664,1014,638,965,628,919,629,876,635,833,643,790,645,746,638,700,616,651,601,632,584,615,547,590"/>
+<area shape="poly" title=" " alt="" coords="723,29,715,21,721,11,739,5,769,3,801,5,820,14,815,15,800,11,769,8,740,10,724,15,720,20,728,29"/>
+<area shape="poly" title=" " alt="" coords="723,354,715,346,721,336,739,330,769,328,801,331,820,339,815,341,800,336,769,333,740,335,724,340,720,345,728,354"/>
+<area shape="poly" title=" " alt="" coords="723,1047,715,1039,721,1029,739,1023,769,1021,801,1024,820,1033,815,1033,800,1029,769,1027,740,1029,724,1034,720,1039,728,1048"/>
+<area shape="rect" href="class_logger.html#ac45b6ef7069b222c094da3724d1aa8fb" title=" " alt="" coords="443,1200,550,1227"/>
+<area shape="poly" title=" " alt="" coords="278,1175,430,1201,425,1203,279,1180"/>
+<area shape="rect" href="struct_app_config.html#af90596774d61f6e59a6090dde701196c" title=" " alt="" coords="685,1277,852,1304"/>
+<area shape="poly" title=" " alt="" coords="313,1270,671,1285,668,1289,313,1276"/>
+<area shape="rect" href="class_config_loader.html#ab172bab2fd2942006f0a864900f3f629" title=" " alt="" coords="431,1303,561,1329"/>
+<area shape="poly" title=" " alt="" coords="303,1281,419,1302,413,1303,303,1286"/>
+<area shape="poly" title=" " alt="" coords="561,1307,672,1299,667,1300,562,1313"/>
+<area shape="poly" title=" " alt="" coords="538,456,580,450,600,442,616,429,633,407,645,385,651,363,654,341,650,296,640,251,630,205,626,159,628,136,635,113,646,89,664,66,693,49,689,53,668,70,651,92,640,114,633,137,631,159,635,204,645,250,656,295,659,341,657,364,650,387,638,410,620,433,602,446,582,455,541,461"/>
+<area shape="poly" title=" " alt="" coords="306,753,325,741,335,729,341,718,346,693,353,669,361,657,373,647,439,613,470,603,500,599,530,601,559,609,589,625,620,647,637,665,649,684,656,702,660,722,658,761,649,801,640,842,636,882,644,921,653,940,668,960,674,966,668,966,664,963,649,943,639,923,631,882,635,841,644,800,652,761,654,722,651,704,644,686,633,668,616,651,586,629,557,614,529,606,500,604,471,609,441,618,376,652,365,661,358,671,352,694,346,720,339,733,328,745,310,757"/>
+<area shape="rect" href="class_maintenance_log.html#af8d0497afe66557a86fbbf60dcfb0348" title=" " alt="" coords="375,493,618,520"/>
+<area shape="poly" title=" " alt="" coords="306,756,325,741,342,715,349,689,350,663,347,636,344,610,345,583,353,556,373,530,379,527,376,531,377,534,358,559,350,584,349,610,352,636,355,663,355,690,347,717,329,744,310,759"/>
+<area shape="rect" href="class_monitoring_system.html#aadf4fc7273d8f63d72f10cf2960d5871" title=" " alt="" coords="405,997,587,1024"/>
+<area shape="poly" title=" " alt="" coords="252,795,292,828,329,869,344,902,349,931,356,958,364,971,376,983,394,996,388,996,373,987,359,974,351,960,344,932,339,903,324,872,288,832,252,801"/>
+<area shape="rect" href="class_sensor.html#ab8dcee9826f02076fb11b5b2b2822c76" title=" " alt="" coords="434,661,558,688"/>
+<area shape="poly" title=" " alt="" coords="301,752,325,740,339,730,348,719,358,708,373,698,421,683,417,686,376,702,362,712,352,723,343,734,328,745,304,756"/>
+<area shape="rect" href="class_sensor.html#a198a671dfb2f14c574e6253b6a60d8b8" title=" " alt="" coords="436,763,556,789"/>
+<area shape="poly" title=" " alt="" coords="307,774,423,774,419,778,309,778"/>
+<area shape="rect" href="class_sensor.html#a96eee648f0c6b5877937f69a0fedb05c" title=" " alt="" coords="415,712,577,739"/>
+<area shape="poly" title=" " alt="" coords="306,758,407,740,403,744,309,762"/>
+<area shape="poly" title=" " alt="" coords="602,491,616,479,635,454,648,429,656,404,658,379,653,328,640,276,627,224,622,172,624,146,631,119,644,93,664,66,693,49,689,53,668,70,649,95,636,121,629,147,627,172,633,223,645,275,658,327,663,379,661,405,653,431,640,457,620,483,606,494"/>
+<area shape="poly" title=" " alt="" coords="558,671,592,680,620,698,647,737,657,776,656,814,649,852,642,891,640,930,646,969,668,1010,688,1029,713,1045,708,1045,685,1034,664,1014,641,971,634,930,637,890,644,851,651,813,652,776,642,739,616,702,590,684,560,676"/>
+<area shape="poly" title=" " alt="" coords="188,1330,183,1322,187,1312,199,1306,219,1304,241,1307,254,1315,249,1315,239,1312,219,1309,201,1311,191,1316,188,1321,193,1331"/>
+<area shape="poly" title=" " alt="" coords="281,907,328,928,344,943,352,957,361,971,376,983,393,993,388,994,373,988,357,974,348,960,339,946,325,933,283,913"/>
+<area shape="poly" title=" " alt="" coords="237,880,296,840,334,818,374,799,423,786,419,789,376,804,336,822,298,844,241,884"/>
+<area shape="rect" href="class_ventilation_metrics.html#ac6c31e205ac3f07692c8331caa979457" title=" " alt="" coords="427,813,565,856"/>
+<area shape="poly" title=" " alt="" coords="282,880,414,851,410,855,285,884"/>
+<area shape="rect" href="class_sensor.html#a0c4928c2312f173fedf877ac8ff6a41d" title=" " alt="" coords="425,880,568,907"/>
+<area shape="poly" title=" " alt="" coords="314,893,411,893,407,896,317,898"/>
+<area shape="rect" href="class_ventilation_metrics.html#afabfedc74d97372ab5e477a8b870a16f" title=" " alt="" coords="434,931,558,973"/>
+<area shape="poly" title=" " alt="" coords="289,907,422,935,417,938,290,913"/>
+<area shape="poly" title=" " alt="" coords="291,702,325,683,341,664,348,645,356,624,373,603,393,592,390,596,376,607,360,627,353,646,346,667,328,687,295,705"/>
+<area shape="rect" href="class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="693,1099,844,1125"/>
+<area shape="poly" title=" " alt="" coords="571,1146,681,1128,676,1130,573,1151"/>
+<area shape="rect" href="class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="687,1149,850,1176"/>
+<area shape="poly" title=" " alt="" coords="572,1160,674,1162,669,1163,573,1165"/>
+<area shape="poly" title=" " alt="" coords="306,1006,392,1008,387,1011,308,1011"/>
+<area shape="poly" title=" " alt="" coords="298,1027,328,1046,346,1070,352,1093,359,1115,376,1135,408,1153,403,1153,373,1139,354,1117,347,1094,341,1072,325,1050,299,1032"/>
+<area shape="rect" href="class_sensor.html#a99e504600739b688ec13b25fd1f4df14" title=" " alt="" coords="438,1099,555,1125"/>
+<area shape="poly" title=" " alt="" coords="285,1027,328,1046,352,1062,376,1078,425,1096,420,1098,373,1082,349,1067,325,1050,286,1032"/>
+<area shape="poly" title=" " alt="" coords="555,1109,680,1111,675,1113,556,1115"/>
+<area shape="poly" title=" " alt="" coords="555,1120,681,1145,676,1147,556,1126"/>
+<area shape="poly" title=" " alt="" coords="272,607,300,597,325,582,336,570,342,558,347,531,353,505,361,492,373,479,404,463,440,456,436,459,406,468,376,483,365,495,358,507,353,533,347,559,340,573,328,586,303,602,275,611"/>
 </map>
 </div>
 

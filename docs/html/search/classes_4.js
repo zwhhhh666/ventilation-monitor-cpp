@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['monitoringsystem_0',['MonitoringSystem',['../class_monitoring_system.html',1,'']]]
+  ['logfilestrategy_0',['LogFileStrategy',['../class_log_file_strategy.html',1,'']]],
+  ['logger_1',['Logger',['../class_logger.html',1,'']]]
 ];
