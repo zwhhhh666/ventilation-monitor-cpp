@@ -1,0 +1,11 @@
+<map id="Logger::logWide" name="Logger::logWide">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,67,121,93"/>
+<area shape="rect" id="Node000002" href="$class_logger.html#af5bd3aa615eb67a5a49c02d8040812db" title=" " alt="" coords="170,29,255,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,64,157,56,152,58,120,69"/>
+<area shape="rect" id="Node000004" href="$_sensor_8h.html#a0a047f7dcc90f447c8a4ed0e66bb7ac4" title=" " alt="" coords="169,104,256,131"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="119,91,156,102,151,103,119,97"/>
+<area shape="rect" id="Node000003" href="$_sensor_8h.html#aa125a1f0d177e5221583df8d73461eb2" title=" " alt="" coords="304,29,430,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="255,40,291,42,286,43,256,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="340,28,336,21,339,11,350,5,367,3,386,5,397,14,392,14,384,10,367,8,351,10,343,15,341,20,345,30"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="186,102,182,95,185,86,195,80,212,77,231,80,241,89,236,88,229,85,212,83,197,85,189,89,187,95,191,105"/>
+</map>

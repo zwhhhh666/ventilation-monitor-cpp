@@ -1,0 +1,2 @@
+timestamp,filter_id,pressure_pa,action,note
+2026-12-23 02:57:42,filter_pressure,209.225,FILTER_REPLACED,Operator registered filter replacement.

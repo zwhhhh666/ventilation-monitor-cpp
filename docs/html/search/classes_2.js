@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['fileobserver_0',['FileObserver',['../class_file_observer.html',1,'']]]
+  ['datastrategy_0',['DataStrategy',['../class_data_strategy.html',1,'']]]
 ];

@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['sensor_0',['Sensor',['../class_sensor.html',1,'']]],
-  ['sensorfactory_1',['SensorFactory',['../class_sensor_factory.html',1,'']]]
+  ['randomstrategy_0',['RandomStrategy',['../class_random_strategy.html',1,'']]]
 ];

@@ -1,0 +1,9 @@
+<map id="Sensor::setFault" name="Sensor::setFault">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,123,83"/>
+<area shape="rect" id="Node000002" href="$class_sensor.html#ae523da1b27dc8c69ad143a5f70ff81a6" title=" " alt="" coords="187,5,317,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,53,187,35,183,38,117,58"/>
+<area shape="rect" id="Node000003" href="$class_sensor.html#ace55efb7e5cb9b7f8c1aad0e12f6649c" title=" " alt="" coords="177,56,327,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="122,67,164,68,159,70,123,72"/>
+<area shape="rect" id="Node000004" href="$class_sensor.html#aefb17ecd2f7b8d2dc3b411bf4923e28e" title=" " alt="" coords="171,107,333,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="117,81,188,101,183,103,116,86"/>
+</map>

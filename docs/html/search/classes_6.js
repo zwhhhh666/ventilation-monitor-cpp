@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['randomstrategy_0',['RandomStrategy',['../class_random_strategy.html',1,'']]]
+  ['observer_0',['Observer',['../class_observer.html',1,'']]]
 ];

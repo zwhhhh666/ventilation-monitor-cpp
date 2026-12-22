@@ -1,0 +1,9 @@
+<map id="MonitoringSystem" name="MonitoringSystem">
+<area shape="rect" id="Node000001" title=" " alt="" coords="111,104,238,131"/>
+<area shape="rect" id="Node000002" href="$struct_app_config.html" title=" " alt="" coords="5,5,88,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,40,121,78,157,103,151,104,118,82,71,45"/>
+<area shape="rect" id="Node000003" href="$class_ventilation_metrics.html" title=" " alt="" coords="112,5,237,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="177,46,177,105,172,103,172,49"/>
+<area shape="rect" id="Node000004" href="$class_maintenance_log.html" title=" " alt="" coords="260,5,377,32"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="294,41,240,82,200,106,198,101,237,78,289,43"/>
+</map>
