@@ -1,0 +1,71 @@
+﻿Running main() from C:\Users\HP\Desktop\c++ homework\build\_deps\googletest-src\googletest\src\gtest_main.cc
+[==========] Running 19 tests from 9 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from DeviceStatusTest
+[ RUN      ] DeviceStatusTest.NormalDisconnectBecomesWarning
+[       OK ] DeviceStatusTest.NormalDisconnectBecomesWarning (0 ms)
+[ RUN      ] DeviceStatusTest.CriticalDisconnectBecomesAccident
+[       OK ] DeviceStatusTest.CriticalDisconnectBecomesAccident (0 ms)
+[ RUN      ] DeviceStatusTest.FanFaultIsAccidentAndManualValueRestoresConnection
+[       OK ] DeviceStatusTest.FanFaultIsAccidentAndManualValueRestoresConnection (0 ms)
+[----------] 3 tests from DeviceStatusTest (0 ms total)
+
+[----------] 1 test from SensorIntegrationTest
+[ RUN      ] SensorIntegrationTest.TimeIntegralUsesSimulatedSeconds
+[       OK ] SensorIntegrationTest.TimeIntegralUsesSimulatedSeconds (0 ms)
+[----------] 1 test from SensorIntegrationTest (0 ms total)
+
+[----------] 2 tests from VentilationMetricsTest
+[ RUN      ] VentilationMetricsTest.IntegratesFlowAndRuntime
+[       OK ] VentilationMetricsTest.IntegratesFlowAndRuntime (0 ms)
+[ RUN      ] VentilationMetricsTest.StoppedFanDoesNotAccumulateAirVolume
+[       OK ] VentilationMetricsTest.StoppedFanDoesNotAccumulateAirVolume (0 ms)
+[----------] 2 tests from VentilationMetricsTest (0 ms total)
+
+[----------] 1 test from ConfigLoaderTest
+[ RUN      ] ConfigLoaderTest.ReadsThresholdsRoomAndFanParameters
+[       OK ] ConfigLoaderTest.ReadsThresholdsRoomAndFanParameters (11 ms)
+[----------] 1 test from ConfigLoaderTest (11 ms total)
+
+[----------] 1 test from MaintenanceLogTest
+[ RUN      ] MaintenanceLogTest.AppendsAndReadsCsvRecord
+[       OK ] MaintenanceLogTest.AppendsAndReadsCsvRecord (8 ms)
+[----------] 1 test from MaintenanceLogTest (8 ms total)
+
+[----------] 2 tests from MonitoringSystemTest
+[ RUN      ] MonitoringSystemTest.ReportContainsAirExchangeAndMode
+[       OK ] MonitoringSystemTest.ReportContainsAirExchangeAndMode (0 ms)
+[ RUN      ] MonitoringSystemTest.FilterReplacementWritesLogAndResetsPressure
+[       OK ] MonitoringSystemTest.FilterReplacementWritesLogAndResetsPressure (7 ms)
+[----------] 2 tests from MonitoringSystemTest (7 ms total)
+
+[----------] 1 test from LogFileStrategyTest
+[ RUN      ] LogFileStrategyTest.ReadsValueAfterLabel
+[       OK ] LogFileStrategyTest.ReadsValueAfterLabel (13 ms)
+[----------] 1 test from LogFileStrategyTest (13 ms total)
+
+[----------] 6 tests from SensorStateTest
+[ RUN      ] SensorStateTest.BelowThreshold_IsNormal
+[       OK ] SensorStateTest.BelowThreshold_IsNormal (0 ms)
+[ RUN      ] SensorStateTest.EqualWarning_StillNormal
+[       OK ] SensorStateTest.EqualWarning_StillNormal (0 ms)
+[ RUN      ] SensorStateTest.AboveWarning_IsWarning
+[       OK ] SensorStateTest.AboveWarning_IsWarning (0 ms)
+[ RUN      ] SensorStateTest.EqualAccident_StillWarning
+[       OK ] SensorStateTest.EqualAccident_StillWarning (0 ms)
+[ RUN      ] SensorStateTest.AboveAccident_IsAccident
+[       OK ] SensorStateTest.AboveAccident_IsAccident (0 ms)
+[ RUN      ] SensorStateTest.ZeroThreshold_NeverAlarms
+[       OK ] SensorStateTest.ZeroThreshold_NeverAlarms (0 ms)
+[----------] 6 tests from SensorStateTest (0 ms total)
+
+[----------] 2 tests from SensorStatsTest
+[ RUN      ] SensorStatsTest.AverageMinMax
+[       OK ] SensorStatsTest.AverageMinMax (0 ms)
+[ RUN      ] SensorStatsTest.SingleValue
+[       OK ] SensorStatsTest.SingleValue (0 ms)
+[----------] 2 tests from SensorStatsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 19 tests from 9 test suites ran. (41 ms total)
+[  PASSED  ] 19 tests.
